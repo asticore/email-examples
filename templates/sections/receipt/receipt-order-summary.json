@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "receipt-order-summary",
+    "kind": "section",
+    "category": "receipt",
+    "title": "Order invoice summary table",
+    "description": "Structured line-item billing summary with subtotal and bold total row.",
+    "tags": [
+      "receipt",
+      "invoice",
+      "table"
+    ]
+  },
+  "html": "<tr>\n  <td bgcolor=\"{{color.surface}}\" style=\"padding:28px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};\">\n      <tr bgcolor=\"{{color.bg}}\">\n        <td align=\"left\" style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;border-bottom:1px solid {{color.border}};\">Item</td>\n        <td align=\"right\" style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;border-bottom:1px solid {{color.border}};\">Amount</td>\n      </tr>\n      <tr>\n        <td align=\"left\" style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Pro Workspace Plan (Annual)</td>\n        <td align=\"right\" style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">$240.00</td>\n      </tr>\n      <tr>\n        <td align=\"left\" style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Extra Team Seat (x2)</td>\n        <td align=\"right\" style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">$96.00</td>\n      </tr>\n      <tr bgcolor=\"{{color.bg}}\">\n        <td align=\"left\" style=\"padding:14px 16px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;color:{{color.text}};\">Total Paid</td>\n        <td align=\"right\" style=\"padding:14px 16px;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;color:{{color.primary}};\">$336.00</td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

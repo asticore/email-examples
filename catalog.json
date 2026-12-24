@@ -1,0 +1,416 @@
+{
+  "name": "Email Examples (Non-HTML5 Table Templates)",
+  "schemaVersion": 1,
+  "html5Free": true,
+  "defaultColors": {
+    "primary": "#4f46e5",
+    "accent": "#f59e0b",
+    "bg": "#f4f6f8",
+    "surface": "#ffffff",
+    "surface2": "#eef2ff",
+    "text": "#111827",
+    "muted": "#64748b",
+    "border": "#e2e8f0",
+    "onPrimary": "#ffffff"
+  },
+  "categories": {
+    "sections": [
+      {
+        "id": "header",
+        "label": "Header",
+        "count": 2
+      },
+      {
+        "id": "hero",
+        "label": "Hero",
+        "count": 2
+      },
+      {
+        "id": "features",
+        "label": "Features",
+        "count": 2
+      },
+      {
+        "id": "product",
+        "label": "Product",
+        "count": 1
+      },
+      {
+        "id": "receipt",
+        "label": "Receipt",
+        "count": 1
+      },
+      {
+        "id": "testimonial",
+        "label": "Testimonial",
+        "count": 1
+      },
+      {
+        "id": "cta",
+        "label": "CTA",
+        "count": 1
+      },
+      {
+        "id": "social",
+        "label": "Social",
+        "count": 1
+      },
+      {
+        "id": "footer",
+        "label": "Footer",
+        "count": 1
+      }
+    ],
+    "emails": [
+      {
+        "id": "welcome",
+        "label": "Welcome",
+        "count": 1
+      },
+      {
+        "id": "newsletter",
+        "label": "Newsletter",
+        "count": 1
+      },
+      {
+        "id": "transactional",
+        "label": "Transactional",
+        "count": 3
+      },
+      {
+        "id": "promotional",
+        "label": "Promotional",
+        "count": 2
+      },
+      {
+        "id": "event",
+        "label": "Event",
+        "count": 1
+      }
+    ]
+  },
+  "items": [
+    {
+      "slug": "email-event-invitation",
+      "kind": "email",
+      "title": "Event invitation RSVP email",
+      "category": "event",
+      "categoryLabel": "Event",
+      "description": "Event invite email with hero headline, date/venue table, dual feature highlights, and RSVP CTA.",
+      "tags": [
+        "event",
+        "invitation",
+        "rsvp"
+      ],
+      "html5Free": true,
+      "file": "items/email-event-invitation.json",
+      "htmlFile": "items/email-event-invitation.html"
+    },
+    {
+      "slug": "email-newsletter-digest",
+      "kind": "email",
+      "title": "Weekly newsletter digest email",
+      "category": "newsletter",
+      "categoryLabel": "Newsletter",
+      "description": "Newsletter with nav header, split featured story, two-column highlights, quote, social row, and footer.",
+      "tags": [
+        "newsletter",
+        "digest",
+        "editorial"
+      ],
+      "html5Free": true,
+      "file": "items/email-newsletter-digest.json",
+      "htmlFile": "items/email-newsletter-digest.html"
+    },
+    {
+      "slug": "email-flash-sale",
+      "kind": "email",
+      "title": "Flash sale promo code email",
+      "category": "promotional",
+      "categoryLabel": "Promotional",
+      "description": "Sale campaign email with banner CTA, promo code highlight row, and two-column product showcase.",
+      "tags": [
+        "promotional",
+        "sale",
+        "coupon"
+      ],
+      "html5Free": true,
+      "file": "items/email-flash-sale.json",
+      "htmlFile": "items/email-flash-sale.html"
+    },
+    {
+      "slug": "email-product-launch",
+      "kind": "email",
+      "title": "Product launch announcement email",
+      "category": "promotional",
+      "categoryLabel": "Promotional",
+      "description": "Full launch email combining nav header, split hero, product grid, testimonial, and legal footer.",
+      "tags": [
+        "promotional",
+        "launch",
+        "product"
+      ],
+      "html5Free": true,
+      "file": "items/email-product-launch.json",
+      "htmlFile": "items/email-product-launch.html"
+    },
+    {
+      "slug": "email-invoice-receipt",
+      "kind": "email",
+      "title": "Billing invoice paid email",
+      "category": "transactional",
+      "categoryLabel": "Transactional",
+      "description": "Invoice receipt email featuring paid status badge, itemized billing table, and support footer.",
+      "tags": [
+        "transactional",
+        "invoice",
+        "billing"
+      ],
+      "html5Free": true,
+      "file": "items/email-invoice-receipt.json",
+      "htmlFile": "items/email-invoice-receipt.html"
+    },
+    {
+      "slug": "email-order-confirmation",
+      "kind": "email",
+      "title": "Order confirmation receipt email",
+      "category": "transactional",
+      "categoryLabel": "Transactional",
+      "description": "Complete transactional order confirmation with line-item receipt table and footer.",
+      "tags": [
+        "transactional",
+        "order",
+        "receipt"
+      ],
+      "html5Free": true,
+      "file": "items/email-order-confirmation.json",
+      "htmlFile": "items/email-order-confirmation.html"
+    },
+    {
+      "slug": "email-password-reset",
+      "kind": "email",
+      "title": "Password reset security email",
+      "category": "transactional",
+      "categoryLabel": "Transactional",
+      "description": "Focused security email with alert callout, bulletproof reset button, and expiry notice.",
+      "tags": [
+        "transactional",
+        "security",
+        "password"
+      ],
+      "html5Free": true,
+      "file": "items/email-password-reset.json",
+      "htmlFile": "items/email-password-reset.html"
+    },
+    {
+      "slug": "email-welcome-onboarding",
+      "kind": "email",
+      "title": "Welcome onboarding email",
+      "category": "welcome",
+      "categoryLabel": "Welcome",
+      "description": "Full welcome email with header, centered hero, 3-step guide, CTA strip, and legal footer.",
+      "tags": [
+        "welcome",
+        "onboarding",
+        "full-email"
+      ],
+      "html5Free": true,
+      "file": "items/email-welcome-onboarding.json",
+      "htmlFile": "items/email-welcome-onboarding.html"
+    },
+    {
+      "slug": "cta-banner-strip",
+      "kind": "section",
+      "title": "Full-width primary CTA strip",
+      "category": "cta",
+      "categoryLabel": "CTA",
+      "description": "High-contrast call-to-action banner with accent VML button.",
+      "tags": [
+        "cta",
+        "banner",
+        "button"
+      ],
+      "html5Free": true,
+      "file": "items/cta-banner-strip.json",
+      "htmlFile": "items/cta-banner-strip.html"
+    },
+    {
+      "slug": "features-three-col-grid",
+      "kind": "section",
+      "title": "Three-step numbered feature row",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Three-column numbered onboarding steps inside presentation tables.",
+      "tags": [
+        "features",
+        "three-col",
+        "steps"
+      ],
+      "html5Free": true,
+      "file": "items/features-three-col-grid.json",
+      "htmlFile": "items/features-three-col-grid.html"
+    },
+    {
+      "slug": "features-two-col-icons",
+      "kind": "section",
+      "title": "Two-column feature cards row",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Two side-by-side bordered feature boxes using spacer table column.",
+      "tags": [
+        "features",
+        "two-col",
+        "cards"
+      ],
+      "html5Free": true,
+      "file": "items/features-two-col-icons.json",
+      "htmlFile": "items/features-two-col-icons.html"
+    },
+    {
+      "slug": "footer-legal-unsubscribe",
+      "kind": "section",
+      "title": "Legal address and unsubscribe footer",
+      "category": "footer",
+      "categoryLabel": "Footer",
+      "description": "CAN-SPAM compliant footer with mailing address, preferences, and unsubscribe.",
+      "tags": [
+        "footer",
+        "legal",
+        "unsubscribe"
+      ],
+      "html5Free": true,
+      "file": "items/footer-legal-unsubscribe.json",
+      "htmlFile": "items/footer-legal-unsubscribe.html"
+    },
+    {
+      "slug": "header-logo-centered",
+      "kind": "section",
+      "title": "Centered brand logo header",
+      "category": "header",
+      "categoryLabel": "Header",
+      "description": "Table-based centered email header with brand wordmark and subtitle.",
+      "tags": [
+        "header",
+        "centered",
+        "logo"
+      ],
+      "html5Free": true,
+      "file": "items/header-logo-centered.json",
+      "htmlFile": "items/header-logo-centered.html"
+    },
+    {
+      "slug": "header-logo-nav",
+      "kind": "section",
+      "title": "Logo and text navigation header",
+      "category": "header",
+      "categoryLabel": "Header",
+      "description": "Two-cell email header pairing a left wordmark with right-aligned text links.",
+      "tags": [
+        "header",
+        "navigation",
+        "split"
+      ],
+      "html5Free": true,
+      "file": "items/header-logo-nav.json",
+      "htmlFile": "items/header-logo-nav.html"
+    },
+    {
+      "slug": "hero-centered-cta",
+      "kind": "section",
+      "title": "Centered hero with bulletproof VML button",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Centered serif headline, body copy, and Outlook-safe VML CTA button.",
+      "tags": [
+        "hero",
+        "centered",
+        "button",
+        "vml"
+      ],
+      "html5Free": true,
+      "file": "items/hero-centered-cta.json",
+      "htmlFile": "items/hero-centered-cta.html"
+    },
+    {
+      "slug": "hero-split-image",
+      "kind": "section",
+      "title": "Split hero with image and button",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Two-column table hero combining copy and CTA beside a crisp image.",
+      "tags": [
+        "hero",
+        "split",
+        "image",
+        "button"
+      ],
+      "html5Free": true,
+      "file": "items/hero-split-image.json",
+      "htmlFile": "items/hero-split-image.html"
+    },
+    {
+      "slug": "product-card-row",
+      "kind": "section",
+      "title": "Two-column product showcase row",
+      "category": "product",
+      "categoryLabel": "Product",
+      "description": "Side-by-side product cards with photos, prices, and dual-color CTAs.",
+      "tags": [
+        "product",
+        "ecommerce",
+        "two-col"
+      ],
+      "html5Free": true,
+      "file": "items/product-card-row.json",
+      "htmlFile": "items/product-card-row.html"
+    },
+    {
+      "slug": "receipt-order-summary",
+      "kind": "section",
+      "title": "Order invoice summary table",
+      "category": "receipt",
+      "categoryLabel": "Receipt",
+      "description": "Structured line-item billing summary with subtotal and bold total row.",
+      "tags": [
+        "receipt",
+        "invoice",
+        "table"
+      ],
+      "html5Free": true,
+      "file": "items/receipt-order-summary.json",
+      "htmlFile": "items/receipt-order-summary.html"
+    },
+    {
+      "slug": "social-links-row",
+      "kind": "section",
+      "title": "Social link buttons row",
+      "category": "social",
+      "categoryLabel": "Social",
+      "description": "Centered table row of bordered text social links with zero SVG icons.",
+      "tags": [
+        "social",
+        "links",
+        "row"
+      ],
+      "html5Free": true,
+      "file": "items/social-links-row.json",
+      "htmlFile": "items/social-links-row.html"
+    },
+    {
+      "slug": "testimonial-quote-box",
+      "kind": "section",
+      "title": "Bordered testimonial quote box",
+      "category": "testimonial",
+      "categoryLabel": "Testimonial",
+      "description": "Editorial customer quote with accent left border and attribution.",
+      "tags": [
+        "testimonial",
+        "quote",
+        "accent"
+      ],
+      "html5Free": true,
+      "file": "items/testimonial-quote-box.json",
+      "htmlFile": "items/testimonial-quote-box.html"
+    }
+  ]
+}

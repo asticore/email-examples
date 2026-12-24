@@ -1,0 +1,269 @@
+{
+  "format": "email-library",
+  "schemaVersion": 1,
+  "name": "Email Examples (Non-HTML5 Table Templates)",
+  "items": [
+    {
+      "slug": "email-event-invitation",
+      "kind": "email",
+      "title": "Event invitation RSVP email",
+      "category": "Event",
+      "tags": [
+        "event",
+        "invitation",
+        "rsvp"
+      ],
+      "file": "items/email-event-invitation.json",
+      "htmlFile": "items/email-event-invitation.html"
+    },
+    {
+      "slug": "email-newsletter-digest",
+      "kind": "email",
+      "title": "Weekly newsletter digest email",
+      "category": "Newsletter",
+      "tags": [
+        "newsletter",
+        "digest",
+        "editorial"
+      ],
+      "file": "items/email-newsletter-digest.json",
+      "htmlFile": "items/email-newsletter-digest.html"
+    },
+    {
+      "slug": "email-flash-sale",
+      "kind": "email",
+      "title": "Flash sale promo code email",
+      "category": "Promotional",
+      "tags": [
+        "promotional",
+        "sale",
+        "coupon"
+      ],
+      "file": "items/email-flash-sale.json",
+      "htmlFile": "items/email-flash-sale.html"
+    },
+    {
+      "slug": "email-product-launch",
+      "kind": "email",
+      "title": "Product launch announcement email",
+      "category": "Promotional",
+      "tags": [
+        "promotional",
+        "launch",
+        "product"
+      ],
+      "file": "items/email-product-launch.json",
+      "htmlFile": "items/email-product-launch.html"
+    },
+    {
+      "slug": "email-invoice-receipt",
+      "kind": "email",
+      "title": "Billing invoice paid email",
+      "category": "Transactional",
+      "tags": [
+        "transactional",
+        "invoice",
+        "billing"
+      ],
+      "file": "items/email-invoice-receipt.json",
+      "htmlFile": "items/email-invoice-receipt.html"
+    },
+    {
+      "slug": "email-order-confirmation",
+      "kind": "email",
+      "title": "Order confirmation receipt email",
+      "category": "Transactional",
+      "tags": [
+        "transactional",
+        "order",
+        "receipt"
+      ],
+      "file": "items/email-order-confirmation.json",
+      "htmlFile": "items/email-order-confirmation.html"
+    },
+    {
+      "slug": "email-password-reset",
+      "kind": "email",
+      "title": "Password reset security email",
+      "category": "Transactional",
+      "tags": [
+        "transactional",
+        "security",
+        "password"
+      ],
+      "file": "items/email-password-reset.json",
+      "htmlFile": "items/email-password-reset.html"
+    },
+    {
+      "slug": "email-welcome-onboarding",
+      "kind": "email",
+      "title": "Welcome onboarding email",
+      "category": "Welcome",
+      "tags": [
+        "welcome",
+        "onboarding",
+        "full-email"
+      ],
+      "file": "items/email-welcome-onboarding.json",
+      "htmlFile": "items/email-welcome-onboarding.html"
+    },
+    {
+      "slug": "cta-banner-strip",
+      "kind": "section",
+      "title": "Full-width primary CTA strip",
+      "category": "CTA",
+      "tags": [
+        "cta",
+        "banner",
+        "button"
+      ],
+      "file": "items/cta-banner-strip.json",
+      "htmlFile": "items/cta-banner-strip.html"
+    },
+    {
+      "slug": "features-three-col-grid",
+      "kind": "section",
+      "title": "Three-step numbered feature row",
+      "category": "Features",
+      "tags": [
+        "features",
+        "three-col",
+        "steps"
+      ],
+      "file": "items/features-three-col-grid.json",
+      "htmlFile": "items/features-three-col-grid.html"
+    },
+    {
+      "slug": "features-two-col-icons",
+      "kind": "section",
+      "title": "Two-column feature cards row",
+      "category": "Features",
+      "tags": [
+        "features",
+        "two-col",
+        "cards"
+      ],
+      "file": "items/features-two-col-icons.json",
+      "htmlFile": "items/features-two-col-icons.html"
+    },
+    {
+      "slug": "footer-legal-unsubscribe",
+      "kind": "section",
+      "title": "Legal address and unsubscribe footer",
+      "category": "Footer",
+      "tags": [
+        "footer",
+        "legal",
+        "unsubscribe"
+      ],
+      "file": "items/footer-legal-unsubscribe.json",
+      "htmlFile": "items/footer-legal-unsubscribe.html"
+    },
+    {
+      "slug": "header-logo-centered",
+      "kind": "section",
+      "title": "Centered brand logo header",
+      "category": "Header",
+      "tags": [
+        "header",
+        "centered",
+        "logo"
+      ],
+      "file": "items/header-logo-centered.json",
+      "htmlFile": "items/header-logo-centered.html"
+    },
+    {
+      "slug": "header-logo-nav",
+      "kind": "section",
+      "title": "Logo and text navigation header",
+      "category": "Header",
+      "tags": [
+        "header",
+        "navigation",
+        "split"
+      ],
+      "file": "items/header-logo-nav.json",
+      "htmlFile": "items/header-logo-nav.html"
+    },
+    {
+      "slug": "hero-centered-cta",
+      "kind": "section",
+      "title": "Centered hero with bulletproof VML button",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "centered",
+        "button",
+        "vml"
+      ],
+      "file": "items/hero-centered-cta.json",
+      "htmlFile": "items/hero-centered-cta.html"
+    },
+    {
+      "slug": "hero-split-image",
+      "kind": "section",
+      "title": "Split hero with image and button",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "split",
+        "image",
+        "button"
+      ],
+      "file": "items/hero-split-image.json",
+      "htmlFile": "items/hero-split-image.html"
+    },
+    {
+      "slug": "product-card-row",
+      "kind": "section",
+      "title": "Two-column product showcase row",
+      "category": "Product",
+      "tags": [
+        "product",
+        "ecommerce",
+        "two-col"
+      ],
+      "file": "items/product-card-row.json",
+      "htmlFile": "items/product-card-row.html"
+    },
+    {
+      "slug": "receipt-order-summary",
+      "kind": "section",
+      "title": "Order invoice summary table",
+      "category": "Receipt",
+      "tags": [
+        "receipt",
+        "invoice",
+        "table"
+      ],
+      "file": "items/receipt-order-summary.json",
+      "htmlFile": "items/receipt-order-summary.html"
+    },
+    {
+      "slug": "social-links-row",
+      "kind": "section",
+      "title": "Social link buttons row",
+      "category": "Social",
+      "tags": [
+        "social",
+        "links",
+        "row"
+      ],
+      "file": "items/social-links-row.json",
+      "htmlFile": "items/social-links-row.html"
+    },
+    {
+      "slug": "testimonial-quote-box",
+      "kind": "section",
+      "title": "Bordered testimonial quote box",
+      "category": "Testimonial",
+      "tags": [
+        "testimonial",
+        "quote",
+        "accent"
+      ],
+      "file": "items/testimonial-quote-box.json",
+      "htmlFile": "items/testimonial-quote-box.html"
+    }
+  ]
+}

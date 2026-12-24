@@ -1,0 +1,11 @@
+{
+  "name": "email-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Email-client-safe, non-HTML5 table-based email section and full email templates with live preview portal.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-radius="3" data-shadow="2" style="--sh-primary:#4f46e5">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Email Examples — Non-HTML5 Table Library</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/asticore/shine@main/dist/shine.min.css">
+  <style>
+    .site-header { position: sticky; top: 0; z-index: 20; background: var(--sh-bg, #fff); border-bottom: 1px solid var(--sh-border, #e2e8f0); }
+    html[data-theme="dark"] .site-header { background: var(--sh-bg, #0b1020); }
+    .swatch { width: 22px; height: 22px; border-radius: 999px; border: 1.5px solid rgba(148,163,184,.55); padding: 0; cursor: pointer; position: relative; }
+    .swatch.selected { box-shadow: 0 0 0 2px var(--sh-bg,#fff), 0 0 0 4px var(--sh-primary,#4f46e5); transform: scale(1.1); }
+    .swatch .ord { position: absolute; top: -5px; right: -5px; min-width: 14px; height: 14px; border-radius: 99px; background: var(--sh-primary,#4f46e5); color: #fff; font-size: 9px; font-weight: 800; line-height: 14px; text-align: center; }
+    .preview-wrap { aspect-ratio: 4 / 3; overflow: hidden; background: var(--sh-surface-2, #eef2ff); border-bottom: 1px solid var(--sh-border, #e2e8f0); position: relative; cursor: pointer; }
+    .preview-wrap iframe { position: absolute; top: 0; left: 0; width: 640px; height: 480px; border: 0; transform-origin: top left; pointer-events: none; background: #fff; }
+    .modal-preview { background: var(--sh-surface-2, #eef2ff); border: 1px solid var(--sh-border, #e2e8f0); border-radius: 10px; padding: 14px; display: flex; justify-content: center; overflow: auto; }
+    .modal-frame { width: 640px; max-width: 100%; height: 520px; border: 1px solid var(--sh-border, #cbd5e1); border-radius: 6px; background: #fff; transition: width .2s ease; }
+    .modal-frame.is-mobile { width: 375px; border: 10px solid #0f172a; border-radius: 26px; height: 600px; }
+    .code-box { max-height: 260px; overflow: auto; font-size: 12px; line-height: 1.5; padding: 12px; border-radius: 8px; background: var(--sh-surface-2,#f1f5f9); border: 1px solid var(--sh-border,#e2e8f0); margin: 0; }
+    #grid > .card { display: flex; flex-direction: column; height: 100%; }
+    #grid > .card > .card-body { flex: 1; }
+  </style>
+</head>
+<body>
+  <header class="navbar site-header">
+    <div class="center w-full stack" style="--sh-center-max:1280px; gap:0">
+      <div class="w-full flex flex-wrap items-center justify-between gap-3 py-3">
+        <div class="flex items-center gap-3">
+          <span class="font-bold text-lg">Email Examples</span>
+          <span id="total-badge" class="badge tone-primary">Loading…</span>
+          <span class="badge badge-outline">Non-HTML5 · Table Layout</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <a class="btn btn-sm btn-ghost" href="https://github.com/asticore/email-examples" target="_blank" rel="noopener">GitHub Repo</a>
+          <button id="theme-toggle" type="button" class="btn btn-sm btn-outline">Dark mode</button>
+        </div>
+      </div>
+      <div class="w-full flex flex-wrap items-center justify-between gap-2" style="border-top:1px solid var(--sh-border,#e2e8f0); padding:.5rem 0">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-muted">Palette:</span>
+          <div id="palette-swatches" class="flex flex-wrap items-center" style="gap:.4rem"></div>
+          <button id="clear-colors" type="button" class="btn btn-xs btn-outline" hidden>Reset</button>
+        </div>
+        <span class="text-xs text-muted">Click colors in order: 1st Primary · 2nd Accent</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="center py-8 stack" style="--sh-center-max:1280px; gap:1.5rem">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-3xl font-bold">Email Template Library</h1>
+        <p class="text-muted">XHTML 1.0 Transitional, inline CSS, Outlook VML buttons, zero HTML5 tags.</p>
+      </div>
+      <div id="kind-pills" class="cluster" style="gap:.5rem">
+        <button type="button" class="btn btn-sm" data-kind="all">All</button>
+        <button type="button" class="btn btn-sm btn-outline" data-kind="section">Sections</button>
+        <button type="button" class="btn btn-sm btn-outline" data-kind="email">Full Emails</button>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2" style="flex:1; min-width:240px">
+        <input id="search-input" class="input input-sm" style="max-width:300px; flex:1" type="search" placeholder="Search hero, receipt, welcome…">
+        <select id="category-select" class="select input-sm" style="max-width:200px">
+          <option value="all">All categories</option>
+        </select>
+      </div>
+      <div id="results-count" class="text-sm text-muted">0 templates</div>
+    </div>
+
+    <section id="grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></section>
+  </main>
+
+  <dialog id="item-modal" class="modal modal-lg" closedby="any">
+    <div class="modal-header flex items-center justify-between gap-4">
+      <div>
+        <h2 id="modal-title" class="text-xl font-bold">Template</h2>
+        <p id="modal-meta" class="text-sm text-muted"></p>
+      </div>
+      <form method="dialog"><button type="submit" class="btn-close" aria-label="Close"></button></form>
+    </div>
+    <div class="modal-body stack" style="gap:1rem">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-1">
+          <button id="device-desktop" type="button" class="btn btn-xs">Desktop · 600px</button>
+          <button id="device-mobile" type="button" class="btn btn-xs btn-outline">Mobile · 375px</button>
+        </div>
+        <span class="badge tone-primary">0 HTML5 tags · Table layout</span>
+      </div>
+      <div class="modal-preview">
+        <iframe id="modal-frame" class="modal-frame" sandbox="allow-same-origin" title="Email preview"></iframe>
+      </div>
+      <p id="modal-desc" class="text-sm"></p>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="copy-html" type="button" class="btn btn-sm">Copy HTML</button>
+        <button id="copy-json" type="button" class="btn btn-sm btn-outline">Copy JSON</button>
+        <a id="open-html" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener">Open HTML</a>
+      </div>
+      <pre id="modal-code" class="code-box"></pre>
+    </div>
+  </dialog>
+
+  <script>
+    const SWATCHES = {
+      indigo: '#4f46e5', purple: '#7c3aed', blue: '#2563eb', teal: '#0d9488',
+      green: '#16a34a', gold: '#ca8a04', orange: '#ea580c', red: '#dc2626', pink: '#db2777', black: '#0f172a'
+    };
+    const state = { items: [], kind: 'all', category: 'all', search: '', colors: [], shade: 'light', device: 'desktop', active: null, activeData: null };
+    const cache = new Map();
+    const els = {
+      grid: document.getElementById('grid'),
+      total: document.getElementById('total-badge'),
+      count: document.getElementById('results-count'),
+      search: document.getElementById('search-input'),
+      category: document.getElementById('category-select'),
+      swatches: document.getElementById('palette-swatches'),
+      clearColors: document.getElementById('clear-colors'),
+      themeToggle: document.getElementById('theme-toggle'),
+      modal: document.getElementById('item-modal'),
+      modalTitle: document.getElementById('modal-title'),
+      modalMeta: document.getElementById('modal-meta'),
+      modalDesc: document.getElementById('modal-desc'),
+      modalFrame: document.getElementById('modal-frame'),
+      modalCode: document.getElementById('modal-code'),
+      copyHtml: document.getElementById('copy-html'),
+      copyJson: document.getElementById('copy-json'),
+      openHtml: document.getElementById('open-html'),
+      devDesk: document.getElementById('device-desktop'),
+      devMob: document.getElementById('device-mobile'),
+    };
+
+    function getTokens() {
+      const dark = state.shade === 'dark';
+      return {
+        primary: SWATCHES[state.colors[0]] || '#4f46e5',
+        accent: SWATCHES[state.colors[1]] || '#f59e0b',
+        bg: dark ? '#0f172a' : '#f4f6f8',
+        surface: dark ? '#1e293b' : '#ffffff',
+        text: dark ? '#f8fafc' : '#111827',
+        muted: dark ? '#cbd5e1' : '#64748b',
+        border: dark ? '#334155' : '#e2e8f0',
+        onPrimary: '#ffffff',
+      };
+    }
+
+    function compile(html) {
+      const t = getTokens();
+      return html.replace(/\{\{color\.([\w]+)\}\}/g, (_, k) => t[k] || t.primary);
+    }
+
+    async function fetchItem(file) {
+      if (!cache.has(file)) cache.set(file, fetch(file).then((r) => r.json()));
+      return cache.get(file);
+    }
+
+    function renderSwatches() {
+      els.swatches.innerHTML = '';
+      for (const [name, hex] of Object.entries(SWATCHES)) {
+        const idx = state.colors.indexOf(name);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'swatch' + (idx >= 0 ? ' selected' : '');
+        b.style.background = hex;
+        b.title = name;
+        if (idx >= 0) b.innerHTML = `<span class="ord">${idx + 1}</span>`;
+        b.addEventListener('click', () => {
+          if (idx >= 0) state.colors.splice(idx, 1);
+          else if (state.colors.length < 2) state.colors.push(name);
+          else state.colors[1] = name;
+          els.clearColors.hidden = !state.colors.length;
+          renderSwatches();
+          render();
+          if (els.modal.open && state.activeData) updateModalPreview();
+        });
+        els.swatches.appendChild(b);
+      }
+    }
+
+    function updateCategories() {
+      const cats = new Set(state.items.filter((i) => state.kind === 'all' || i.kind === state.kind).map((i) => i.category));
+      const prev = state.category;
+      els.category.innerHTML = '<option value="all">All categories</option>';
+      for (const c of [...cats].sort()) els.category.add(new Option(c, c));
+      state.category = cats.has(prev) ? prev : 'all';
+      els.category.value = state.category;
+    }
+
+    function scaleFrame(wrap, ifr) {
+      const s = (wrap.clientWidth || 320) / 640;
+      ifr.style.transform = `scale(${s})`;
+      ifr.style.height = `${Math.round((wrap.clientHeight || 240) / s)}px`;
+    }
+
+    async function render() {
+      const q = state.search.trim().toLowerCase();
+      const list = state.items.filter((i) => {
+        if (state.kind !== 'all' && i.kind !== state.kind) return false;
+        if (state.category !== 'all' && i.category !== state.category) return false;
+        if (q && ![i.slug, i.title, i.category, ...(i.tags || [])].join(' ').toLowerCase().includes(q)) return false;
+        return true;
+      });
+      els.count.textContent = `${list.length} of ${state.items.length} templates`;
+      els.grid.innerHTML = '';
+      for (const item of list) {
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="preview-wrap"><iframe sandbox="allow-same-origin" tabindex="-1" title="${item.title}"></iframe></div>
+          <div class="card-body stack" style="gap:.5rem">
+            <div class="cluster" style="gap:.35rem">
+              <span class="badge tone-primary">${item.kind}</span>
+              <span class="badge">${item.category}</span>
+            </div>
+            <h3 class="card-title text-base font-semibold">${item.title}</h3>
+            <p class="text-sm text-muted">${item.description}</p>
+          </div>
+          <div class="card-footer flex items-center justify-between gap-2">
+            <code class="text-xs text-muted">${item.slug}</code>
+            <button type="button" class="btn btn-sm btn-outline">Inspect</button>
+          </div>`;
+        const wrap = card.querySelector('.preview-wrap');
+        const ifr = card.querySelector('iframe');
+        wrap.addEventListener('click', () => openModal(item));
+        card.querySelector('button').addEventListener('click', () => openModal(item));
+        els.grid.appendChild(card);
+        fetchItem(item.file).then((data) => {
+          scaleFrame(wrap, ifr);
+          ifr.srcdoc = compile(data.html);
+        });
+      }
+    }
+
+    function updateModalPreview() {
+      const compiled = compile(state.activeData.html);
+      els.modalFrame.srcdoc = compiled;
+      els.modalFrame.classList.toggle('is-mobile', state.device === 'mobile');
+      els.devDesk.classList.toggle('btn-outline', state.device === 'mobile');
+      els.devMob.classList.toggle('btn-outline', state.device !== 'mobile');
+      els.modalCode.textContent = compiled;
+    }
+
+    async function openModal(item) {
+      state.active = item;
+      els.modalTitle.textContent = item.title;
+      els.modalMeta.textContent = `${item.kind} · ${item.category} · ${state.shade}`;
+      els.modalDesc.textContent = item.description;
+      els.openHtml.href = item.htmlFile;
+      els.modalCode.textContent = 'Loading…';
+      els.modal.showModal();
+      state.activeData = await fetchItem(item.file);
+      updateModalPreview();
+    }
+
+    els.copyHtml.addEventListener('click', async () => {
+      if (!state.activeData) return;
+      await navigator.clipboard.writeText(compile(state.activeData.html));
+      els.copyHtml.textContent = 'Copied!';
+      setTimeout(() => (els.copyHtml.textContent = 'Copy HTML'), 1400);
+    });
+    els.copyJson.addEventListener('click', async () => {
+      if (!state.activeData) return;
+      await navigator.clipboard.writeText(JSON.stringify(state.activeData, null, 2));
+      els.copyJson.textContent = 'Copied!';
+      setTimeout(() => (els.copyJson.textContent = 'Copy JSON'), 1400);
+    });
+    els.devDesk.addEventListener('click', () => { state.device = 'desktop'; if (state.activeData) updateModalPreview(); });
+    els.devMob.addEventListener('click', () => { state.device = 'mobile'; if (state.activeData) updateModalPreview(); });
+    els.clearColors.addEventListener('click', () => { state.colors = []; els.clearColors.hidden = true; renderSwatches(); render(); if (els.modal.open && state.activeData) updateModalPreview(); });
+    els.themeToggle.addEventListener('click', () => {
+      state.shade = state.shade === 'dark' ? 'light' : 'dark';
+      document.documentElement.dataset.theme = state.shade;
+      els.themeToggle.textContent = state.shade === 'dark' ? 'Light mode' : 'Dark mode';
+      render();
+      if (els.modal.open && state.activeData) updateModalPreview();
+    });
+    document.getElementById('kind-pills').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-kind]');
+      if (!b) return;
+      state.kind = b.dataset.kind;
+      for (const x of e.currentTarget.querySelectorAll('button')) x.classList.toggle('btn-outline', x !== b);
+      updateCategories();
+      render();
+    });
+    els.search.addEventListener('input', (e) => { state.search = e.target.value; render(); });
+    els.category.addEventListener('change', (e) => { state.category = e.target.value; render(); });
+    window.addEventListener('resize', () => {
+      document.querySelectorAll('.preview-wrap').forEach((w) => {
+        const f = w.querySelector('iframe');
+        if (f) scaleFrame(w, f);
+      });
+    });
+
+    renderSwatches();
+    fetch('./catalog.json').then((r) => r.json()).then((cat) => {
+      state.items = cat.items || [];
+      els.total.textContent = `${state.items.length} items`;
+      updateCategories();
+      render();
+    });
+  </script>
+</body>
+</html>

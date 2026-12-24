@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "testimonial-quote-box",
+    "kind": "section",
+    "category": "testimonial",
+    "title": "Bordered testimonial quote box",
+    "description": "Editorial customer quote with accent left border and attribution.",
+    "tags": [
+      "testimonial",
+      "quote",
+      "accent"
+    ]
+  },
+  "html": "<tr>\n  <td bgcolor=\"{{color.surface}}\" style=\"padding:28px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border-left:4px solid {{color.accent}};\">\n      <tr>\n        <td style=\"padding:22px 24px;\">\n          <div style=\"font-family:Georgia,Times,serif;font-size:17px;line-height:26px;font-style:italic;color:{{color.text}};padding-bottom:10px;\">&ldquo;Switching to clean table-based email blocks cut our QA time in half across Outlook and mobile clients.&rdquo;</div>\n          <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:{{color.primary}};\">Alex Rivera &mdash; Head of Operations</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

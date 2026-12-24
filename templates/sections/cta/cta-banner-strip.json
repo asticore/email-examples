@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "cta-banner-strip",
+    "kind": "section",
+    "category": "cta",
+    "title": "Full-width primary CTA strip",
+    "description": "High-contrast call-to-action banner with accent VML button.",
+    "tags": [
+      "cta",
+      "banner",
+      "button"
+    ]
+  },
+  "html": "<tr>\n  <td align=\"center\" bgcolor=\"{{color.primary}}\" style=\"padding:36px 32px;background-color:{{color.primary}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td align=\"center\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:22px;font-weight:bold;color:{{color.onPrimary}};padding-bottom:8px;\">Ready to send better emails?</td>\n      </tr>\n      <tr>\n        <td align=\"center\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:21px;color:{{color.onPrimary}};padding-bottom:20px;\">Copy clean table-based HTML directly into your next campaign.</td>\n      </tr>\n      <tr>\n        <td align=\"center\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com\" style=\"height:44px;v-text-anchor:middle;width:210px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.accent}}\">\n  <w:anchorlock/>\n  <center style=\"color:#111827;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;\">Open template library</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.accent}};color:#111827;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 26px;-webkit-text-size-adjust:none;\">Open template library</a>\n<!--<![endif]--></td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

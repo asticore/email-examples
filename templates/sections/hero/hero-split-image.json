@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-split-image",
+    "kind": "section",
+    "category": "hero",
+    "title": "Split hero with image and button",
+    "description": "Two-column table hero combining copy and CTA beside a crisp image.",
+    "tags": [
+      "hero",
+      "split",
+      "image",
+      "button"
+    ]
+  },
+  "html": "<tr>\n  <td bgcolor=\"{{color.surface}}\" style=\"padding:36px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td width=\"52%\" valign=\"middle\" style=\"padding-right:20px;\">\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n            <tr>\n              <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.accent}};text-transform:uppercase;letter-spacing:1.2px;padding-bottom:8px;\">New release</td>\n            </tr>\n            <tr>\n              <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:24px;line-height:30px;font-weight:bold;color:{{color.text}};padding-bottom:10px;\">Build campaigns in minutes</td>\n            </tr>\n            <tr>\n              <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:{{color.muted}};padding-bottom:18px;\">Reusable inline-styled blocks ready to paste into any ESP or transactional mailer.</td>\n            </tr>\n            <tr>\n              <td><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/changelog\" style=\"height:44px;v-text-anchor:middle;width:210px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;\">View changelog</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/changelog\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 26px;-webkit-text-size-adjust:none;\">View changelog</a>\n<!--<![endif]--></td>\n            </tr>\n          </table>\n        </td>\n        <td width=\"48%\" valign=\"middle\" align=\"center\">\n          <img src=\"https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=520&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Workspace laptop\" width=\"250\" style=\"display:block;width:100%;max-width:250px;height:auto;border:0;border-radius:8px;\" />\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

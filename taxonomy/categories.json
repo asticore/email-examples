@@ -1,0 +1,20 @@
+{
+  "sections": [
+    { "id": "header", "label": "Header" },
+    { "id": "hero", "label": "Hero" },
+    { "id": "features", "label": "Features" },
+    { "id": "product", "label": "Product" },
+    { "id": "receipt", "label": "Receipt" },
+    { "id": "testimonial", "label": "Testimonial" },
+    { "id": "cta", "label": "CTA" },
+    { "id": "social", "label": "Social" },
+    { "id": "footer", "label": "Footer" }
+  ],
+  "emails": [
+    { "id": "welcome", "label": "Welcome" },
+    { "id": "newsletter", "label": "Newsletter" },
+    { "id": "transactional", "label": "Transactional" },
+    { "id": "promotional", "label": "Promotional" },
+    { "id": "event", "label": "Event" }
+  ]
+}
