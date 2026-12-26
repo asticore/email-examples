@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "team-account-manager-card",
+    "kind": "section",
+    "category": "team",
+    "title": "Dedicated account manager booking card",
+    "description": "Customer success specialist intro card with portrait, direct email, and Book a Call button.",
+    "tags": [
+      "team",
+      "csm",
+      "onboarding",
+      "booking"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border:1px solid {{color.border}};\">\n      <tr>\n        <td class=\"em-stack\" width=\"68%\" valign=\"middle\" style=\"padding:18px;font-family:Arial,Helvetica,sans-serif;\">\n          <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n            <tr>\n              <td width=\"56\" valign=\"middle\"><img src=\"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Account Manager\" width=\"48\" style=\"display:block;width:48px;height:48px;border-radius:24px;border:0;\" /></td>\n              <td valign=\"middle\" style=\"padding-left:10px;\">\n                <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};text-transform:uppercase;\">Your Success Specialist</div>\n                <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Elena Vance</div>\n                <div style=\"font-size:12px;color:{{color.muted}};\">elena@example.com</div>\n              </td>\n            </tr>\n          </table>\n        </td>\n        <td class=\"em-stack\" width=\"32%\" align=\"right\" valign=\"middle\" style=\"padding:18px;\">\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/call\" style=\"height:44px;v-text-anchor:middle;width:148px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Book 15m call</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/call\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Book 15m call</a>\n<!--<![endif]-->\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

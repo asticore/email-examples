@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "slug": "email-saas-subscription-renewed",
+    "kind": "email",
+    "category": "saas",
+    "title": "Monthly subscription invoice paid email",
+    "subject": "Receipt for your May Pro subscription ($49.00)",
+    "preheader": "Tax invoice #INV-2026-1042 is paid in full — summary inside.",
+    "description": "B2B SaaS renewal receipt combining tax invoice header, subscription key-value card, billing FAQ, and minimal footer.",
+    "tags": [
+      "saas",
+      "invoice",
+      "renewal",
+      "receipt"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "receipt-tax-invoice-header"
+    },
+    {
+      "$section": "receipt-subscription-renewal"
+    },
+    {
+      "$section": "editorial-faq-blocks"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

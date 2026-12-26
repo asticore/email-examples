@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "slug": "email-newsletter-numbered-brief",
+    "kind": "email",
+    "category": "newsletter",
+    "title": "Sunday numbered 3-story briefing email",
+    "subject": "Sunday Dispatch #48: Why teams bet on boring tech",
+    "preheader": "Zero-downtime migrations, plain-markup deliverability, and 50 onboarding calls.",
+    "description": "Editorial briefing newsletter with browser utility bar, issue masthead, numbered 3-story digest, takeaway note, and share bar.",
+    "tags": [
+      "newsletter",
+      "briefing",
+      "editorial",
+      "numbered"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-view-in-browser"
+    },
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    {
+      "$section": "hero-editorial-digest-intro"
+    },
+    {
+      "$section": "editorial-numbered-digest"
+    },
+    {
+      "$section": "editorial-callout-note"
+    },
+    {
+      "$section": "social-share-newsletter"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

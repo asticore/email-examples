@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "event-speaker-lineup-two-col",
+    "kind": "section",
+    "category": "event",
+    "title": "Two-column event speaker profile cards",
+    "description": "Featured speakers row with circular portraits, names, roles, and session topics.",
+    "tags": [
+      "event",
+      "speakers",
+      "two-col",
+      "conference"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:17px;font-weight:bold;color:{{color.text}};padding-bottom:14px;\">Featured speakers</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n          <img src=\"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Maya Lin\" width=\"56\" style=\"display:block;width:56px;height:56px;border-radius:28px;border:0;\" />\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-top:10px;\">Maya Lin</div>\n          <div style=\"font-size:12px;font-weight:bold;color:{{color.primary}};padding-bottom:6px;\">VP Design, Looma</div>\n          <div style=\"font-size:12px;line-height:18px;color:{{color.muted}};\">Keynote: Multi-brand token architecture without bloat.</div>\n        </td>\n        <td class=\"em-stack-gap\" width=\"4%\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n          <img src=\"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=160&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Samir Rao\" width=\"56\" style=\"display:block;width:56px;height:56px;border-radius:28px;border:0;\" />\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-top:10px;\">Samir Rao</div>\n          <div style=\"font-size:12px;font-weight:bold;color:{{color.secondary}};padding-bottom:6px;\">Principal Engineer, Kite</div>\n          <div style=\"font-size:12px;line-height:18px;color:{{color.muted}};\">Session: Automated visual QA for high-volume email pipelines.</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

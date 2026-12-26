@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "slug": "email-ecommerce-pickup-ready",
+    "kind": "email",
+    "category": "ecommerce",
+    "title": "Click-and-collect store pickup ready email",
+    "subject": "Ready for pickup: Show code PK-849 at Downtown Flagship",
+    "preheader": "Open 10 AM – 7 PM daily. Held for you through Tuesday, May 21.",
+    "description": "Retail pickup notification pairing verification pass code, thumbnail order items, pickup FAQ, and minimal transactional footer.",
+    "tags": [
+      "ecommerce",
+      "pickup",
+      "bopis",
+      "retail"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "shipping-pickup-ready-qr"
+    },
+    {
+      "$section": "product-order-items-thumbnails"
+    },
+    {
+      "$section": "editorial-faq-blocks"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

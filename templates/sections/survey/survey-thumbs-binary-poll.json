@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "survey-thumbs-binary-poll",
+    "kind": "section",
+    "category": "survey",
+    "title": "Quick two-button CSAT support poll",
+    "description": "Simple binary satisfaction prompt for newsletter issues or closed support tickets.",
+    "tags": [
+      "survey",
+      "csat",
+      "poll",
+      "support"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:14px;font-weight:bold;color:{{color.text}};padding-bottom:12px;\">Did we resolve your support request today?</div>\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td><a href=\"https://example.com/csat?v=yes\" style=\"display:inline-block;padding:9px 18px;background-color:{{color.primary}};color:{{color.onPrimary}};font-size:13px;font-weight:bold;text-decoration:none;border-radius:5px;\">&#10003; Yes, solved</a></td>\n        <td width=\"12\">&nbsp;</td>\n        <td><a href=\"https://example.com/csat?v=no\" style=\"display:inline-block;padding:8px 18px;background-color:{{color.surface}};border:1px solid {{color.border}};color:{{color.text}};font-size:13px;font-weight:bold;text-decoration:none;border-radius:5px;\">Needs follow-up</a></td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

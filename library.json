@@ -4,108 +4,157 @@
   "name": "Email Examples (Non-HTML5 Table Templates)",
   "items": [
     {
-      "slug": "email-event-invitation",
-      "kind": "email",
-      "title": "Event invitation RSVP email",
-      "category": "Event",
+      "slug": "announcement-shipping-threshold",
+      "kind": "section",
+      "title": "Free shipping progress threshold bar",
+      "category": "Announcement",
       "tags": [
-        "event",
-        "invitation",
-        "rsvp"
+        "announcement",
+        "shipping",
+        "ecommerce",
+        "progress"
       ],
-      "file": "items/email-event-invitation.json",
-      "htmlFile": "items/email-event-invitation.html"
+      "file": "items/announcement-shipping-threshold.json",
+      "htmlFile": "items/announcement-shipping-threshold.html"
     },
     {
-      "slug": "email-newsletter-digest",
-      "kind": "email",
-      "title": "Weekly newsletter digest email",
-      "category": "Newsletter",
+      "slug": "announcement-view-in-browser",
+      "kind": "section",
+      "title": "Preheader utility bar with browser link",
+      "category": "Announcement",
       "tags": [
-        "newsletter",
-        "digest",
-        "editorial"
+        "announcement",
+        "preheader",
+        "utility"
       ],
-      "file": "items/email-newsletter-digest.json",
-      "htmlFile": "items/email-newsletter-digest.html"
+      "file": "items/announcement-view-in-browser.json",
+      "htmlFile": "items/announcement-view-in-browser.html"
     },
     {
-      "slug": "email-flash-sale",
-      "kind": "email",
-      "title": "Flash sale promo code email",
-      "category": "Promotional",
+      "slug": "announcement-top-promo-bar",
+      "kind": "section",
+      "title": "Primary top promo announcement bar",
+      "category": "Announcement",
       "tags": [
-        "promotional",
-        "sale",
-        "coupon"
+        "announcement",
+        "promo",
+        "ribbon",
+        "banner"
       ],
-      "file": "items/email-flash-sale.json",
-      "htmlFile": "items/email-flash-sale.html"
+      "file": "items/announcement-top-promo-bar.json",
+      "htmlFile": "items/announcement-top-promo-bar.html"
     },
     {
-      "slug": "email-product-launch",
-      "kind": "email",
-      "title": "Product launch announcement email",
-      "category": "Promotional",
+      "slug": "announcement-urgent-alert",
+      "kind": "section",
+      "title": "Urgent billing or account status banner",
+      "category": "Announcement",
       "tags": [
-        "promotional",
-        "launch",
-        "product"
+        "announcement",
+        "alert",
+        "status",
+        "transactional"
       ],
-      "file": "items/email-product-launch.json",
-      "htmlFile": "items/email-product-launch.html"
+      "file": "items/announcement-urgent-alert.json",
+      "htmlFile": "items/announcement-urgent-alert.html"
     },
     {
-      "slug": "email-invoice-receipt",
-      "kind": "email",
-      "title": "Billing invoice paid email",
-      "category": "Transactional",
+      "slug": "team-account-manager-card",
+      "kind": "section",
+      "title": "Dedicated account manager booking card",
+      "category": "Author & Signature",
       "tags": [
-        "transactional",
-        "invoice",
-        "billing"
-      ],
-      "file": "items/email-invoice-receipt.json",
-      "htmlFile": "items/email-invoice-receipt.html"
-    },
-    {
-      "slug": "email-order-confirmation",
-      "kind": "email",
-      "title": "Order confirmation receipt email",
-      "category": "Transactional",
-      "tags": [
-        "transactional",
-        "order",
-        "receipt"
-      ],
-      "file": "items/email-order-confirmation.json",
-      "htmlFile": "items/email-order-confirmation.html"
-    },
-    {
-      "slug": "email-password-reset",
-      "kind": "email",
-      "title": "Password reset security email",
-      "category": "Transactional",
-      "tags": [
-        "transactional",
-        "security",
-        "password"
-      ],
-      "file": "items/email-password-reset.json",
-      "htmlFile": "items/email-password-reset.html"
-    },
-    {
-      "slug": "email-welcome-onboarding",
-      "kind": "email",
-      "title": "Welcome onboarding email",
-      "category": "Welcome",
-      "tags": [
-        "welcome",
+        "team",
+        "csm",
         "onboarding",
-        "full-email"
+        "booking"
       ],
-      "file": "items/email-welcome-onboarding.json",
-      "htmlFile": "items/email-welcome-onboarding.html"
+      "file": "items/team-account-manager-card.json",
+      "htmlFile": "items/team-account-manager-card.html"
+    },
+    {
+      "slug": "team-host-bio-spotlight",
+      "kind": "section",
+      "title": "Editorial author bio footer box",
+      "category": "Author & Signature",
+      "tags": [
+        "team",
+        "author",
+        "bio",
+        "newsletter"
+      ],
+      "file": "items/team-host-bio-spotlight.json",
+      "htmlFile": "items/team-host-bio-spotlight.html"
+    },
+    {
+      "slug": "team-founder-signature",
+      "kind": "section",
+      "title": "Personal founder sign-off with avatar",
+      "category": "Author & Signature",
+      "tags": [
+        "team",
+        "signature",
+        "founder",
+        "personal"
+      ],
+      "file": "items/team-founder-signature.json",
+      "htmlFile": "items/team-founder-signature.html"
+    },
+    {
+      "slug": "coupon-dashed-code-box",
+      "kind": "section",
+      "title": "Dashed promo code voucher box",
+      "category": "Coupon & Offer",
+      "tags": [
+        "coupon",
+        "promo-code",
+        "discount",
+        "voucher"
+      ],
+      "file": "items/coupon-dashed-code-box.json",
+      "htmlFile": "items/coupon-dashed-code-box.html"
+    },
+    {
+      "slug": "coupon-gift-card-voucher",
+      "kind": "section",
+      "title": "Digital gift card voucher panel",
+      "category": "Coupon & Offer",
+      "tags": [
+        "coupon",
+        "gift-card",
+        "voucher",
+        "ecommerce"
+      ],
+      "file": "items/coupon-gift-card-voucher.json",
+      "htmlFile": "items/coupon-gift-card-voucher.html"
+    },
+    {
+      "slug": "coupon-referral-reward-card",
+      "kind": "section",
+      "title": "Give $20 Get $20 referral invite block",
+      "category": "Coupon & Offer",
+      "tags": [
+        "coupon",
+        "referral",
+        "reward",
+        "growth"
+      ],
+      "file": "items/coupon-referral-reward-card.json",
+      "htmlFile": "items/coupon-referral-reward-card.html"
+    },
+    {
+      "slug": "coupon-loyalty-points-balance",
+      "kind": "section",
+      "title": "VIP loyalty points balance and tier bar",
+      "category": "Coupon & Offer",
+      "tags": [
+        "coupon",
+        "loyalty",
+        "rewards",
+        "vip"
+      ],
+      "file": "items/coupon-loyalty-points-balance.json",
+      "htmlFile": "items/coupon-loyalty-points-balance.html"
     },
     {
       "slug": "cta-banner-strip",
@@ -121,6 +170,216 @@
       "htmlFile": "items/cta-banner-strip.html"
     },
     {
+      "slug": "cta-dark-secondary-card",
+      "kind": "section",
+      "title": "Inset secondary-color CTA banner",
+      "category": "CTA",
+      "tags": [
+        "cta",
+        "secondary",
+        "inset",
+        "multi-color"
+      ],
+      "file": "items/cta-dark-secondary-card.json",
+      "htmlFile": "items/cta-dark-secondary-card.html"
+    },
+    {
+      "slug": "cta-app-download-badges",
+      "kind": "section",
+      "title": "Mobile companion app download strip",
+      "category": "CTA",
+      "tags": [
+        "cta",
+        "mobile-app",
+        "ios",
+        "android"
+      ],
+      "file": "items/cta-app-download-badges.json",
+      "htmlFile": "items/cta-app-download-badges.html"
+    },
+    {
+      "slug": "cta-split-banner-action",
+      "kind": "section",
+      "title": "Split tinted call-to-action card",
+      "category": "CTA",
+      "tags": [
+        "cta",
+        "split",
+        "card",
+        "responsive"
+      ],
+      "file": "items/cta-split-banner-action.json",
+      "htmlFile": "items/cta-split-banner-action.html"
+    },
+    {
+      "slug": "editorial-code-snippet-box",
+      "kind": "section",
+      "title": "Developer quickstart code block section",
+      "category": "Editorial",
+      "tags": [
+        "editorial",
+        "code",
+        "developer",
+        "quickstart"
+      ],
+      "file": "items/editorial-code-snippet-box.json",
+      "htmlFile": "items/editorial-code-snippet-box.html"
+    },
+    {
+      "slug": "editorial-callout-note",
+      "kind": "section",
+      "title": "Key takeaway callout box",
+      "category": "Editorial",
+      "tags": [
+        "editorial",
+        "callout",
+        "note",
+        "tldr"
+      ],
+      "file": "items/editorial-callout-note.json",
+      "htmlFile": "items/editorial-callout-note.html"
+    },
+    {
+      "slug": "editorial-numbered-digest",
+      "kind": "section",
+      "title": "Numbered three-story weekly link digest",
+      "category": "Editorial",
+      "tags": [
+        "editorial",
+        "digest",
+        "numbered",
+        "newsletter"
+      ],
+      "file": "items/editorial-numbered-digest.json",
+      "htmlFile": "items/editorial-numbered-digest.html"
+    },
+    {
+      "slug": "editorial-letter-body",
+      "kind": "section",
+      "title": "Personal founder letter body copy",
+      "category": "Editorial",
+      "tags": [
+        "editorial",
+        "letter",
+        "copy",
+        "plain"
+      ],
+      "file": "items/editorial-letter-body.json",
+      "htmlFile": "items/editorial-letter-body.html"
+    },
+    {
+      "slug": "editorial-faq-blocks",
+      "kind": "section",
+      "title": "Three-question FAQ table section",
+      "category": "Editorial",
+      "tags": [
+        "editorial",
+        "faq",
+        "support",
+        "questions"
+      ],
+      "file": "items/editorial-faq-blocks.json",
+      "htmlFile": "items/editorial-faq-blocks.html"
+    },
+    {
+      "slug": "editorial-two-col-articles",
+      "kind": "section",
+      "title": "Two-column blog story cards",
+      "category": "Editorial",
+      "tags": [
+        "editorial",
+        "articles",
+        "two-col",
+        "responsive"
+      ],
+      "file": "items/editorial-two-col-articles.json",
+      "htmlFile": "items/editorial-two-col-articles.html"
+    },
+    {
+      "slug": "event-date-calendar-card",
+      "kind": "section",
+      "title": "Calendar leaf date badge and webinar RSVP",
+      "category": "Event & Schedule",
+      "tags": [
+        "event",
+        "webinar",
+        "calendar",
+        "rsvp"
+      ],
+      "file": "items/event-date-calendar-card.json",
+      "htmlFile": "items/event-date-calendar-card.html"
+    },
+    {
+      "slug": "event-ticket-pass-summary",
+      "kind": "section",
+      "title": "Event registration ticket pass block",
+      "category": "Event & Schedule",
+      "tags": [
+        "event",
+        "ticket",
+        "pass",
+        "confirmation"
+      ],
+      "file": "items/event-ticket-pass-summary.json",
+      "htmlFile": "items/event-ticket-pass-summary.html"
+    },
+    {
+      "slug": "event-agenda-schedule-table",
+      "kind": "section",
+      "title": "Time-slotted conference agenda table",
+      "category": "Event & Schedule",
+      "tags": [
+        "event",
+        "agenda",
+        "schedule",
+        "table"
+      ],
+      "file": "items/event-agenda-schedule-table.json",
+      "htmlFile": "items/event-agenda-schedule-table.html"
+    },
+    {
+      "slug": "event-speaker-lineup-two-col",
+      "kind": "section",
+      "title": "Two-column event speaker profile cards",
+      "category": "Event & Schedule",
+      "tags": [
+        "event",
+        "speakers",
+        "two-col",
+        "conference"
+      ],
+      "file": "items/event-speaker-lineup-two-col.json",
+      "htmlFile": "items/event-speaker-lineup-two-col.html"
+    },
+    {
+      "slug": "features-alternating-rows",
+      "kind": "section",
+      "title": "Alternating image and copy feature splits",
+      "category": "Features",
+      "tags": [
+        "features",
+        "alternating",
+        "split",
+        "release"
+      ],
+      "file": "items/features-alternating-rows.json",
+      "htmlFile": "items/features-alternating-rows.html"
+    },
+    {
+      "slug": "features-timeline-milestones",
+      "kind": "section",
+      "title": "Changelog and onboarding milestone timeline",
+      "category": "Features",
+      "tags": [
+        "features",
+        "timeline",
+        "changelog",
+        "roadmap"
+      ],
+      "file": "items/features-timeline-milestones.json",
+      "htmlFile": "items/features-timeline-milestones.html"
+    },
+    {
       "slug": "features-three-col-grid",
       "kind": "section",
       "title": "Three-step numbered feature row",
@@ -132,6 +391,20 @@
       ],
       "file": "items/features-three-col-grid.json",
       "htmlFile": "items/features-three-col-grid.html"
+    },
+    {
+      "slug": "features-two-by-two-matrix",
+      "kind": "section",
+      "title": "Two-by-two capability card grid",
+      "category": "Features",
+      "tags": [
+        "features",
+        "grid",
+        "cards",
+        "multi-color"
+      ],
+      "file": "items/features-two-by-two-matrix.json",
+      "htmlFile": "items/features-two-by-two-matrix.html"
     },
     {
       "slug": "features-two-col-icons",
@@ -147,6 +420,48 @@
       "htmlFile": "items/features-two-col-icons.html"
     },
     {
+      "slug": "features-icon-badge-list",
+      "kind": "section",
+      "title": "Vertical checklist with colored badge cells",
+      "category": "Features",
+      "tags": [
+        "features",
+        "checklist",
+        "badges",
+        "onboarding"
+      ],
+      "file": "items/features-icon-badge-list.json",
+      "htmlFile": "items/features-icon-badge-list.html"
+    },
+    {
+      "slug": "footer-app-and-legal",
+      "kind": "section",
+      "title": "Full retail footer with social and legal links",
+      "category": "Footer",
+      "tags": [
+        "footer",
+        "ecommerce",
+        "social",
+        "unsubscribe"
+      ],
+      "file": "items/footer-app-and-legal.json",
+      "htmlFile": "items/footer-app-and-legal.html"
+    },
+    {
+      "slug": "footer-gdpr-compliance-notice",
+      "kind": "section",
+      "title": "GDPR and B2B subscription provenance footer",
+      "category": "Footer",
+      "tags": [
+        "footer",
+        "gdpr",
+        "compliance",
+        "b2b"
+      ],
+      "file": "items/footer-gdpr-compliance-notice.json",
+      "htmlFile": "items/footer-gdpr-compliance-notice.html"
+    },
+    {
       "slug": "footer-legal-unsubscribe",
       "kind": "section",
       "title": "Legal address and unsubscribe footer",
@@ -158,6 +473,48 @@
       ],
       "file": "items/footer-legal-unsubscribe.json",
       "htmlFile": "items/footer-legal-unsubscribe.html"
+    },
+    {
+      "slug": "footer-minimal-transactional",
+      "kind": "section",
+      "title": "Minimal transactional security footer",
+      "category": "Footer",
+      "tags": [
+        "footer",
+        "transactional",
+        "minimal",
+        "security"
+      ],
+      "file": "items/footer-minimal-transactional.json",
+      "htmlFile": "items/footer-minimal-transactional.html"
+    },
+    {
+      "slug": "footer-two-col-brand-links",
+      "kind": "section",
+      "title": "Two-column brand address and quick links footer",
+      "category": "Footer",
+      "tags": [
+        "footer",
+        "two-col",
+        "links",
+        "legal"
+      ],
+      "file": "items/footer-two-col-brand-links.json",
+      "htmlFile": "items/footer-two-col-brand-links.html"
+    },
+    {
+      "slug": "header-brand-pill-badge",
+      "kind": "section",
+      "title": "Brand wordmark with right status badge",
+      "category": "Header",
+      "tags": [
+        "header",
+        "badge",
+        "split",
+        "brand"
+      ],
+      "file": "items/header-brand-pill-badge.json",
+      "htmlFile": "items/header-brand-pill-badge.html"
     },
     {
       "slug": "header-logo-centered",
@@ -173,6 +530,34 @@
       "htmlFile": "items/header-logo-centered.html"
     },
     {
+      "slug": "header-centered-nav-row",
+      "kind": "section",
+      "title": "Centered logo above category link bar",
+      "category": "Header",
+      "tags": [
+        "header",
+        "centered",
+        "navigation",
+        "ecommerce"
+      ],
+      "file": "items/header-centered-nav-row.json",
+      "htmlFile": "items/header-centered-nav-row.html"
+    },
+    {
+      "slug": "header-split-cta-button",
+      "kind": "section",
+      "title": "Header with wordmark and compact button",
+      "category": "Header",
+      "tags": [
+        "header",
+        "cta",
+        "saas",
+        "split"
+      ],
+      "file": "items/header-split-cta-button.json",
+      "htmlFile": "items/header-split-cta-button.html"
+    },
+    {
       "slug": "header-logo-nav",
       "kind": "section",
       "title": "Logo and text navigation header",
@@ -184,6 +569,34 @@
       ],
       "file": "items/header-logo-nav.json",
       "htmlFile": "items/header-logo-nav.html"
+    },
+    {
+      "slug": "header-dark-primary-band",
+      "kind": "section",
+      "title": "Solid primary color brand header band",
+      "category": "Header",
+      "tags": [
+        "header",
+        "primary",
+        "contrast",
+        "band"
+      ],
+      "file": "items/header-dark-primary-band.json",
+      "htmlFile": "items/header-dark-primary-band.html"
+    },
+    {
+      "slug": "hero-primary-color-block",
+      "kind": "section",
+      "title": "Bold primary color-block hero banner",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "color-block",
+        "primary",
+        "vml"
+      ],
+      "file": "items/hero-primary-color-block.json",
+      "htmlFile": "items/hero-primary-color-block.html"
     },
     {
       "slug": "hero-centered-cta",
@@ -200,6 +613,76 @@
       "htmlFile": "items/hero-centered-cta.html"
     },
     {
+      "slug": "hero-dual-cta-buttons",
+      "kind": "section",
+      "title": "Centered hero with primary and secondary buttons",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "dual-cta",
+        "buttons",
+        "responsive"
+      ],
+      "file": "items/hero-dual-cta-buttons.json",
+      "htmlFile": "items/hero-dual-cta-buttons.html"
+    },
+    {
+      "slug": "hero-editorial-digest-intro",
+      "kind": "section",
+      "title": "Editorial newsletter issue masthead",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "editorial",
+        "newsletter",
+        "serif"
+      ],
+      "file": "items/hero-editorial-digest-intro.json",
+      "htmlFile": "items/hero-editorial-digest-intro.html"
+    },
+    {
+      "slug": "hero-fullbleed-banner",
+      "kind": "section",
+      "title": "Full-width hero photo above headline and CTA",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "image",
+        "full-width",
+        "vml"
+      ],
+      "file": "items/hero-fullbleed-banner.json",
+      "htmlFile": "items/hero-fullbleed-banner.html"
+    },
+    {
+      "slug": "hero-metric-spotlight",
+      "kind": "section",
+      "title": "Monthly performance KPI spotlight hero",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "kpi",
+        "report",
+        "saas"
+      ],
+      "file": "items/hero-metric-spotlight.json",
+      "htmlFile": "items/hero-metric-spotlight.html"
+    },
+    {
+      "slug": "hero-countdown-event-banner",
+      "kind": "section",
+      "title": "Sale countdown tiles hero banner",
+      "category": "Hero",
+      "tags": [
+        "hero",
+        "countdown",
+        "sale",
+        "promotional"
+      ],
+      "file": "items/hero-countdown-event-banner.json",
+      "htmlFile": "items/hero-countdown-event-banner.html"
+    },
+    {
       "slug": "hero-split-image",
       "kind": "section",
       "title": "Split hero with image and button",
@@ -212,6 +695,132 @@
       ],
       "file": "items/hero-split-image.json",
       "htmlFile": "items/hero-split-image.html"
+    },
+    {
+      "slug": "pricing-feature-comparison-table",
+      "kind": "section",
+      "title": "Plan tier capability matrix table",
+      "category": "Pricing",
+      "tags": [
+        "pricing",
+        "matrix",
+        "table",
+        "comparison"
+      ],
+      "file": "items/pricing-feature-comparison-table.json",
+      "htmlFile": "items/pricing-feature-comparison-table.html"
+    },
+    {
+      "slug": "pricing-plan-upgrade-card",
+      "kind": "section",
+      "title": "Single highlighted Pro upgrade offer card",
+      "category": "Pricing",
+      "tags": [
+        "pricing",
+        "upgrade",
+        "card",
+        "offer"
+      ],
+      "file": "items/pricing-plan-upgrade-card.json",
+      "htmlFile": "items/pricing-plan-upgrade-card.html"
+    },
+    {
+      "slug": "pricing-trial-countdown-box",
+      "kind": "section",
+      "title": "Trial expiration countdown banner",
+      "category": "Pricing",
+      "tags": [
+        "pricing",
+        "trial",
+        "countdown",
+        "saas"
+      ],
+      "file": "items/pricing-trial-countdown-box.json",
+      "htmlFile": "items/pricing-trial-countdown-box.html"
+    },
+    {
+      "slug": "pricing-two-tier-comparison",
+      "kind": "section",
+      "title": "Two-column Starter vs Pro plan cards",
+      "category": "Pricing",
+      "tags": [
+        "pricing",
+        "plans",
+        "two-col",
+        "saas"
+      ],
+      "file": "items/pricing-two-tier-comparison.json",
+      "htmlFile": "items/pricing-two-tier-comparison.html"
+    },
+    {
+      "slug": "product-bundle-cross-sell",
+      "kind": "section",
+      "title": "Cross-sell bundle recommendation strip",
+      "category": "Product",
+      "tags": [
+        "product",
+        "cross-sell",
+        "bundle",
+        "upsell"
+      ],
+      "file": "items/product-bundle-cross-sell.json",
+      "htmlFile": "items/product-bundle-cross-sell.html"
+    },
+    {
+      "slug": "product-featured-spotlight",
+      "kind": "section",
+      "title": "Featured product spotlight with sale price",
+      "category": "Product",
+      "tags": [
+        "product",
+        "spotlight",
+        "ecommerce",
+        "sale"
+      ],
+      "file": "items/product-featured-spotlight.json",
+      "htmlFile": "items/product-featured-spotlight.html"
+    },
+    {
+      "slug": "product-order-items-thumbnails",
+      "kind": "section",
+      "title": "Order confirmation line items with thumbnails",
+      "category": "Product",
+      "tags": [
+        "product",
+        "order-items",
+        "transactional",
+        "ecommerce"
+      ],
+      "file": "items/product-order-items-thumbnails.json",
+      "htmlFile": "items/product-order-items-thumbnails.html"
+    },
+    {
+      "slug": "product-abandoned-cart-items",
+      "kind": "section",
+      "title": "Saved abandoned cart items list with CTA",
+      "category": "Product",
+      "tags": [
+        "product",
+        "abandoned-cart",
+        "cart",
+        "ecommerce"
+      ],
+      "file": "items/product-abandoned-cart-items.json",
+      "htmlFile": "items/product-abandoned-cart-items.html"
+    },
+    {
+      "slug": "product-three-col-catalog",
+      "kind": "section",
+      "title": "Three-column product catalog grid",
+      "category": "Product",
+      "tags": [
+        "product",
+        "three-col",
+        "catalog",
+        "ecommerce"
+      ],
+      "file": "items/product-three-col-catalog.json",
+      "htmlFile": "items/product-three-col-catalog.html"
     },
     {
       "slug": "product-card-row",
@@ -227,10 +836,24 @@
       "htmlFile": "items/product-card-row.html"
     },
     {
+      "slug": "receipt-payout-statement",
+      "kind": "section",
+      "title": "Creator or seller payout transfer statement",
+      "category": "Receipt & Billing",
+      "tags": [
+        "receipt",
+        "payout",
+        "marketplace",
+        "fintech"
+      ],
+      "file": "items/receipt-payout-statement.json",
+      "htmlFile": "items/receipt-payout-statement.html"
+    },
+    {
       "slug": "receipt-order-summary",
       "kind": "section",
       "title": "Order invoice summary table",
-      "category": "Receipt",
+      "category": "Receipt & Billing",
       "tags": [
         "receipt",
         "invoice",
@@ -240,10 +863,206 @@
       "htmlFile": "items/receipt-order-summary.html"
     },
     {
+      "slug": "receipt-refund-processed",
+      "kind": "section",
+      "title": "Refund processed breakdown table",
+      "category": "Receipt & Billing",
+      "tags": [
+        "receipt",
+        "refund",
+        "return",
+        "transactional"
+      ],
+      "file": "items/receipt-refund-processed.json",
+      "htmlFile": "items/receipt-refund-processed.html"
+    },
+    {
+      "slug": "receipt-subscription-renewal",
+      "kind": "section",
+      "title": "SaaS subscription renewal summary card",
+      "category": "Receipt & Billing",
+      "tags": [
+        "receipt",
+        "subscription",
+        "billing",
+        "saas"
+      ],
+      "file": "items/receipt-subscription-renewal.json",
+      "htmlFile": "items/receipt-subscription-renewal.html"
+    },
+    {
+      "slug": "receipt-tax-invoice-header",
+      "kind": "section",
+      "title": "Tax invoice metadata header block",
+      "category": "Receipt & Billing",
+      "tags": [
+        "receipt",
+        "invoice",
+        "tax",
+        "b2b"
+      ],
+      "file": "items/receipt-tax-invoice-header.json",
+      "htmlFile": "items/receipt-tax-invoice-header.html"
+    },
+    {
+      "slug": "receipt-two-col-billing-shipping",
+      "kind": "section",
+      "title": "Two-column shipping and billing address block",
+      "category": "Receipt & Billing",
+      "tags": [
+        "receipt",
+        "addresses",
+        "shipping",
+        "two-col"
+      ],
+      "file": "items/receipt-two-col-billing-shipping.json",
+      "htmlFile": "items/receipt-two-col-billing-shipping.html"
+    },
+    {
+      "slug": "security-api-key-rotation",
+      "kind": "section",
+      "title": "Developer API token expiration warning",
+      "category": "Security & OTP",
+      "tags": [
+        "security",
+        "api-key",
+        "developer",
+        "rotation"
+      ],
+      "file": "items/security-api-key-rotation.json",
+      "htmlFile": "items/security-api-key-rotation.html"
+    },
+    {
+      "slug": "security-new-device-signin",
+      "kind": "section",
+      "title": "New device sign-in metadata table",
+      "category": "Security & OTP",
+      "tags": [
+        "security",
+        "login-alert",
+        "audit",
+        "device"
+      ],
+      "file": "items/security-new-device-signin.json",
+      "htmlFile": "items/security-new-device-signin.html"
+    },
+    {
+      "slug": "security-otp-verification-code",
+      "kind": "section",
+      "title": "One-time 6-digit verification code block",
+      "category": "Security & OTP",
+      "tags": [
+        "security",
+        "otp",
+        "2fa",
+        "verification"
+      ],
+      "file": "items/security-otp-verification-code.json",
+      "htmlFile": "items/security-otp-verification-code.html"
+    },
+    {
+      "slug": "security-password-changed-confirm",
+      "kind": "section",
+      "title": "Password updated confirmation alert",
+      "category": "Security & OTP",
+      "tags": [
+        "security",
+        "password",
+        "confirmation",
+        "alert"
+      ],
+      "file": "items/security-password-changed-confirm.json",
+      "htmlFile": "items/security-password-changed-confirm.html"
+    },
+    {
+      "slug": "security-magic-signin-button",
+      "kind": "section",
+      "title": "Passwordless magic link sign-in block",
+      "category": "Security & OTP",
+      "tags": [
+        "security",
+        "magic-link",
+        "auth",
+        "login"
+      ],
+      "file": "items/security-magic-signin-button.json",
+      "htmlFile": "items/security-magic-signin-button.html"
+    },
+    {
+      "slug": "shipping-carrier-tracking-card",
+      "kind": "section",
+      "title": "Carrier tracking number and ETA box",
+      "category": "Shipping & Tracking",
+      "tags": [
+        "shipping",
+        "carrier",
+        "eta",
+        "tracking"
+      ],
+      "file": "items/shipping-carrier-tracking-card.json",
+      "htmlFile": "items/shipping-carrier-tracking-card.html"
+    },
+    {
+      "slug": "shipping-step-progress-tracker",
+      "kind": "section",
+      "title": "Four-stage shipment milestone tracker",
+      "category": "Shipping & Tracking",
+      "tags": [
+        "shipping",
+        "tracker",
+        "progress",
+        "order"
+      ],
+      "file": "items/shipping-step-progress-tracker.json",
+      "htmlFile": "items/shipping-step-progress-tracker.html"
+    },
+    {
+      "slug": "shipping-pickup-ready-qr",
+      "kind": "section",
+      "title": "In-store pickup ready verification pass",
+      "category": "Shipping & Tracking",
+      "tags": [
+        "shipping",
+        "pickup",
+        "retail",
+        "pass"
+      ],
+      "file": "items/shipping-pickup-ready-qr.json",
+      "htmlFile": "items/shipping-pickup-ready-qr.html"
+    },
+    {
+      "slug": "shipping-delivery-photo-proof",
+      "kind": "section",
+      "title": "Package delivered confirmation card",
+      "category": "Shipping & Tracking",
+      "tags": [
+        "shipping",
+        "delivered",
+        "confirmation",
+        "transactional"
+      ],
+      "file": "items/shipping-delivery-photo-proof.json",
+      "htmlFile": "items/shipping-delivery-photo-proof.html"
+    },
+    {
+      "slug": "social-share-newsletter",
+      "kind": "section",
+      "title": "Forward or share newsletter issue bar",
+      "category": "Social & Apps",
+      "tags": [
+        "social",
+        "share",
+        "newsletter",
+        "forward"
+      ],
+      "file": "items/social-share-newsletter.json",
+      "htmlFile": "items/social-share-newsletter.html"
+    },
+    {
       "slug": "social-links-row",
       "kind": "section",
       "title": "Social link buttons row",
-      "category": "Social",
+      "category": "Social & Apps",
       "tags": [
         "social",
         "links",
@@ -251,6 +1070,146 @@
       ],
       "file": "items/social-links-row.json",
       "htmlFile": "items/social-links-row.html"
+    },
+    {
+      "slug": "social-community-channels",
+      "kind": "section",
+      "title": "Three-column community channels strip",
+      "category": "Social & Apps",
+      "tags": [
+        "social",
+        "community",
+        "discord",
+        "three-col"
+      ],
+      "file": "items/social-community-channels.json",
+      "htmlFile": "items/social-community-channels.html"
+    },
+    {
+      "slug": "social-trust-badges-strip",
+      "kind": "section",
+      "title": "Three-pillar ecommerce guarantee strip",
+      "category": "Social & Apps",
+      "tags": [
+        "social",
+        "trust",
+        "guarantee",
+        "ecommerce"
+      ],
+      "file": "items/social-trust-badges-strip.json",
+      "htmlFile": "items/social-trust-badges-strip.html"
+    },
+    {
+      "slug": "stats-usage-progress-bars",
+      "kind": "section",
+      "title": "Account quota and usage progress bars",
+      "category": "Stats & KPIs",
+      "tags": [
+        "stats",
+        "quota",
+        "usage",
+        "saas"
+      ],
+      "file": "items/stats-usage-progress-bars.json",
+      "htmlFile": "items/stats-usage-progress-bars.html"
+    },
+    {
+      "slug": "stats-comparison-before-after",
+      "kind": "section",
+      "title": "Before vs After ROI comparison boxes",
+      "category": "Stats & KPIs",
+      "tags": [
+        "stats",
+        "comparison",
+        "roi",
+        "before-after"
+      ],
+      "file": "items/stats-comparison-before-after.json",
+      "htmlFile": "items/stats-comparison-before-after.html"
+    },
+    {
+      "slug": "stats-three-col-kpis",
+      "kind": "section",
+      "title": "Three-column KPI metric strip",
+      "category": "Stats & KPIs",
+      "tags": [
+        "stats",
+        "kpi",
+        "metrics",
+        "three-col"
+      ],
+      "file": "items/stats-three-col-kpis.json",
+      "htmlFile": "items/stats-three-col-kpis.html"
+    },
+    {
+      "slug": "stats-weekly-activity-digest",
+      "kind": "section",
+      "title": "Weekly activity scorecard table",
+      "category": "Stats & KPIs",
+      "tags": [
+        "stats",
+        "digest",
+        "scorecard",
+        "weekly"
+      ],
+      "file": "items/stats-weekly-activity-digest.json",
+      "htmlFile": "items/stats-weekly-activity-digest.html"
+    },
+    {
+      "slug": "survey-multiple-choice-feedback",
+      "kind": "section",
+      "title": "Four-option multiple choice inbox poll",
+      "category": "Survey & NPS",
+      "tags": [
+        "survey",
+        "poll",
+        "segmentation",
+        "winback"
+      ],
+      "file": "items/survey-multiple-choice-feedback.json",
+      "htmlFile": "items/survey-multiple-choice-feedback.html"
+    },
+    {
+      "slug": "survey-five-star-rating",
+      "kind": "section",
+      "title": "One-click 5-star product review bar",
+      "category": "Survey & NPS",
+      "tags": [
+        "survey",
+        "stars",
+        "review",
+        "ecommerce"
+      ],
+      "file": "items/survey-five-star-rating.json",
+      "htmlFile": "items/survey-five-star-rating.html"
+    },
+    {
+      "slug": "survey-thumbs-binary-poll",
+      "kind": "section",
+      "title": "Quick two-button CSAT support poll",
+      "category": "Survey & NPS",
+      "tags": [
+        "survey",
+        "csat",
+        "poll",
+        "support"
+      ],
+      "file": "items/survey-thumbs-binary-poll.json",
+      "htmlFile": "items/survey-thumbs-binary-poll.html"
+    },
+    {
+      "slug": "survey-nps-zero-to-ten",
+      "kind": "section",
+      "title": "Zero-to-ten clickable NPS rating scale",
+      "category": "Survey & NPS",
+      "tags": [
+        "survey",
+        "nps",
+        "feedback",
+        "rating"
+      ],
+      "file": "items/survey-nps-zero-to-ten.json",
+      "htmlFile": "items/survey-nps-zero-to-ten.html"
     },
     {
       "slug": "testimonial-quote-box",
@@ -264,6 +1223,760 @@
       ],
       "file": "items/testimonial-quote-box.json",
       "htmlFile": "items/testimonial-quote-box.html"
+    },
+    {
+      "slug": "testimonial-case-study-metric",
+      "kind": "section",
+      "title": "Case study ROI stat with client quote",
+      "category": "Testimonial",
+      "tags": [
+        "testimonial",
+        "case-study",
+        "roi",
+        "b2b"
+      ],
+      "file": "items/testimonial-case-study-metric.json",
+      "htmlFile": "items/testimonial-case-study-metric.html"
+    },
+    {
+      "slug": "testimonial-two-col-reviews",
+      "kind": "section",
+      "title": "Two-column customer review quotes",
+      "category": "Testimonial",
+      "tags": [
+        "testimonial",
+        "two-col",
+        "quotes",
+        "responsive"
+      ],
+      "file": "items/testimonial-two-col-reviews.json",
+      "htmlFile": "items/testimonial-two-col-reviews.html"
+    },
+    {
+      "slug": "testimonial-star-review-card",
+      "kind": "section",
+      "title": "Verified 5-star customer review card",
+      "category": "Testimonial",
+      "tags": [
+        "testimonial",
+        "review",
+        "stars",
+        "social-proof"
+      ],
+      "file": "items/testimonial-star-review-card.json",
+      "htmlFile": "items/testimonial-star-review-card.html"
+    },
+    {
+      "slug": "email-ecommerce-abandoned-cart",
+      "kind": "email",
+      "title": "Abandoned cart recovery email with free-shipping bar",
+      "subject": "You left something behind (just $14 from free express shipping)",
+      "preheader": "Your Field Watch and Canvas Daypack are reserved in your bag.",
+      "category": "Ecommerce Lifecycle",
+      "tags": [
+        "ecommerce",
+        "abandoned-cart",
+        "recovery",
+        "cart"
+      ],
+      "file": "items/email-ecommerce-abandoned-cart.json",
+      "htmlFile": "items/email-ecommerce-abandoned-cart.html"
+    },
+    {
+      "slug": "email-ecommerce-back-in-stock",
+      "kind": "email",
+      "title": "Back-in-stock alert and bundle cross-sell email",
+      "subject": "Back in stock: Studio ANC Headphones (limited batch)",
+      "preheader": "Your waitlist item just restocked — bundle accessories and save 15%.",
+      "category": "Ecommerce Lifecycle",
+      "tags": [
+        "ecommerce",
+        "back-in-stock",
+        "waitlist",
+        "product"
+      ],
+      "file": "items/email-ecommerce-back-in-stock.json",
+      "htmlFile": "items/email-ecommerce-back-in-stock.html"
+    },
+    {
+      "slug": "email-ecommerce-pickup-ready",
+      "kind": "email",
+      "title": "Click-and-collect store pickup ready email",
+      "subject": "Ready for pickup: Show code PK-849 at Downtown Flagship",
+      "preheader": "Open 10 AM – 7 PM daily. Held for you through Tuesday, May 21.",
+      "category": "Ecommerce Lifecycle",
+      "tags": [
+        "ecommerce",
+        "pickup",
+        "bopis",
+        "retail"
+      ],
+      "file": "items/email-ecommerce-pickup-ready.json",
+      "htmlFile": "items/email-ecommerce-pickup-ready.html"
+    },
+    {
+      "slug": "email-ecommerce-post-purchase-review",
+      "kind": "email",
+      "title": "Post-purchase review request and loyalty points email",
+      "subject": "How did we do? Rate your recent order & earn 150 points",
+      "preheader": "Tap a star rating right inside this email to claim bonus Gold points.",
+      "category": "Ecommerce Lifecycle",
+      "tags": [
+        "ecommerce",
+        "review-request",
+        "loyalty",
+        "post-purchase"
+      ],
+      "file": "items/email-ecommerce-post-purchase-review.json",
+      "htmlFile": "items/email-ecommerce-post-purchase-review.html"
+    },
+    {
+      "slug": "email-ecommerce-vip-loyalty-reward",
+      "kind": "email",
+      "title": "VIP Gold tier unlocked reward email",
+      "subject": "You unlocked $18.50 in VIP Gold rewards!",
+      "preheader": "Redeem your points balance or share $20 with a friend.",
+      "category": "Ecommerce Lifecycle",
+      "tags": [
+        "ecommerce",
+        "vip",
+        "loyalty",
+        "retention"
+      ],
+      "file": "items/email-ecommerce-vip-loyalty-reward.json",
+      "htmlFile": "items/email-ecommerce-vip-loyalty-reward.html"
+    },
+    {
+      "slug": "email-event-invitation",
+      "kind": "email",
+      "title": "Event invitation RSVP email",
+      "subject": "Event invitation RSVP email",
+      "preheader": "Event invite email with hero headline, date/venue table, dual feature highlights, and RSVP CTA.",
+      "category": "Events & Webinars",
+      "tags": [
+        "event",
+        "invitation",
+        "rsvp"
+      ],
+      "file": "items/email-event-invitation.json",
+      "htmlFile": "items/email-event-invitation.html"
+    },
+    {
+      "slug": "email-event-conference-pass",
+      "kind": "email",
+      "title": "In-person conference attendee ticket email",
+      "subject": "Your Northstar Summit Pass (#TKT-4920) & Schedule",
+      "preheader": "Pier 27 San Francisco — doors open 8:30 AM. Calendar links inside.",
+      "category": "Events & Webinars",
+      "tags": [
+        "event",
+        "conference",
+        "ticket",
+        "pass"
+      ],
+      "file": "items/email-event-conference-pass.json",
+      "htmlFile": "items/email-event-conference-pass.html"
+    },
+    {
+      "slug": "email-event-webinar-confirmation",
+      "kind": "email",
+      "title": "Live webinar registration and speaker lineup email",
+      "subject": "You are registered: Scaling Design Systems (May 22)",
+      "preheader": "Add the session to your calendar and meet your speakers.",
+      "category": "Events & Webinars",
+      "tags": [
+        "event",
+        "webinar",
+        "speakers",
+        "registration"
+      ],
+      "file": "items/email-event-webinar-confirmation.json",
+      "htmlFile": "items/email-event-webinar-confirmation.html"
+    },
+    {
+      "slug": "email-event-post-webinar-recording",
+      "kind": "email",
+      "title": "Webinar recording replay and slides email",
+      "subject": "Replay + slides: Scaling Design Systems Workshop",
+      "preheader": "Watch the 45-minute recording and grab the key takeaways.",
+      "category": "Events & Webinars",
+      "tags": [
+        "event",
+        "replay",
+        "recording",
+        "follow-up"
+      ],
+      "file": "items/email-event-post-webinar-recording.json",
+      "htmlFile": "items/email-event-post-webinar-recording.html"
+    },
+    {
+      "slug": "email-newsletter-creator-essay",
+      "kind": "email",
+      "title": "Long-form creator essay newsletter",
+      "subject": "Essay: Designing calm interfaces that age well",
+      "preheader": "A 5-minute read from Maya Lin plus reader takeaways.",
+      "category": "Newsletter & Digest",
+      "tags": [
+        "newsletter",
+        "creator",
+        "essay",
+        "substack-style"
+      ],
+      "file": "items/email-newsletter-creator-essay.json",
+      "htmlFile": "items/email-newsletter-creator-essay.html"
+    },
+    {
+      "slug": "email-newsletter-product-roundup",
+      "kind": "email",
+      "title": "Monthly product changelog roundup email",
+      "subject": "What shipped in April: Multi-palette tokens & heatmaps",
+      "preheader": "See every new feature, release milestone, and quickstart command.",
+      "category": "Newsletter & Digest",
+      "tags": [
+        "newsletter",
+        "changelog",
+        "product-update",
+        "saas"
+      ],
+      "file": "items/email-newsletter-product-roundup.json",
+      "htmlFile": "items/email-newsletter-product-roundup.html"
+    },
+    {
+      "slug": "email-newsletter-numbered-brief",
+      "kind": "email",
+      "title": "Sunday numbered 3-story briefing email",
+      "subject": "Sunday Dispatch #48: Why teams bet on boring tech",
+      "preheader": "Zero-downtime migrations, plain-markup deliverability, and 50 onboarding calls.",
+      "category": "Newsletter & Digest",
+      "tags": [
+        "newsletter",
+        "briefing",
+        "editorial",
+        "numbered"
+      ],
+      "file": "items/email-newsletter-numbered-brief.json",
+      "htmlFile": "items/email-newsletter-numbered-brief.html"
+    },
+    {
+      "slug": "email-newsletter-curated-links",
+      "kind": "email",
+      "title": "Two-column editorial magazine roundup",
+      "subject": "This week in engineering & design systems",
+      "preheader": "Webhook retries, dark-mode tokens, community channels, and quick poll.",
+      "category": "Newsletter & Digest",
+      "tags": [
+        "newsletter",
+        "magazine",
+        "curated",
+        "two-col"
+      ],
+      "file": "items/email-newsletter-curated-links.json",
+      "htmlFile": "items/email-newsletter-curated-links.html"
+    },
+    {
+      "slug": "email-newsletter-digest",
+      "kind": "email",
+      "title": "Weekly newsletter digest email",
+      "subject": "Weekly newsletter digest email",
+      "preheader": "Newsletter with nav header, split featured story, two-column highlights, quote, social row, and footer.",
+      "category": "Newsletter & Digest",
+      "tags": [
+        "newsletter",
+        "digest",
+        "editorial"
+      ],
+      "file": "items/email-newsletter-digest.json",
+      "htmlFile": "items/email-newsletter-digest.html"
+    },
+    {
+      "slug": "email-promo-referral-program",
+      "kind": "email",
+      "title": "Customer referral Give $20 Get $20 campaign",
+      "subject": "Give $20, Get $20 for every friend you invite",
+      "preheader": "Your personal referral link is ready — no cap on rewards.",
+      "category": "Promotional & Sales",
+      "tags": [
+        "promotional",
+        "referral",
+        "viral",
+        "credits"
+      ],
+      "file": "items/email-promo-referral-program.json",
+      "htmlFile": "items/email-promo-referral-program.html"
+    },
+    {
+      "slug": "email-promo-digital-gift-card",
+      "kind": "email",
+      "title": "Digital gift card delivery email",
+      "subject": "Jordan sent you a $75.00 Atelier & Co. Gift Card!",
+      "preheader": "Your redemption code GIFT-7592-XK40 never expires.",
+      "category": "Promotional & Sales",
+      "tags": [
+        "promotional",
+        "gift-card",
+        "gift",
+        "voucher"
+      ],
+      "file": "items/email-promo-digital-gift-card.json",
+      "htmlFile": "items/email-promo-digital-gift-card.html"
+    },
+    {
+      "slug": "email-flash-sale",
+      "kind": "email",
+      "title": "Flash sale promo code email",
+      "subject": "Flash sale promo code email",
+      "preheader": "Sale campaign email with banner CTA, promo code highlight row, and two-column product showcase.",
+      "category": "Promotional & Sales",
+      "tags": [
+        "promotional",
+        "sale",
+        "coupon"
+      ],
+      "file": "items/email-flash-sale.json",
+      "htmlFile": "items/email-flash-sale.html"
+    },
+    {
+      "slug": "email-product-launch",
+      "kind": "email",
+      "title": "Product launch announcement email",
+      "subject": "Product launch announcement email",
+      "preheader": "Full launch email combining nav header, split hero, product grid, testimonial, and legal footer.",
+      "category": "Promotional & Sales",
+      "tags": [
+        "promotional",
+        "launch",
+        "product"
+      ],
+      "file": "items/email-product-launch.json",
+      "htmlFile": "items/email-product-launch.html"
+    },
+    {
+      "slug": "email-promo-annual-plan-discount",
+      "kind": "email",
+      "title": "SaaS annual plan 2-months-free campaign email",
+      "subject": "Save $120/yr: Switch to Annual & get 2 months free",
+      "preheader": "Before-vs-after ROI breakdown and full Pro vs Team comparison inside.",
+      "category": "Promotional & Sales",
+      "tags": [
+        "promotional",
+        "saas",
+        "annual-sale",
+        "upgrade"
+      ],
+      "file": "items/email-promo-annual-plan-discount.json",
+      "htmlFile": "items/email-promo-annual-plan-discount.html"
+    },
+    {
+      "slug": "email-promo-seasonal-collection",
+      "kind": "email",
+      "title": "Seasonal lookbook and 3-column catalog email",
+      "subject": "New Arrivals: Spring Studio Collection + 25% off",
+      "preheader": "Explore everyday essentials crafted for travel and focused work.",
+      "category": "Promotional & Sales",
+      "tags": [
+        "promotional",
+        "seasonal",
+        "lookbook",
+        "ecommerce"
+      ],
+      "file": "items/email-promo-seasonal-collection.json",
+      "htmlFile": "items/email-promo-seasonal-collection.html"
+    },
+    {
+      "slug": "email-saas-quota-limit-warning",
+      "kind": "email",
+      "title": "85% API quota threshold upgrade email",
+      "subject": "Heads up: Workspace has reached 85% of monthly API quota",
+      "preheader": "Review current cycle meters or unlock unlimited capacity on Pro Annual.",
+      "category": "SaaS & Billing",
+      "tags": [
+        "saas",
+        "quota",
+        "usage-alert",
+        "upsell"
+      ],
+      "file": "items/email-saas-quota-limit-warning.json",
+      "htmlFile": "items/email-saas-quota-limit-warning.html"
+    },
+    {
+      "slug": "email-saas-weekly-usage-report",
+      "kind": "email",
+      "title": "Automated weekly SaaS metrics digest email",
+      "subject": "Weekly Report: $48,920 processed (+18.4%)",
+      "preheader": "Your 7-day revenue, delivery KPIs, and activity trends.",
+      "category": "SaaS & Billing",
+      "tags": [
+        "saas",
+        "analytics",
+        "weekly-report",
+        "kpi"
+      ],
+      "file": "items/email-saas-weekly-usage-report.json",
+      "htmlFile": "items/email-saas-weekly-usage-report.html"
+    },
+    {
+      "slug": "email-saas-payment-failed-dunning",
+      "kind": "email",
+      "title": "Failed payment dunning recovery email",
+      "subject": "Action required: Payment of $49.00 could not be processed",
+      "preheader": "Update Visa ending 4242 before May 28 to keep Pro features active.",
+      "category": "SaaS & Billing",
+      "tags": [
+        "saas",
+        "dunning",
+        "billing-alert",
+        "recovery"
+      ],
+      "file": "items/email-saas-payment-failed-dunning.json",
+      "htmlFile": "items/email-saas-payment-failed-dunning.html"
+    },
+    {
+      "slug": "email-saas-subscription-renewed",
+      "kind": "email",
+      "title": "Monthly subscription invoice paid email",
+      "subject": "Receipt for your May Pro subscription ($49.00)",
+      "preheader": "Tax invoice #INV-2026-1042 is paid in full — summary inside.",
+      "category": "SaaS & Billing",
+      "tags": [
+        "saas",
+        "invoice",
+        "renewal",
+        "receipt"
+      ],
+      "file": "items/email-saas-subscription-renewed.json",
+      "htmlFile": "items/email-saas-subscription-renewed.html"
+    },
+    {
+      "slug": "email-saas-trial-ending",
+      "kind": "email",
+      "title": "SaaS free trial ending in 3 days email",
+      "subject": "3 days left on your Pro trial — keep your workspace live",
+      "preheader": "Compare Starter vs Pro plans or book 15 minutes with our team.",
+      "category": "SaaS & Billing",
+      "tags": [
+        "saas",
+        "trial",
+        "conversion",
+        "pricing"
+      ],
+      "file": "items/email-saas-trial-ending.json",
+      "htmlFile": "items/email-saas-trial-ending.html"
+    },
+    {
+      "slug": "email-security-new-login-alert",
+      "kind": "email",
+      "title": "New device login security alert email",
+      "subject": "Security alert: New sign-in from Chrome on macOS",
+      "preheader": "Review device, location, and IP details or lock your account immediately.",
+      "category": "Security & Auth",
+      "tags": [
+        "security",
+        "alert",
+        "device",
+        "audit"
+      ],
+      "file": "items/email-security-new-login-alert.json",
+      "htmlFile": "items/email-security-new-login-alert.html"
+    },
+    {
+      "slug": "email-security-magic-link",
+      "kind": "email",
+      "title": "Passwordless magic sign-in link email",
+      "subject": "Sign in to your Northstar workspace",
+      "preheader": "One-click magic sign-in link — expires in 15 minutes.",
+      "category": "Security & Auth",
+      "tags": [
+        "security",
+        "magic-link",
+        "passwordless",
+        "login"
+      ],
+      "file": "items/email-security-magic-link.json",
+      "htmlFile": "items/email-security-magic-link.html"
+    },
+    {
+      "slug": "email-security-api-key-expiring",
+      "kind": "email",
+      "title": "Production API key rotation reminder email",
+      "subject": "Action required: Production API key expires May 25",
+      "preheader": "Rotate ns_live_98a1...4f2c before May 25 to avoid webhook downtime.",
+      "category": "Security & Auth",
+      "tags": [
+        "security",
+        "api-key",
+        "developer",
+        "ops"
+      ],
+      "file": "items/email-security-api-key-expiring.json",
+      "htmlFile": "items/email-security-api-key-expiring.html"
+    },
+    {
+      "slug": "email-security-otp-code",
+      "kind": "email",
+      "title": "Two-factor 6-digit OTP verification email",
+      "subject": "482910 is your verification code",
+      "preheader": "Use code 482910 within 10 minutes to complete sign-in.",
+      "category": "Security & Auth",
+      "tags": [
+        "security",
+        "otp",
+        "2fa",
+        "code"
+      ],
+      "file": "items/email-security-otp-code.json",
+      "htmlFile": "items/email-security-otp-code.html"
+    },
+    {
+      "slug": "email-feedback-winback-offer",
+      "kind": "email",
+      "title": "Customer win-back poll and 48-hour offer email",
+      "subject": "We miss you — see what is new + 25% off to return",
+      "preheader": "Tell us what you are building next and claim 25% off.",
+      "category": "Surveys & Win-Back",
+      "tags": [
+        "feedback",
+        "winback",
+        "re-engagement",
+        "coupon"
+      ],
+      "file": "items/email-feedback-winback-offer.json",
+      "htmlFile": "items/email-feedback-winback-offer.html"
+    },
+    {
+      "slug": "email-feedback-nps-check-in",
+      "kind": "email",
+      "title": "Quarterly 0–10 NPS customer check-in email",
+      "subject": "Quick 1-click question from Jordan (Co-founder)",
+      "preheader": "Tap 0–10 right inside this email — takes two seconds.",
+      "category": "Surveys & Win-Back",
+      "tags": [
+        "feedback",
+        "nps",
+        "survey",
+        "check-in"
+      ],
+      "file": "items/email-feedback-nps-check-in.json",
+      "htmlFile": "items/email-feedback-nps-check-in.html"
+    },
+    {
+      "slug": "email-feedback-support-csat",
+      "kind": "email",
+      "title": "Support ticket closed CSAT rating email",
+      "subject": "Ticket #SUP-1928 resolved — how did Elena do?",
+      "preheader": "One click lets our support team know if your issue is solved.",
+      "category": "Surveys & Win-Back",
+      "tags": [
+        "feedback",
+        "csat",
+        "support",
+        "ticket"
+      ],
+      "file": "items/email-feedback-support-csat.json",
+      "htmlFile": "items/email-feedback-support-csat.html"
+    },
+    {
+      "slug": "email-invoice-receipt",
+      "kind": "email",
+      "title": "Billing invoice paid email",
+      "subject": "Billing invoice paid email",
+      "preheader": "Invoice receipt email featuring paid status badge, itemized billing table, and support footer.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "invoice",
+        "billing"
+      ],
+      "file": "items/email-invoice-receipt.json",
+      "htmlFile": "items/email-invoice-receipt.html"
+    },
+    {
+      "slug": "email-order-confirmation",
+      "kind": "email",
+      "title": "Order confirmation receipt email",
+      "subject": "Order confirmation receipt email",
+      "preheader": "Complete transactional order confirmation with line-item receipt table and footer.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "order",
+        "receipt"
+      ],
+      "file": "items/email-order-confirmation.json",
+      "htmlFile": "items/email-order-confirmation.html"
+    },
+    {
+      "slug": "email-shipping-dispatched",
+      "kind": "email",
+      "title": "Order shipped tracking notification email",
+      "subject": "Your order #NS-4092 is on the way!",
+      "preheader": "Arriving Thursday via UPS Express — track your package live.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "shipping",
+        "tracking",
+        "order"
+      ],
+      "file": "items/email-shipping-dispatched.json",
+      "htmlFile": "items/email-shipping-dispatched.html"
+    },
+    {
+      "slug": "email-shipping-delivered-proof",
+      "kind": "email",
+      "title": "Package delivered confirmation and review email",
+      "subject": "Delivered: Your order #NS-4092 has arrived",
+      "preheader": "Left at Front Porch at 2:14 PM — let us know how everything looks.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "delivered",
+        "proof",
+        "review"
+      ],
+      "file": "items/email-shipping-delivered-proof.json",
+      "htmlFile": "items/email-shipping-delivered-proof.html"
+    },
+    {
+      "slug": "email-shipping-out-for-delivery",
+      "kind": "email",
+      "title": "Package out for delivery today email",
+      "subject": "Out for delivery today: Order #NS-4092",
+      "preheader": "Your courier is in your neighborhood — arriving by 7:00 PM.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "delivery",
+        "shipping",
+        "eta"
+      ],
+      "file": "items/email-shipping-out-for-delivery.json",
+      "htmlFile": "items/email-shipping-out-for-delivery.html"
+    },
+    {
+      "slug": "email-password-reset",
+      "kind": "email",
+      "title": "Password reset security email",
+      "subject": "Password reset security email",
+      "preheader": "Focused security email with alert callout, bulletproof reset button, and expiry notice.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "security",
+        "password"
+      ],
+      "file": "items/email-password-reset.json",
+      "htmlFile": "items/email-password-reset.html"
+    },
+    {
+      "slug": "email-refund-confirmation",
+      "kind": "email",
+      "title": "Return received and refund issued email",
+      "subject": "Refund issued: $106.33 credited to your Visa",
+      "preheader": "Your return #RET-309 has been processed — funds arrive in 3–5 days.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "refund",
+        "return",
+        "billing"
+      ],
+      "file": "items/email-refund-confirmation.json",
+      "htmlFile": "items/email-refund-confirmation.html"
+    },
+    {
+      "slug": "email-marketplace-payout-sent",
+      "kind": "email",
+      "title": "Seller payout bank transfer confirmation",
+      "subject": "Payout sent: $1,558.00 is on the way to your bank",
+      "preheader": "Transfer #PO-7721 covering 18 orders has been initiated.",
+      "category": "Transactional & Orders",
+      "tags": [
+        "transactional",
+        "payout",
+        "marketplace",
+        "seller"
+      ],
+      "file": "items/email-marketplace-payout-sent.json",
+      "htmlFile": "items/email-marketplace-payout-sent.html"
+    },
+    {
+      "slug": "email-welcome-community-member",
+      "kind": "email",
+      "title": "Community and forum welcome email",
+      "subject": "Welcome to the community! Where to start",
+      "preheader": "Introduce yourself on Discord, browse top threads, and grab starter kits.",
+      "category": "Welcome & Onboarding",
+      "tags": [
+        "welcome",
+        "community",
+        "discord",
+        "forum"
+      ],
+      "file": "items/email-welcome-community-member.json",
+      "htmlFile": "items/email-welcome-community-member.html"
+    },
+    {
+      "slug": "email-welcome-founder-letter",
+      "kind": "email",
+      "title": "Personal founder welcome letter email",
+      "subject": "Welcome aboard — a quick personal note",
+      "preheader": "Three quick tips to get the most out of your new workspace.",
+      "category": "Welcome & Onboarding",
+      "tags": [
+        "welcome",
+        "founder",
+        "personal",
+        "onboarding"
+      ],
+      "file": "items/email-welcome-founder-letter.json",
+      "htmlFile": "items/email-welcome-founder-letter.html"
+    },
+    {
+      "slug": "email-welcome-ecommerce-perk",
+      "kind": "email",
+      "title": "Retail welcome email with 25% voucher",
+      "subject": "Welcome! Here is 25% off your first order",
+      "preheader": "Use code WELCOME25 at checkout plus free returns on every order.",
+      "category": "Welcome & Onboarding",
+      "tags": [
+        "welcome",
+        "ecommerce",
+        "coupon",
+        "retail"
+      ],
+      "file": "items/email-welcome-ecommerce-perk.json",
+      "htmlFile": "items/email-welcome-ecommerce-perk.html"
+    },
+    {
+      "slug": "email-welcome-account-setup",
+      "kind": "email",
+      "title": "SaaS workspace setup and CSM intro email",
+      "subject": "Your workspace is live — next steps inside",
+      "preheader": "Connect your first project and meet your dedicated onboarding specialist.",
+      "category": "Welcome & Onboarding",
+      "tags": [
+        "welcome",
+        "saas",
+        "setup",
+        "csm"
+      ],
+      "file": "items/email-welcome-account-setup.json",
+      "htmlFile": "items/email-welcome-account-setup.html"
+    },
+    {
+      "slug": "email-welcome-onboarding",
+      "kind": "email",
+      "title": "Welcome onboarding email",
+      "subject": "Welcome onboarding email",
+      "preheader": "Full welcome email with header, centered hero, 3-step guide, CTA strip, and legal footer.",
+      "category": "Welcome & Onboarding",
+      "tags": [
+        "welcome",
+        "onboarding",
+        "full-email"
+      ],
+      "file": "items/email-welcome-onboarding.json",
+      "htmlFile": "items/email-welcome-onboarding.html"
     }
   ]
 }

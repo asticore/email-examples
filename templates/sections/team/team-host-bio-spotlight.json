@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "team-host-bio-spotlight",
+    "kind": "section",
+    "category": "team",
+    "title": "Editorial author bio footer box",
+    "description": "Newsletter writer biography card with portrait, short background blurb, and archive link.",
+    "tags": [
+      "team",
+      "author",
+      "bio",
+      "newsletter"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};\">\n      <tr>\n        <td width=\"72\" valign=\"top\" style=\"padding:18px 0 18px 18px;\">\n          <img src=\"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Maya Lin\" width=\"56\" style=\"display:block;width:56px;height:56px;border-radius:28px;border:0;\" />\n        </td>\n        <td valign=\"top\" style=\"padding:18px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:14px;font-weight:bold;color:{{color.text}};\">Written by Maya Lin</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding:4px 0 8px 0;\">Editor-in-chief covering software craft, resilient architecture, and calm design systems.</div>\n          <a href=\"https://example.com/author/maya\" style=\"font-size:12px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Browse all 48 essays &rarr;</a>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

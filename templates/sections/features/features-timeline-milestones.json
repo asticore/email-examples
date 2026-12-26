@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "features-timeline-milestones",
+    "kind": "section",
+    "category": "features",
+    "title": "Changelog and onboarding milestone timeline",
+    "description": "Left-bordered vertical timeline table highlighting release dates or onboarding phases.",
+    "tags": [
+      "features",
+      "timeline",
+      "changelog",
+      "roadmap"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};\">\n    <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;color:{{color.text}};padding-bottom:16px;\">Release timeline</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};\">\n      <tr>\n        <td style=\"padding:0 0 18px 18px;font-family:Arial,Helvetica,sans-serif;\">\n          <span style=\"display:inline-block;padding:2px 8px;background-color:{{color.surface2}};color:{{color.primary}};font-size:11px;font-weight:bold;\">v3.4 &middot; Today</span>\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-top:4px;\">Multi-palette token engine</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-top:2px;\">Preview and export templates with primary, accent, and secondary roles.</div>\n        </td>\n      </tr>\n      <tr>\n        <td style=\"padding:0 0 18px 18px;font-family:Arial,Helvetica,sans-serif;\">\n          <span style=\"display:inline-block;padding:2px 8px;background-color:{{color.bg}};color:{{color.secondary}};font-size:11px;font-weight:bold;\">v3.3 &middot; Last week</span>\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-top:4px;\">Responsive mobile table stacking</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-top:2px;\">Added progressive media-query stacking for 375px iOS and Android clients.</div>\n        </td>\n      </tr>\n      <tr>\n        <td style=\"padding:0 0 0 18px;font-family:Arial,Helvetica,sans-serif;\">\n          <span style=\"display:inline-block;padding:2px 8px;background-color:{{color.bg}};color:{{color.muted}};font-size:11px;font-weight:bold;\">v3.2 &middot; April</span>\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-top:4px;\">Automated HTML5 tag linter</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-top:2px;\">Guaranteed legacy client compatibility across every section in the catalog.</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

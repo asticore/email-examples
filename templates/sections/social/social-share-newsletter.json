@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "social-share-newsletter",
+    "kind": "section",
+    "category": "social",
+    "title": "Forward or share newsletter issue bar",
+    "description": "Editorial sharing prompt with one-click share links for X, LinkedIn, and email forwarding.",
+    "tags": [
+      "social",
+      "share",
+      "newsletter",
+      "forward"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:18px 32px;background-color:{{color.surface2}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack em-center\" align=\"left\" style=\"font-size:13px;font-weight:bold;color:{{color.text}};\">Enjoyed this dispatch? Share it with a teammate:</td>\n        <td class=\"em-stack em-center\" align=\"right\" style=\"font-size:12px;padding-top:4px;\">\n          <a href=\"https://example.com/share/x\" style=\"color:{{color.primary}};font-weight:bold;text-decoration:underline;\">Post on X</a>\n          &nbsp;&middot;&nbsp;\n          <a href=\"https://example.com/share/li\" style=\"color:{{color.secondary}};font-weight:bold;text-decoration:underline;\">LinkedIn</a>\n          &nbsp;&middot;&nbsp;\n          <a href=\"https://example.com/share/copy\" style=\"color:{{color.text}};font-weight:bold;text-decoration:underline;\">Copy link</a>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

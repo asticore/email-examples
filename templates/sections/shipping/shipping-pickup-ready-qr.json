@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-pickup-ready-qr",
+    "kind": "section",
+    "category": "shipping",
+    "title": "In-store pickup ready verification pass",
+    "description": "Click-and-collect pickup card displaying large Pickup Code, store address, and hold deadline.",
+    "tags": [
+      "shipping",
+      "pickup",
+      "retail",
+      "pass"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:2px solid {{color.primary}};\">\n      <tr>\n        <td class=\"em-stack\" width=\"35%\" align=\"center\" valign=\"middle\" bgcolor=\"{{color.primary}}\" style=\"padding:22px 14px;background-color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;color:{{color.onPrimary}};\">\n          <div style=\"font-size:11px;text-transform:uppercase;letter-spacing:1px;\">Pickup Code</div>\n          <div style=\"font-family:'Courier New',Courier,monospace;font-size:26px;font-weight:bold;letter-spacing:2px;padding-top:6px;\">PK-849</div>\n        </td>\n        <td class=\"em-stack\" width=\"65%\" valign=\"middle\" style=\"padding:18px 20px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Ready at Downtown Flagship</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};\">210 Pine Street &middot; Open daily 10 AM &ndash; 7 PM<br />Bring a photo ID. Held through <strong>Tuesday, May 21</strong>.</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

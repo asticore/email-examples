@@ -1,20 +1,34 @@
 {
   "sections": [
+    { "id": "announcement", "label": "Announcement" },
     { "id": "header", "label": "Header" },
     { "id": "hero", "label": "Hero" },
+    { "id": "editorial", "label": "Editorial" },
     { "id": "features", "label": "Features" },
+    { "id": "stats", "label": "Stats & KPIs" },
     { "id": "product", "label": "Product" },
-    { "id": "receipt", "label": "Receipt" },
+    { "id": "pricing", "label": "Pricing" },
+    { "id": "coupon", "label": "Coupon & Offer" },
+    { "id": "receipt", "label": "Receipt & Billing" },
+    { "id": "shipping", "label": "Shipping & Tracking" },
+    { "id": "security", "label": "Security & OTP" },
+    { "id": "event", "label": "Event & Schedule" },
+    { "id": "survey", "label": "Survey & NPS" },
     { "id": "testimonial", "label": "Testimonial" },
+    { "id": "team", "label": "Author & Signature" },
     { "id": "cta", "label": "CTA" },
-    { "id": "social", "label": "Social" },
+    { "id": "social", "label": "Social & Apps" },
     { "id": "footer", "label": "Footer" }
   ],
   "emails": [
-    { "id": "welcome", "label": "Welcome" },
-    { "id": "newsletter", "label": "Newsletter" },
-    { "id": "transactional", "label": "Transactional" },
-    { "id": "promotional", "label": "Promotional" },
-    { "id": "event", "label": "Event" }
+    { "id": "welcome", "label": "Welcome & Onboarding" },
+    { "id": "newsletter", "label": "Newsletter & Digest" },
+    { "id": "transactional", "label": "Transactional & Orders" },
+    { "id": "security", "label": "Security & Auth" },
+    { "id": "saas", "label": "SaaS & Billing" },
+    { "id": "ecommerce", "label": "Ecommerce Lifecycle" },
+    { "id": "promotional", "label": "Promotional & Sales" },
+    { "id": "event", "label": "Events & Webinars" },
+    { "id": "feedback", "label": "Surveys & Win-Back" }
   ]
 }

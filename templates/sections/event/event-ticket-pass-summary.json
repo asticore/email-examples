@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "event-ticket-pass-summary",
+    "kind": "section",
+    "category": "event",
+    "title": "Event registration ticket pass block",
+    "description": "Confirmed attendee pass showing badge tier, confirmation code, venue address, and calendar links.",
+    "tags": [
+      "event",
+      "ticket",
+      "pass",
+      "confirmation"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:2px solid {{color.primary}};\">\n      <tr>\n        <td style=\"padding:22px;font-family:Arial,Helvetica,sans-serif;\">\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n            <tr>\n              <td align=\"left\" style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1.2px;\">All-Access Attendee Pass</td>\n              <td align=\"right\" style=\"font-family:'Courier New',Courier,monospace;font-size:13px;font-weight:bold;color:{{color.text}};\">#TKT-4920</td>\n            </tr>\n          </table>\n          <div style=\"font-size:20px;font-weight:bold;color:{{color.text}};padding:8px 0 4px 0;\">Alex Rivera &mdash; Northstar Summit</div>\n          <div style=\"font-size:13px;color:{{color.muted}};padding-bottom:14px;\">Pier 27 Pavilion, San Francisco &middot; Doors open 8:30 AM</div>\n          <a href=\"https://example.com/cal/ics\" style=\"font-size:13px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Add to Apple / Outlook Calendar</a>\n          &nbsp;&middot;&nbsp;\n          <a href=\"https://example.com/cal/google\" style=\"font-size:13px;font-weight:bold;color:{{color.secondary}};text-decoration:underline;\">Add to Google Calendar</a>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

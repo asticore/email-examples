@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-promo-annual-plan-discount",
+    "kind": "email",
+    "category": "promotional",
+    "title": "SaaS annual plan 2-months-free campaign email",
+    "subject": "Save $120/yr: Switch to Annual & get 2 months free",
+    "preheader": "Before-vs-after ROI breakdown and full Pro vs Team comparison inside.",
+    "description": "B2B upgrade campaign pairing solid primary color-block hero, Before/After ROI cards, plan matrix table, and case-study quote.",
+    "tags": [
+      "promotional",
+      "saas",
+      "annual-sale",
+      "upgrade"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "hero-primary-color-block"
+    },
+    {
+      "$section": "stats-comparison-before-after"
+    },
+    {
+      "$section": "pricing-feature-comparison-table"
+    },
+    {
+      "$section": "testimonial-case-study-metric"
+    },
+    {
+      "$section": "footer-gdpr-compliance-notice"
+    }
+  ]
+}

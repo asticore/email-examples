@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-promo-referral-program",
+    "kind": "email",
+    "category": "promotional",
+    "title": "Customer referral Give $20 Get $20 campaign",
+    "subject": "Give $20, Get $20 for every friend you invite",
+    "preheader": "Your personal referral link is ready — no cap on rewards.",
+    "description": "Viral referral campaign combining referral link card, 3-step how-it-works row, two-column customer reviews, and share strip.",
+    "tags": [
+      "promotional",
+      "referral",
+      "viral",
+      "credits"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    {
+      "$section": "coupon-referral-reward-card"
+    },
+    {
+      "$section": "features-three-col-grid"
+    },
+    {
+      "$section": "testimonial-two-col-reviews"
+    },
+    {
+      "$section": "social-share-newsletter"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

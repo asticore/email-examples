@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-saas-weekly-usage-report",
+    "kind": "email",
+    "category": "saas",
+    "title": "Automated weekly SaaS metrics digest email",
+    "subject": "Weekly Report: $48,920 processed (+18.4%)",
+    "preheader": "Your 7-day revenue, delivery KPIs, and activity trends.",
+    "description": "Automated SaaS analytics email pairing KPI spotlight hero, 3-column stat tiles, weekly scorecard table, and mobile app download bar.",
+    "tags": [
+      "saas",
+      "analytics",
+      "weekly-report",
+      "kpi"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "hero-metric-spotlight"
+    },
+    {
+      "$section": "stats-three-col-kpis"
+    },
+    {
+      "$section": "stats-weekly-activity-digest"
+    },
+    {
+      "$section": "cta-app-download-badges"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

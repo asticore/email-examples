@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-shipping-delivered-proof",
+    "kind": "email",
+    "category": "transactional",
+    "title": "Package delivered confirmation and review email",
+    "subject": "Delivered: Your order #NS-4092 has arrived",
+    "preheader": "Left at Front Porch at 2:14 PM — let us know how everything looks.",
+    "description": "Post-delivery confirmation pairing drop-off proof card, order items, 1-click 5-star review bar, and guarantee strip.",
+    "tags": [
+      "transactional",
+      "delivered",
+      "proof",
+      "review"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "shipping-delivery-photo-proof"
+    },
+    {
+      "$section": "product-order-items-thumbnails"
+    },
+    {
+      "$section": "survey-five-star-rating"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

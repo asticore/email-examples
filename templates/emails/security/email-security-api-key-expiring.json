@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-security-api-key-expiring",
+    "kind": "email",
+    "category": "security",
+    "title": "Production API key rotation reminder email",
+    "subject": "Action required: Production API key expires May 25",
+    "preheader": "Rotate ns_live_98a1...4f2c before May 25 to avoid webhook downtime.",
+    "description": "Developer ops email combining API key expiration table, CLI rotation snippet, and minimal transactional footer.",
+    "tags": [
+      "security",
+      "api-key",
+      "developer",
+      "ops"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "security-api-key-rotation"
+    },
+    {
+      "$section": "editorial-code-snippet-box"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

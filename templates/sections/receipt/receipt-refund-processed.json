@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-refund-processed",
+    "kind": "section",
+    "category": "receipt",
+    "title": "Refund processed breakdown table",
+    "description": "Transactional refund notice listing returned items, refund amount, and bank settlement window.",
+    "tags": [
+      "receipt",
+      "refund",
+      "return",
+      "transactional"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:14px;\">\n      <tr bgcolor=\"{{color.bg}}\">\n        <td style=\"padding:12px 16px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Refunded Item</td>\n        <td align=\"right\" style=\"padding:12px 16px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Credit</td>\n      </tr>\n      <tr>\n        <td style=\"padding:12px 16px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Canvas Daypack (Return #RET-309)</td>\n        <td align=\"right\" style=\"padding:12px 16px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">$98.00</td>\n      </tr>\n      <tr>\n        <td style=\"padding:12px 16px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Tax Refunded</td>\n        <td align=\"right\" style=\"padding:12px 16px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">$8.33</td>\n      </tr>\n      <tr bgcolor=\"{{color.surface2}}\">\n        <td style=\"padding:12px 16px;font-weight:bold;color:{{color.primary}};\">Total Refunded to Visa &bull;&bull;4242</td>\n        <td align=\"right\" style=\"padding:12px 16px;font-size:16px;font-weight:bold;color:{{color.primary}};\">$106.33</td>\n      </tr>\n    </table>\n    <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.muted}};padding-top:10px;\">Funds typically appear on your statement within 3&ndash;5 business days.</div>\n  </td>\n</tr>"
+}

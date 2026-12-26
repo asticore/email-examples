@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-refund-confirmation",
+    "kind": "email",
+    "category": "transactional",
+    "title": "Return received and refund issued email",
+    "subject": "Refund issued: $106.33 credited to your Visa",
+    "preheader": "Your return #RET-309 has been processed — funds arrive in 3–5 days.",
+    "description": "Clear refund receipt email with itemized credit breakdown, billing FAQ blocks, and distraction-free transactional footer.",
+    "tags": [
+      "transactional",
+      "refund",
+      "return",
+      "billing"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "receipt-refund-processed"
+    },
+    {
+      "$section": "editorial-faq-blocks"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

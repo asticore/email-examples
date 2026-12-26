@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "features-two-by-two-matrix",
+    "kind": "section",
+    "category": "features",
+    "title": "Two-by-two capability card grid",
+    "description": "Four bordered feature tiles arranged in two table rows with tricolor top accent borders.",
+    "tags": [
+      "features",
+      "grid",
+      "cards",
+      "multi-color"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin-bottom:14px;\">\n      <tr>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};border-top:3px solid {{color.primary}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Instant API Sync</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};\">Pull templates over JSON or raw HTML into any CMS in one request.</div>\n        </td>\n        <td class=\"em-stack-gap\" width=\"4%\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};border-top:3px solid {{color.accent}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Custom Brand Tokens</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};\">Map primary, accent, and secondary hex values at send time.</div>\n        </td>\n      </tr>\n    </table>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};border-top:3px solid {{color.secondary}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Bulletproof VML CTAs</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};\">Rounded buttons retain shape and click target in Outlook 2016+.</div>\n        </td>\n        <td class=\"em-stack-gap\" width=\"4%\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};border-top:3px solid {{color.primary}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Lightweight Payload</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};\">Clean markup stays well under Gmail 102 KB clipping thresholds.</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

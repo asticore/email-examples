@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "slug": "email-promo-seasonal-collection",
+    "kind": "email",
+    "category": "promotional",
+    "title": "Seasonal lookbook and 3-column catalog email",
+    "subject": "New Arrivals: Spring Studio Collection + 25% off",
+    "preheader": "Explore everyday essentials crafted for travel and focused work.",
+    "description": "Visual retail campaign with top ribbon, nav header, full-bleed hero, 3-column catalog, dashed voucher code, and guarantee strip.",
+    "tags": [
+      "promotional",
+      "seasonal",
+      "lookbook",
+      "ecommerce"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-top-promo-bar"
+    },
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "hero-fullbleed-banner"
+    },
+    {
+      "$section": "product-three-col-catalog"
+    },
+    {
+      "$section": "coupon-dashed-code-box"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-app-and-legal"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-newsletter-product-roundup",
+    "kind": "email",
+    "category": "newsletter",
+    "title": "Monthly product changelog roundup email",
+    "subject": "What shipped in April: Multi-palette tokens & heatmaps",
+    "preheader": "See every new feature, release milestone, and quickstart command.",
+    "description": "Product release newsletter combining split header, alternating feature rows, release timeline, CLI snippet, and CTA banner.",
+    "tags": [
+      "newsletter",
+      "changelog",
+      "product-update",
+      "saas"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "hero-split-image"
+    },
+    {
+      "$section": "features-alternating-rows"
+    },
+    {
+      "$section": "features-timeline-milestones"
+    },
+    {
+      "$section": "cta-split-banner-action"
+    },
+    {
+      "$section": "footer-gdpr-compliance-notice"
+    }
+  ]
+}

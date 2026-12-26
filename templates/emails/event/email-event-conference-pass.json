@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-event-conference-pass",
+    "kind": "email",
+    "category": "event",
+    "title": "In-person conference attendee ticket email",
+    "subject": "Your Northstar Summit Pass (#TKT-4920) & Schedule",
+    "preheader": "Pier 27 San Francisco — doors open 8:30 AM. Calendar links inside.",
+    "description": "Attendee check-in pass email with ticket badge card, time-slotted agenda, venue FAQ, and mobile companion app links.",
+    "tags": [
+      "event",
+      "conference",
+      "ticket",
+      "pass"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-dark-primary-band"
+    },
+    {
+      "$section": "event-ticket-pass-summary"
+    },
+    {
+      "$section": "event-agenda-schedule-table"
+    },
+    {
+      "$section": "editorial-faq-blocks"
+    },
+    {
+      "$section": "cta-app-download-badges"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

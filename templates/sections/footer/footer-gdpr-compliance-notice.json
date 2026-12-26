@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-gdpr-compliance-notice",
+    "kind": "section",
+    "category": "footer",
+    "title": "GDPR and B2B subscription provenance footer",
+    "description": "Compliance-ready B2B footer stating recipient opt-in reason, DPO contact, and instant opt-out.",
+    "tags": [
+      "footer",
+      "gdpr",
+      "compliance",
+      "b2b"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.bg}}\" style=\"padding:24px 32px;border-top:1px solid {{color.border}};background-color:{{color.bg}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:17px;color:{{color.muted}};\">\n    You are receiving this email because your work address was registered for a Northstar workspace or product update list. You may <a href=\"https://example.com/preferences\" style=\"color:{{color.primary}};text-decoration:underline;\">update topic frequency</a> or <a href=\"https://example.com/unsubscribe\" style=\"color:{{color.primary}};text-decoration:underline;\">unsubscribe with one click</a> at any time.<br /><br />\n    Northstar GmbH &amp; Co. &middot; Privacy &amp; Data Protection: privacy@example.com &middot; 120 Market Street, San Francisco, CA 94105\n  </td>\n</tr>"
+}

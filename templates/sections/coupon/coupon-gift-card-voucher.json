@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "coupon-gift-card-voucher",
+    "kind": "section",
+    "category": "coupon",
+    "title": "Digital gift card voucher panel",
+    "description": "Styled gift card presentation table displaying dollar value, sender message, and redemption PIN.",
+    "tags": [
+      "coupon",
+      "gift-card",
+      "voucher",
+      "ecommerce"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.primary}}\" style=\"background-color:{{color.primary}};border-radius:10px;\">\n      <tr>\n        <td style=\"padding:26px;font-family:Arial,Helvetica,sans-serif;color:{{color.onPrimary}};\">\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n            <tr>\n              <td align=\"left\" style=\"font-size:12px;text-transform:uppercase;letter-spacing:1.5px;\">Digital Gift Card</td>\n              <td align=\"right\" style=\"font-size:28px;font-weight:bold;color:{{color.accent}};\">$75.00</td>\n            </tr>\n          </table>\n          <div style=\"font-family:Georgia,Times,serif;font-size:17px;font-style:italic;padding:16px 0;\">&ldquo;Happy birthday! Treat yourself to something great for your desk.&rdquo; &mdash; Jordan</div>\n          <div style=\"font-family:'Courier New',Courier,monospace;font-size:14px;background-color:#111827;color:#ffffff;padding:10px 14px;letter-spacing:2px;\">CODE: GIFT-7592-XK40</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

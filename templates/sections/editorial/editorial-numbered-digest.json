@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-numbered-digest",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Numbered three-story weekly link digest",
+    "description": "Clean 01 / 02 / 03 curated reading list using table number badges and divider borders.",
+    "tags": [
+      "editorial",
+      "digest",
+      "numbered",
+      "newsletter"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td colspan=\"2\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;letter-spacing:1px;padding-bottom:14px;border-bottom:1px solid {{color.border}};\">Top Reads This Week</td>\n      </tr>\n      <tr>\n        <td width=\"44\" valign=\"top\" style=\"padding:16px 0;border-bottom:1px solid {{color.border}};font-family:Georgia,Times,serif;font-size:22px;font-weight:bold;color:{{color.primary}};\">01</td>\n        <td valign=\"top\" style=\"padding:16px 0;border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n          <a href=\"https://example.com/1\" style=\"font-size:16px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Zero-downtime schema migrations in practice</a>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-top:4px;\">Expand-and-contract patterns for busy Postgres tables without locking writes.</div>\n        </td>\n      </tr>\n      <tr>\n        <td width=\"44\" valign=\"top\" style=\"padding:16px 0;border-bottom:1px solid {{color.border}};font-family:Georgia,Times,serif;font-size:22px;font-weight:bold;color:{{color.accent}};\">02</td>\n        <td valign=\"top\" style=\"padding:16px 0;border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n          <a href=\"https://example.com/2\" style=\"font-size:16px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Why email deliverability starts with plain markup</a>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-top:4px;\">Keeping payload weight under 102 KB prevents Gmail clipping and boosts inbox placement.</div>\n        </td>\n      </tr>\n      <tr>\n        <td width=\"44\" valign=\"top\" style=\"padding:16px 0;font-family:Georgia,Times,serif;font-size:22px;font-weight:bold;color:{{color.secondary}};\">03</td>\n        <td valign=\"top\" style=\"padding:16px 0;font-family:Arial,Helvetica,sans-serif;\">\n          <a href=\"https://example.com/3\" style=\"font-size:16px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Field notes from 50 customer onboarding calls</a>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-top:4px;\">Small friction fixes in the first five minutes doubled week-two retention.</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

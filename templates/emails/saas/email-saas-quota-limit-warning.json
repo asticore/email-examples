@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-saas-quota-limit-warning",
+    "kind": "email",
+    "category": "saas",
+    "title": "85% API quota threshold upgrade email",
+    "subject": "Heads up: Workspace has reached 85% of monthly API quota",
+    "preheader": "Review current cycle meters or unlock unlimited capacity on Pro Annual.",
+    "description": "Proactive usage threshold email displaying nested progress bars, Pro annual upgrade card, and tier capability matrix.",
+    "tags": [
+      "saas",
+      "quota",
+      "usage-alert",
+      "upsell"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "announcement-urgent-alert"
+    },
+    {
+      "$section": "stats-usage-progress-bars"
+    },
+    {
+      "$section": "pricing-plan-upgrade-card"
+    },
+    {
+      "$section": "pricing-feature-comparison-table"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

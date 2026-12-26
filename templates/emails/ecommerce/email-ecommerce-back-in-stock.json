@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-ecommerce-back-in-stock",
+    "kind": "email",
+    "category": "ecommerce",
+    "title": "Back-in-stock alert and bundle cross-sell email",
+    "subject": "Back in stock: Studio ANC Headphones (limited batch)",
+    "preheader": "Your waitlist item just restocked — bundle accessories and save 15%.",
+    "description": "Restock alert email featuring top promo strip, product spotlight card, 15%-off accessory bundle strip, and two-column buyer reviews.",
+    "tags": [
+      "ecommerce",
+      "back-in-stock",
+      "waitlist",
+      "product"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-top-promo-bar"
+    },
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "product-featured-spotlight"
+    },
+    {
+      "$section": "product-bundle-cross-sell"
+    },
+    {
+      "$section": "testimonial-two-col-reviews"
+    },
+    {
+      "$section": "footer-app-and-legal"
+    }
+  ]
+}

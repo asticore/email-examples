@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "slug": "email-feedback-nps-check-in",
+    "kind": "email",
+    "category": "feedback",
+    "title": "Quarterly 0–10 NPS customer check-in email",
+    "subject": "Quick 1-click question from Jordan (Co-founder)",
+    "preheader": "Tap 0–10 right inside this email — takes two seconds.",
+    "description": "High-response NPS check-in pairing personal founder note, clickable 0–10 table score bar, and founder signature.",
+    "tags": [
+      "feedback",
+      "nps",
+      "survey",
+      "check-in"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "editorial-letter-body"
+    },
+    {
+      "$section": "survey-nps-zero-to-ten"
+    },
+    {
+      "$section": "team-founder-signature"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "slug": "email-ecommerce-vip-loyalty-reward",
+    "kind": "email",
+    "category": "ecommerce",
+    "title": "VIP Gold tier unlocked reward email",
+    "subject": "You unlocked $18.50 in VIP Gold rewards!",
+    "preheader": "Redeem your points balance or share $20 with a friend.",
+    "description": "Customer retention email highlighting VIP loyalty balance, referral reward card, 2-column product showcase, and trust strip.",
+    "tags": [
+      "ecommerce",
+      "vip",
+      "loyalty",
+      "retention"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-top-promo-bar"
+    },
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "coupon-loyalty-points-balance"
+    },
+    {
+      "$section": "product-card-row"
+    },
+    {
+      "$section": "coupon-referral-reward-card"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-app-and-legal"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-two-col-billing-shipping",
+    "kind": "section",
+    "category": "receipt",
+    "title": "Two-column shipping and billing address block",
+    "description": "Order metadata block displaying Shipping Address and Delivery Method alongside Billing Address.",
+    "tags": [
+      "receipt",
+      "addresses",
+      "shipping",
+      "two-col"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;\">\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;letter-spacing:1px;padding-bottom:6px;\">Shipping Address</div>\n          <strong style=\"color:{{color.text}};\">Alex Rivera</strong><br />\n          <span style=\"color:{{color.muted}};\">742 Evergreen Terrace, Apt 4B<br />Portland, OR 97205<br />Express Courier (2&ndash;3 days)</span>\n        </td>\n        <td class=\"em-stack-gap\" width=\"4%\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;\">\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;letter-spacing:1px;padding-bottom:6px;\">Payment &amp; Billing</div>\n          <strong style=\"color:{{color.text}};\">Mastercard &bull;&bull;&bull;&bull; 8819</strong><br />\n          <span style=\"color:{{color.muted}};\">Alex Rivera<br />120 Market St, Suite 400<br />San Francisco, CA 94105</span>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

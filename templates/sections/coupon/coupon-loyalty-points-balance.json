@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "coupon-loyalty-points-balance",
+    "kind": "section",
+    "category": "coupon",
+    "title": "VIP loyalty points balance and tier bar",
+    "description": "Rewards balance summary showing available points, dollar value, and Gold status progress.",
+    "tags": [
+      "coupon",
+      "loyalty",
+      "rewards",
+      "vip"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};\">\n      <tr>\n        <td style=\"padding:20px;font-family:Arial,Helvetica,sans-serif;\">\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"padding-bottom:12px;\">\n            <tr>\n              <td align=\"left\">\n                <div style=\"font-size:11px;font-weight:bold;color:{{color.accent}};text-transform:uppercase;letter-spacing:1px;\">Gold Member Rewards</div>\n                <div style=\"font-size:24px;font-weight:bold;color:{{color.text}};padding-top:2px;\">1,850 Points <span style=\"font-size:14px;color:{{color.primary}};\">($18.50 credit)</span></div>\n              </td>\n              <td align=\"right\" valign=\"middle\">\n                <a href=\"https://example.com/rewards\" style=\"display:inline-block;padding:8px 14px;background-color:{{color.primary}};color:{{color.onPrimary}};font-size:12px;font-weight:bold;text-decoration:none;border-radius:5px;\">Redeem</a>\n              </td>\n            </tr>\n          </table>\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.border}}\">\n            <tr><td width=\"74%\" bgcolor=\"{{color.accent}}\" style=\"height:6px;font-size:6px;line-height:6px;\">&nbsp;</td><td width=\"26%\" style=\"height:6px;font-size:6px;line-height:6px;\">&nbsp;</td></tr>\n          </table>\n          <div style=\"font-size:12px;color:{{color.muted}};padding-top:6px;\">Earn 150 more points to unlock Platinum Free Overnight Shipping.</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

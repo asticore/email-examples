@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "survey-five-star-rating",
+    "kind": "section",
+    "category": "survey",
+    "title": "One-click 5-star product review bar",
+    "description": "Five bordered star buttons enabling instant post-purchase rating from any email client.",
+    "tags": [
+      "survey",
+      "stars",
+      "review",
+      "ecommerce"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:28px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};padding-bottom:6px;\">How are you enjoying your Studio Headphones?</div>\n    <div style=\"font-size:13px;color:{{color.muted}};padding-bottom:18px;\">Tap a star rating below to share quick feedback:</div>\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"6\" border=\"0\" style=\"border-collapse:separate;\">\n      <tr>\n        <td align=\"center\" bgcolor=\"{{color.bg}}\" style=\"border:1px solid {{color.border}};border-radius:6px;background-color:{{color.bg}};\"><a href=\"https://example.com/review?stars=1\" style=\"display:block;padding:10px 14px;font-size:16px;font-weight:bold;color:{{color.accent}};text-decoration:none;\">1 &#9733;</a></td><td align=\"center\" bgcolor=\"{{color.bg}}\" style=\"border:1px solid {{color.border}};border-radius:6px;background-color:{{color.bg}};\"><a href=\"https://example.com/review?stars=2\" style=\"display:block;padding:10px 14px;font-size:16px;font-weight:bold;color:{{color.accent}};text-decoration:none;\">2 &#9733;</a></td><td align=\"center\" bgcolor=\"{{color.bg}}\" style=\"border:1px solid {{color.border}};border-radius:6px;background-color:{{color.bg}};\"><a href=\"https://example.com/review?stars=3\" style=\"display:block;padding:10px 14px;font-size:16px;font-weight:bold;color:{{color.accent}};text-decoration:none;\">3 &#9733;</a></td><td align=\"center\" bgcolor=\"{{color.bg}}\" style=\"border:1px solid {{color.border}};border-radius:6px;background-color:{{color.bg}};\"><a href=\"https://example.com/review?stars=4\" style=\"display:block;padding:10px 14px;font-size:16px;font-weight:bold;color:{{color.accent}};text-decoration:none;\">4 &#9733;</a></td><td align=\"center\" bgcolor=\"{{color.bg}}\" style=\"border:1px solid {{color.border}};border-radius:6px;background-color:{{color.bg}};\"><a href=\"https://example.com/review?stars=5\" style=\"display:block;padding:10px 14px;font-size:16px;font-weight:bold;color:{{color.accent}};text-decoration:none;\">5 &#9733;</a></td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

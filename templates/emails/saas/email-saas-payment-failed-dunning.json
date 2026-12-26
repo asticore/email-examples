@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-saas-payment-failed-dunning",
+    "kind": "email",
+    "category": "saas",
+    "title": "Failed payment dunning recovery email",
+    "subject": "Action required: Payment of $49.00 could not be processed",
+    "preheader": "Update Visa ending 4242 before May 28 to keep Pro features active.",
+    "description": "Dunning recovery email with urgent billing alert, subscription summary card, split update-card CTA, and FAQ.",
+    "tags": [
+      "saas",
+      "dunning",
+      "billing-alert",
+      "recovery"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-dark-primary-band"
+    },
+    {
+      "$section": "announcement-urgent-alert"
+    },
+    {
+      "$section": "receipt-subscription-renewal"
+    },
+    {
+      "$section": "cta-split-banner-action"
+    },
+    {
+      "$section": "editorial-faq-blocks"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

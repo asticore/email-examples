@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-feedback-support-csat",
+    "kind": "email",
+    "category": "feedback",
+    "title": "Support ticket closed CSAT rating email",
+    "subject": "Ticket #SUP-1928 resolved — how did Elena do?",
+    "preheader": "One click lets our support team know if your issue is solved.",
+    "description": "Post-support CSAT survey email with binary Yes/Follow-up poll, specialist contact card, and minimal transactional footer.",
+    "tags": [
+      "feedback",
+      "csat",
+      "support",
+      "ticket"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "survey-thumbs-binary-poll"
+    },
+    {
+      "$section": "team-account-manager-card"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

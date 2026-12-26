@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "cta-split-banner-action",
+    "kind": "section",
+    "category": "cta",
+    "title": "Split tinted call-to-action card",
+    "description": "Two-column CTA panel pairing left headline and subcopy with a right bulletproof VML button.",
+    "tags": [
+      "cta",
+      "split",
+      "card",
+      "responsive"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};\">\n      <tr>\n        <td class=\"em-stack\" width=\"64%\" valign=\"middle\" style=\"padding:22px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Ready to put this into production?</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};\">Export standalone HTML or pull directly via JSON manifest.</div>\n        </td>\n        <td class=\"em-stack\" width=\"36%\" align=\"right\" valign=\"middle\" style=\"padding:22px;\">\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/start\" style=\"height:44px;v-text-anchor:middle;width:155px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Get started</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/start\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Get started</a>\n<!--<![endif]-->\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

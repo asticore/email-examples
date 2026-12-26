@@ -8,15 +8,19 @@
   <style>
     .site-header { position: sticky; top: 0; z-index: 20; background: var(--sh-bg, #fff); border-bottom: 1px solid var(--sh-border, #e2e8f0); }
     html[data-theme="dark"] .site-header { background: var(--sh-bg, #0b1020); }
-    .swatch { width: 22px; height: 22px; border-radius: 999px; border: 1.5px solid rgba(148,163,184,.55); padding: 0; cursor: pointer; position: relative; }
-    .swatch.selected { box-shadow: 0 0 0 2px var(--sh-bg,#fff), 0 0 0 4px var(--sh-primary,#4f46e5); transform: scale(1.1); }
+    .swatch { width: 22px; height: 22px; border-radius: 999px; border: 1.5px solid rgba(148,163,184,.55); padding: 0; cursor: pointer; position: relative; transition: transform .12s ease; }
+    .swatch:hover { transform: scale(1.08); }
+    .swatch.selected { box-shadow: 0 0 0 2px var(--sh-bg,#fff), 0 0 0 4px var(--sh-primary,#4f46e5); transform: scale(1.12); }
     .swatch .ord { position: absolute; top: -5px; right: -5px; min-width: 14px; height: 14px; border-radius: 99px; background: var(--sh-primary,#4f46e5); color: #fff; font-size: 9px; font-weight: 800; line-height: 14px; text-align: center; }
     .preview-wrap { aspect-ratio: 4 / 3; overflow: hidden; background: var(--sh-surface-2, #eef2ff); border-bottom: 1px solid var(--sh-border, #e2e8f0); position: relative; cursor: pointer; }
-    .preview-wrap iframe { position: absolute; top: 0; left: 0; width: 640px; height: 480px; border: 0; transform-origin: top left; pointer-events: none; background: #fff; }
+    .preview-wrap iframe { position: absolute; top: 0; left: 0; width: 640px; height: 480px; border: 0; transform-origin: top left; pointer-events: none; background: #fff; opacity: 0; transition: opacity .16s ease; }
+    .preview-wrap iframe.is-ready { opacity: 1; }
+    .inbox-bar { border: 1px solid var(--sh-border, #e2e8f0); background: var(--sh-surface-2, #f8fafc); border-radius: 8px; padding: 10px 12px; font-size: 13px; line-height: 1.45; }
     .modal-preview { background: var(--sh-surface-2, #eef2ff); border: 1px solid var(--sh-border, #e2e8f0); border-radius: 10px; padding: 14px; display: flex; justify-content: center; overflow: auto; }
-    .modal-frame { width: 640px; max-width: 100%; height: 520px; border: 1px solid var(--sh-border, #cbd5e1); border-radius: 6px; background: #fff; transition: width .2s ease; }
-    .modal-frame.is-mobile { width: 375px; border: 10px solid #0f172a; border-radius: 26px; height: 600px; }
-    .code-box { max-height: 260px; overflow: auto; font-size: 12px; line-height: 1.5; padding: 12px; border-radius: 8px; background: var(--sh-surface-2,#f1f5f9); border: 1px solid var(--sh-border,#e2e8f0); margin: 0; }
+    .modal-frame { width: 640px; max-width: 100%; height: 540px; border: 1px solid var(--sh-border, #cbd5e1); border-radius: 6px; background: #fff; transition: width .2s ease; }
+    .modal-frame.is-mobile { width: 375px; max-width: 375px; box-sizing: content-box; border: 10px solid #0f172a; border-radius: 26px; height: 600px; }
+    .code-box { max-height: 260px; overflow: auto; font-size: 12px; line-height: 1.5; padding: 12px; border-radius: 8px; background: var(--sh-surface-2,#f1f5f9); border: 1px solid var(--sh-border,#e2e8f0); margin: 0; white-space: pre; }
+    .sec-chip { cursor: pointer; }
     #grid > .card { display: flex; flex-direction: column; height: 100%; }
     #grid > .card > .card-body { flex: 1; }
   </style>
@@ -25,10 +29,10 @@
   <header class="navbar site-header">
     <div class="center w-full stack" style="--sh-center-max:1280px; gap:0">
       <div class="w-full flex flex-wrap items-center justify-between gap-3 py-3">
-        <div class="flex items-center gap-3">
+        <div class="flex flex-wrap items-center gap-2">
           <span class="font-bold text-lg">Email Examples</span>
           <span id="total-badge" class="badge tone-primary">Loading…</span>
-          <span class="badge badge-outline">Non-HTML5 · Table Layout</span>
+          <span class="badge badge-outline">Non-HTML5 · Table Layout · 600px</span>
         </div>
         <div class="flex items-center gap-2">
           <a class="btn btn-sm btn-ghost" href="https://github.com/asticore/email-examples" target="_blank" rel="noopener">GitHub Repo</a>
@@ -41,7 +45,7 @@
           <div id="palette-swatches" class="flex flex-wrap items-center" style="gap:.4rem"></div>
           <button id="clear-colors" type="button" class="btn btn-xs btn-outline" hidden>Reset</button>
         </div>
-        <span class="text-xs text-muted">Click colors in order: 1st Primary · 2nd Accent</span>
+        <span class="text-xs text-muted">Click up to 3 colors: 1st Primary · 2nd Accent · 3rd Secondary</span>
       </div>
     </div>
   </header>
@@ -50,7 +54,7 @@
     <div class="flex flex-wrap items-center justify-between gap-3">
       <div>
         <h1 class="text-3xl font-bold">Email Template Library</h1>
-        <p class="text-muted">XHTML 1.0 Transitional, inline CSS, Outlook VML buttons, zero HTML5 tags.</p>
+        <p class="text-muted">XHTML 1.0 Transitional, 100% inline CSS, Outlook VML buttons, responsive 620px mobile stacking, zero HTML5 tags.</p>
       </div>
       <div id="kind-pills" class="cluster" style="gap:.5rem">
         <button type="button" class="btn btn-sm" data-kind="all">All</button>
@@ -60,11 +64,17 @@
     </div>
 
     <div class="flex flex-wrap items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-2" style="flex:1; min-width:240px">
-        <input id="search-input" class="input input-sm" style="max-width:300px; flex:1" type="search" placeholder="Search hero, receipt, welcome…">
-        <select id="category-select" class="select input-sm" style="max-width:200px">
+      <div class="flex flex-wrap items-center gap-2" style="flex:1; min-width:260px">
+        <input id="search-input" class="input input-sm" style="max-width:300px; flex:1" type="search" placeholder="Search hero, cart, trial, receipt, NPS…">
+        <select id="category-select" class="select input-sm" style="max-width:230px">
           <option value="all">All categories</option>
         </select>
+        <label class="flex items-center gap-1 text-xs text-muted" style="cursor:pointer; user-select:none">
+          <input id="filter-stack" type="checkbox"> Mobile stack
+        </label>
+        <label class="flex items-center gap-1 text-xs text-muted" style="cursor:pointer; user-select:none">
+          <input id="filter-vml" type="checkbox"> Outlook VML
+        </label>
       </div>
       <div id="results-count" class="text-sm text-muted">0 templates</div>
     </div>
@@ -80,22 +90,43 @@
       </div>
       <form method="dialog"><button type="submit" class="btn-close" aria-label="Close"></button></form>
     </div>
-    <div class="modal-body stack" style="gap:1rem">
-      <div class="flex items-center justify-between gap-2">
+    <div class="modal-body stack" style="gap:.9rem">
+      <div id="modal-inbox" class="inbox-bar" hidden>
+        <div><strong>Subject:</strong> <span id="modal-subject"></span></div>
+        <div class="text-muted"><strong>Preheader:</strong> <span id="modal-preheader"></span></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="flex items-center gap-1">
           <button id="device-desktop" type="button" class="btn btn-xs">Desktop · 600px</button>
           <button id="device-mobile" type="button" class="btn btn-xs btn-outline">Mobile · 375px</button>
         </div>
-        <span class="badge tone-primary">0 HTML5 tags · Table layout</span>
+        <div id="modal-badges" class="cluster" style="gap:.35rem"></div>
       </div>
+
       <div class="modal-preview">
         <iframe id="modal-frame" class="modal-frame" sandbox="allow-same-origin" title="Email preview"></iframe>
       </div>
+
       <p id="modal-desc" class="text-sm"></p>
-      <div class="flex flex-wrap items-center gap-2">
-        <button id="copy-html" type="button" class="btn btn-sm">Copy HTML</button>
-        <button id="copy-json" type="button" class="btn btn-sm btn-outline">Copy JSON</button>
-        <a id="open-html" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener">Open HTML</a>
+
+      <div id="modal-sections-wrap" class="flex flex-wrap items-center gap-1" hidden>
+        <span class="text-xs font-semibold text-muted">Composed sections:</span>
+        <div id="modal-sections" class="cluster" style="gap:.3rem"></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="copy-html" type="button" class="btn btn-sm">Copy Full HTML</button>
+          <button id="copy-rows" type="button" class="btn btn-sm btn-outline">Copy Table Rows</button>
+          <button id="copy-json" type="button" class="btn btn-sm btn-outline">Copy JSON</button>
+          <a id="open-html" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener">Open HTML</a>
+        </div>
+        <div id="code-tabs" class="flex items-center gap-1">
+          <button type="button" class="btn btn-xs" data-code="full">Full XHTML</button>
+          <button type="button" class="btn btn-xs btn-outline" data-code="rows">Rows (&lt;tr&gt;)</button>
+          <button type="button" class="btn btn-xs btn-outline" data-code="json">JSON</button>
+        </div>
       </div>
       <pre id="modal-code" class="code-box"></pre>
     </div>
@@ -103,40 +134,94 @@
 
   <script>
     const SWATCHES = {
-      indigo: '#4f46e5', purple: '#7c3aed', blue: '#2563eb', teal: '#0d9488',
-      green: '#16a34a', gold: '#ca8a04', orange: '#ea580c', red: '#dc2626', pink: '#db2777', black: '#0f172a'
+      indigo: '#4f46e5',
+      purple: '#7c3aed',
+      blue: '#2563eb',
+      cyan: '#0891b2',
+      teal: '#0d9488',
+      green: '#16a34a',
+      gold: '#b45309',
+      orange: '#ea580c',
+      red: '#dc2626',
+      pink: '#db2777',
+      slate: '#475569',
+      black: '#0f172a'
     };
-    const state = { items: [], kind: 'all', category: 'all', search: '', colors: [], shade: 'light', device: 'desktop', active: null, activeData: null };
+
+    const state = {
+      items: [],
+      catMeta: { sections: [], emails: [] },
+      kind: 'all',
+      category: 'all',
+      search: '',
+      onlyStack: false,
+      onlyVml: false,
+      colors: [],
+      shade: 'light',
+      device: 'desktop',
+      codeView: 'full',
+      active: null,
+      activeData: null
+    };
+
     const cache = new Map();
+    const mountedCards = [];
+    let io = null;
+
     const els = {
       grid: document.getElementById('grid'),
       total: document.getElementById('total-badge'),
       count: document.getElementById('results-count'),
       search: document.getElementById('search-input'),
       category: document.getElementById('category-select'),
+      filterStack: document.getElementById('filter-stack'),
+      filterVml: document.getElementById('filter-vml'),
       swatches: document.getElementById('palette-swatches'),
       clearColors: document.getElementById('clear-colors'),
       themeToggle: document.getElementById('theme-toggle'),
+      kindPills: document.getElementById('kind-pills'),
       modal: document.getElementById('item-modal'),
       modalTitle: document.getElementById('modal-title'),
       modalMeta: document.getElementById('modal-meta'),
+      modalInbox: document.getElementById('modal-inbox'),
+      modalSubject: document.getElementById('modal-subject'),
+      modalPreheader: document.getElementById('modal-preheader'),
+      modalBadges: document.getElementById('modal-badges'),
       modalDesc: document.getElementById('modal-desc'),
+      modalSectionsWrap: document.getElementById('modal-sections-wrap'),
+      modalSections: document.getElementById('modal-sections'),
       modalFrame: document.getElementById('modal-frame'),
       modalCode: document.getElementById('modal-code'),
       copyHtml: document.getElementById('copy-html'),
+      copyRows: document.getElementById('copy-rows'),
       copyJson: document.getElementById('copy-json'),
       openHtml: document.getElementById('open-html'),
+      codeTabs: document.getElementById('code-tabs'),
       devDesk: document.getElementById('device-desktop'),
       devMob: document.getElementById('device-mobile'),
     };
 
+    function blendHex(hexA, hexB, weightB) {
+      const a = hexA.replace('#', '');
+      const b = hexB.replace('#', '');
+      const ar = parseInt(a.slice(0, 2), 16), ag = parseInt(a.slice(2, 4), 16), ab = parseInt(a.slice(4, 6), 16);
+      const br = parseInt(b.slice(0, 2), 16), bg = parseInt(b.slice(2, 4), 16), bb = parseInt(b.slice(4, 6), 16);
+      const mix = (x, y) => Math.round(x * (1 - weightB) + y * weightB).toString(16).padStart(2, '0');
+      return `#${mix(ar, br)}${mix(ag, bg)}${mix(ab, bb)}`;
+    }
+
     function getTokens() {
       const dark = state.shade === 'dark';
+      const primary = SWATCHES[state.colors[0]] || '#4f46e5';
+      const accent = SWATCHES[state.colors[1]] || '#f59e0b';
+      const secondary = SWATCHES[state.colors[2]] || SWATCHES[state.colors[1]] || '#0891b2';
       return {
-        primary: SWATCHES[state.colors[0]] || '#4f46e5',
-        accent: SWATCHES[state.colors[1]] || '#f59e0b',
+        primary,
+        secondary,
+        accent,
         bg: dark ? '#0f172a' : '#f4f6f8',
         surface: dark ? '#1e293b' : '#ffffff',
+        surface2: dark ? blendHex(primary, '#1e293b', 0.82) : blendHex(primary, '#ffffff', 0.91),
         text: dark ? '#f8fafc' : '#111827',
         muted: dark ? '#cbd5e1' : '#64748b',
         border: dark ? '#334155' : '#e2e8f0',
@@ -146,7 +231,7 @@
 
     function compile(html) {
       const t = getTokens();
-      return html.replace(/\{\{color\.([\w]+)\}\}/g, (_, k) => t[k] || t.primary);
+      return (html || '').replace(/\{\{color\.([\w]+)\}\}/g, (_, k) => t[k] || t.primary);
     }
 
     async function fetchItem(file) {
@@ -163,56 +248,138 @@
         b.className = 'swatch' + (idx >= 0 ? ' selected' : '');
         b.style.background = hex;
         b.title = name;
+        b.dataset.color = name;
         if (idx >= 0) b.innerHTML = `<span class="ord">${idx + 1}</span>`;
         b.addEventListener('click', () => {
           if (idx >= 0) state.colors.splice(idx, 1);
-          else if (state.colors.length < 2) state.colors.push(name);
-          else state.colors[1] = name;
+          else if (state.colors.length < 3) state.colors.push(name);
+          else state.colors[2] = name;
+          document.documentElement.style.setProperty('--sh-primary', SWATCHES[state.colors[0]] || '#4f46e5');
           els.clearColors.hidden = !state.colors.length;
           renderSwatches();
-          render();
+          refreshLoadedFrames();
           if (els.modal.open && state.activeData) updateModalPreview();
         });
         els.swatches.appendChild(b);
       }
     }
 
+    function updateKindCounts() {
+      const secCount = state.items.filter((i) => i.kind === 'section').length;
+      const emCount = state.items.filter((i) => i.kind === 'email').length;
+      const labels = {
+        all: `All (${state.items.length})`,
+        section: `Sections (${secCount})`,
+        email: `Full Emails (${emCount})`,
+      };
+      for (const btn of els.kindPills.querySelectorAll('button[data-kind]')) {
+        btn.textContent = labels[btn.dataset.kind] || btn.textContent;
+      }
+    }
+
     function updateCategories() {
-      const cats = new Set(state.items.filter((i) => state.kind === 'all' || i.kind === state.kind).map((i) => i.category));
+      const counts = new Map();
+      const labels = new Map();
+      for (const item of state.items) {
+        if (state.kind !== 'all' && item.kind !== state.kind) continue;
+        if (state.onlyStack && !item.responsiveStack) continue;
+        if (state.onlyVml && !item.outlookVml) continue;
+        counts.set(item.category, (counts.get(item.category) || 0) + 1);
+        labels.set(item.category, item.categoryLabel || item.category);
+      }
       const prev = state.category;
       els.category.innerHTML = '<option value="all">All categories</option>';
-      for (const c of [...cats].sort()) els.category.add(new Option(c, c));
-      state.category = cats.has(prev) ? prev : 'all';
+      for (const [cat, cnt] of [...counts.entries()].sort((a, b) => (labels.get(a[0]) || a[0]).localeCompare(labels.get(b[0]) || b[0]))) {
+        els.category.add(new Option(`${labels.get(cat)} (${cnt})`, cat));
+      }
+      state.category = counts.has(prev) ? prev : 'all';
       els.category.value = state.category;
     }
 
     function scaleFrame(wrap, ifr) {
-      const s = (wrap.clientWidth || 320) / 640;
+      const w = wrap.clientWidth || 320;
+      const h = wrap.clientHeight || 240;
+      const s = w / 640;
       ifr.style.transform = `scale(${s})`;
-      ifr.style.height = `${Math.round((wrap.clientHeight || 240) / s)}px`;
+      ifr.style.height = `${Math.round(h / s)}px`;
     }
 
-    async function render() {
+    async function hydrateCard(entry) {
+      if (entry.loading) return;
+      entry.loading = true;
+      const data = await fetchItem(entry.item.file);
+      entry.data = data;
+      scaleFrame(entry.wrap, entry.ifr);
+      entry.ifr.srcdoc = compile(data.html);
+      entry.ifr.classList.add('is-ready');
+      entry.loaded = true;
+    }
+
+    function refreshLoadedFrames() {
+      for (const entry of mountedCards) {
+        if (entry.loaded && entry.data) {
+          scaleFrame(entry.wrap, entry.ifr);
+          entry.ifr.srcdoc = compile(entry.data.html);
+        }
+      }
+    }
+
+    function setupObserver() {
+      if (io) io.disconnect();
+      io = new IntersectionObserver((entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          const entry = e.target.__cardEntry;
+          if (entry && !entry.loaded) hydrateCard(entry);
+          io.unobserve(e.target);
+        }
+      }, { rootMargin: '320px 0px' });
+    }
+
+    function render() {
       const q = state.search.trim().toLowerCase();
       const list = state.items.filter((i) => {
         if (state.kind !== 'all' && i.kind !== state.kind) return false;
         if (state.category !== 'all' && i.category !== state.category) return false;
-        if (q && ![i.slug, i.title, i.category, ...(i.tags || [])].join(' ').toLowerCase().includes(q)) return false;
+        if (state.onlyStack && !i.responsiveStack) return false;
+        if (state.onlyVml && !i.outlookVml) return false;
+        if (q) {
+          const hay = [
+            i.slug, i.title, i.subject || '', i.preheader || '',
+            i.description || '', i.category, i.categoryLabel || '',
+            ...(i.tags || [])
+          ].join(' ').toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
         return true;
       });
+
       els.count.textContent = `${list.length} of ${state.items.length} templates`;
       els.grid.innerHTML = '';
+      mountedCards.length = 0;
+      setupObserver();
+
       for (const item of list) {
         const card = document.createElement('article');
         card.className = 'card';
+        card.dataset.slug = item.slug;
+        const extraBadges = [
+          item.responsiveStack ? '<span class="badge badge-outline">Mobile stack</span>' : '',
+          item.outlookVml ? '<span class="badge badge-outline">VML</span>' : ''
+        ].filter(Boolean).join('');
+        const subLine = item.kind === 'email' && item.subject
+          ? `<div class="text-xs text-muted"><strong>Subject:</strong> ${item.subject.replace(/</g, '&lt;')}</div>`
+          : '';
         card.innerHTML = `
-          <div class="preview-wrap"><iframe sandbox="allow-same-origin" tabindex="-1" title="${item.title}"></iframe></div>
-          <div class="card-body stack" style="gap:.5rem">
+          <div class="preview-wrap"><iframe sandbox="allow-same-origin" tabindex="-1" title="${item.title.replace(/"/g, '&quot;')}"></iframe></div>
+          <div class="card-body stack" style="gap:.45rem">
             <div class="cluster" style="gap:.35rem">
               <span class="badge tone-primary">${item.kind}</span>
-              <span class="badge">${item.category}</span>
+              <span class="badge">${item.categoryLabel || item.category}</span>
+              ${extraBadges}
             </div>
             <h3 class="card-title text-base font-semibold">${item.title}</h3>
+            ${subLine}
             <p class="text-sm text-muted">${item.description}</p>
           </div>
           <div class="card-footer flex items-center justify-between gap-2">
@@ -221,80 +388,149 @@
           </div>`;
         const wrap = card.querySelector('.preview-wrap');
         const ifr = card.querySelector('iframe');
+        const entry = { card, wrap, ifr, item, loaded: false, loading: false, data: null };
+        card.__cardEntry = entry;
+        mountedCards.push(entry);
+
         wrap.addEventListener('click', () => openModal(item));
         card.querySelector('button').addEventListener('click', () => openModal(item));
         els.grid.appendChild(card);
-        fetchItem(item.file).then((data) => {
-          scaleFrame(wrap, ifr);
-          ifr.srcdoc = compile(data.html);
-        });
+        io.observe(card);
       }
     }
 
+    function getActiveCodeText() {
+      if (!state.activeData) return '';
+      if (state.codeView === 'rows') return compile(state.activeData.rowHtml || state.activeData.html);
+      if (state.codeView === 'json') return JSON.stringify(state.activeData, null, 2);
+      return compile(state.activeData.html);
+    }
+
     function updateModalPreview() {
-      const compiled = compile(state.activeData.html);
-      els.modalFrame.srcdoc = compiled;
+      if (!state.activeData || !state.active) return;
+      const item = state.active;
+      els.modalMeta.textContent = `${item.kind} · ${item.categoryLabel || item.category} · ${state.shade}`;
+      els.modalFrame.srcdoc = compile(state.activeData.html);
       els.modalFrame.classList.toggle('is-mobile', state.device === 'mobile');
       els.devDesk.classList.toggle('btn-outline', state.device === 'mobile');
       els.devMob.classList.toggle('btn-outline', state.device !== 'mobile');
-      els.modalCode.textContent = compiled;
+      for (const btn of els.codeTabs.querySelectorAll('button[data-code]')) {
+        btn.classList.toggle('btn-outline', btn.dataset.code !== state.codeView);
+      }
+      els.modalCode.textContent = getActiveCodeText();
     }
 
     async function openModal(item) {
       state.active = item;
       els.modalTitle.textContent = item.title;
-      els.modalMeta.textContent = `${item.kind} · ${item.category} · ${state.shade}`;
-      els.modalDesc.textContent = item.description;
+      els.modalMeta.textContent = `${item.kind} · ${item.categoryLabel || item.category} · ${state.shade}`;
+      els.modalDesc.textContent = item.description || '';
       els.openHtml.href = item.htmlFile;
+
+      if (item.subject || item.preheader) {
+        els.modalInbox.hidden = false;
+        els.modalSubject.textContent = item.subject || item.title;
+        els.modalPreheader.textContent = item.preheader || item.description || '';
+      } else {
+        els.modalInbox.hidden = true;
+      }
+
+      const badges = ['<span class="badge tone-primary">0 HTML5 tags</span>', '<span class="badge">Table · 600px</span>'];
+      if (item.outlookVml) badges.push('<span class="badge badge-outline">Outlook VML</span>');
+      if (item.responsiveStack) badges.push('<span class="badge badge-outline">Mobile stacking</span>');
+      els.modalBadges.innerHTML = badges.join('');
+
+      if (Array.isArray(item.sections) && item.sections.length) {
+        els.modalSectionsWrap.hidden = false;
+        els.modalSections.innerHTML = '';
+        for (const secSlug of item.sections) {
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'badge badge-outline sec-chip';
+          chip.textContent = secSlug;
+          chip.addEventListener('click', () => {
+            const target = state.items.find((x) => x.slug === secSlug);
+            if (target) openModal(target);
+          });
+          els.modalSections.appendChild(chip);
+        }
+      } else {
+        els.modalSectionsWrap.hidden = true;
+      }
+
       els.modalCode.textContent = 'Loading…';
-      els.modal.showModal();
+      if (!els.modal.open) els.modal.showModal();
       state.activeData = await fetchItem(item.file);
       updateModalPreview();
+    }
+
+    function flashBtn(btn, label) {
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = label; }, 1400);
     }
 
     els.copyHtml.addEventListener('click', async () => {
       if (!state.activeData) return;
       await navigator.clipboard.writeText(compile(state.activeData.html));
-      els.copyHtml.textContent = 'Copied!';
-      setTimeout(() => (els.copyHtml.textContent = 'Copy HTML'), 1400);
+      flashBtn(els.copyHtml, 'Copy Full HTML');
+    });
+    els.copyRows.addEventListener('click', async () => {
+      if (!state.activeData) return;
+      await navigator.clipboard.writeText(compile(state.activeData.rowHtml || state.activeData.html));
+      flashBtn(els.copyRows, 'Copy Table Rows');
     });
     els.copyJson.addEventListener('click', async () => {
       if (!state.activeData) return;
       await navigator.clipboard.writeText(JSON.stringify(state.activeData, null, 2));
-      els.copyJson.textContent = 'Copied!';
-      setTimeout(() => (els.copyJson.textContent = 'Copy JSON'), 1400);
+      flashBtn(els.copyJson, 'Copy JSON');
+    });
+    els.codeTabs.addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-code]');
+      if (!b) return;
+      state.codeView = b.dataset.code;
+      if (state.activeData) updateModalPreview();
     });
     els.devDesk.addEventListener('click', () => { state.device = 'desktop'; if (state.activeData) updateModalPreview(); });
     els.devMob.addEventListener('click', () => { state.device = 'mobile'; if (state.activeData) updateModalPreview(); });
-    els.clearColors.addEventListener('click', () => { state.colors = []; els.clearColors.hidden = true; renderSwatches(); render(); if (els.modal.open && state.activeData) updateModalPreview(); });
+    els.clearColors.addEventListener('click', () => {
+      state.colors = [];
+      document.documentElement.style.setProperty('--sh-primary', '#4f46e5');
+      els.clearColors.hidden = true;
+      renderSwatches();
+      refreshLoadedFrames();
+      if (els.modal.open && state.activeData) updateModalPreview();
+    });
     els.themeToggle.addEventListener('click', () => {
       state.shade = state.shade === 'dark' ? 'light' : 'dark';
       document.documentElement.dataset.theme = state.shade;
       els.themeToggle.textContent = state.shade === 'dark' ? 'Light mode' : 'Dark mode';
-      render();
+      refreshLoadedFrames();
       if (els.modal.open && state.activeData) updateModalPreview();
     });
-    document.getElementById('kind-pills').addEventListener('click', (e) => {
+    els.kindPills.addEventListener('click', (e) => {
       const b = e.target.closest('button[data-kind]');
       if (!b) return;
       state.kind = b.dataset.kind;
-      for (const x of e.currentTarget.querySelectorAll('button')) x.classList.toggle('btn-outline', x !== b);
+      for (const x of els.kindPills.querySelectorAll('button')) x.classList.toggle('btn-outline', x !== b);
       updateCategories();
       render();
     });
     els.search.addEventListener('input', (e) => { state.search = e.target.value; render(); });
     els.category.addEventListener('change', (e) => { state.category = e.target.value; render(); });
+    els.filterStack.addEventListener('change', (e) => { state.onlyStack = e.target.checked; updateCategories(); render(); });
+    els.filterVml.addEventListener('change', (e) => { state.onlyVml = e.target.checked; updateCategories(); render(); });
     window.addEventListener('resize', () => {
-      document.querySelectorAll('.preview-wrap').forEach((w) => {
-        const f = w.querySelector('iframe');
-        if (f) scaleFrame(w, f);
-      });
+      for (const entry of mountedCards) {
+        if (entry.loaded) scaleFrame(entry.wrap, entry.ifr);
+      }
     });
 
     renderSwatches();
     fetch('./catalog.json').then((r) => r.json()).then((cat) => {
       state.items = cat.items || [];
+      state.catMeta = cat.categories || { sections: [], emails: [] };
       els.total.textContent = `${state.items.length} items`;
+      updateKindCounts();
       updateCategories();
       render();
     });

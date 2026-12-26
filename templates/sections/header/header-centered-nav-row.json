@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-centered-nav-row",
+    "kind": "section",
+    "category": "header",
+    "title": "Centered logo above category link bar",
+    "description": "Retail and editorial header stacking a centered brand wordmark above four navigation links.",
+    "tags": [
+      "header",
+      "centered",
+      "navigation",
+      "ecommerce"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px 16px 32px;border-bottom:1px solid {{color.border}};background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td align=\"center\" style=\"font-family:Georgia,Times,serif;font-size:24px;font-weight:bold;color:{{color.text}};letter-spacing:1px;padding-bottom:14px;\">ATELIER &amp; CO.</td>\n      </tr>\n      <tr>\n        <td align=\"center\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;text-transform:uppercase;letter-spacing:1px;border-top:1px solid {{color.border}};padding-top:12px;\">\n          <a href=\"https://example.com/new\" style=\"color:{{color.primary}};text-decoration:none;padding:0 10px;\">New In</a>\n          <a href=\"https://example.com/apparel\" style=\"color:{{color.text}};text-decoration:none;padding:0 10px;\">Apparel</a>\n          <a href=\"https://example.com/objects\" style=\"color:{{color.text}};text-decoration:none;padding:0 10px;\">Objects</a>\n          <a href=\"https://example.com/sale\" style=\"color:{{color.accent}};text-decoration:none;padding:0 10px;\">Sale</a>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

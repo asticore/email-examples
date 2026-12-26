@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "coupon-dashed-code-box",
+    "kind": "section",
+    "category": "coupon",
+    "title": "Dashed promo code voucher box",
+    "description": "Centered dashed-border coupon block with bold monospace discount code, expiry date, and redeem button.",
+    "tags": [
+      "coupon",
+      "promo-code",
+      "discount",
+      "voucher"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:2px dashed {{color.primary}};\">\n      <tr>\n        <td align=\"center\" style=\"padding:26px 20px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:12px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;letter-spacing:1.4px;\">Subscriber Exclusive &middot; 25% Off</div>\n          <div style=\"font-family:'Courier New',Courier,monospace;font-size:28px;font-weight:bold;color:{{color.primary}};letter-spacing:4px;padding:10px 0;\">WELCOME25</div>\n          <div style=\"font-size:12px;color:{{color.muted}};padding-bottom:18px;\">Valid through Sunday at midnight on orders over $50.</div>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/redeem?code=WELCOME25\" style=\"height:44px;v-text-anchor:middle;width:220px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Apply code at checkout</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/redeem?code=WELCOME25\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Apply code at checkout</a>\n<!--<![endif]-->\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

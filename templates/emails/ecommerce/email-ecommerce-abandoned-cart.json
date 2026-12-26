@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-ecommerce-abandoned-cart",
+    "kind": "email",
+    "category": "ecommerce",
+    "title": "Abandoned cart recovery email with free-shipping bar",
+    "subject": "You left something behind (just $14 from free express shipping)",
+    "preheader": "Your Field Watch and Canvas Daypack are reserved in your bag.",
+    "description": "Cart recovery email combining free-shipping progress bar, saved cart items with thumbnails, verified 5-star review, and guarantee strip.",
+    "tags": [
+      "ecommerce",
+      "abandoned-cart",
+      "recovery",
+      "cart"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-shipping-threshold"
+    },
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "product-abandoned-cart-items"
+    },
+    {
+      "$section": "testimonial-star-review-card"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-app-and-legal"
+    }
+  ]
+}

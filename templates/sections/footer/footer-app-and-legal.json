@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-app-and-legal",
+    "kind": "section",
+    "category": "footer",
+    "title": "Full retail footer with social and legal links",
+    "description": "Comprehensive ecommerce footer combining social row, customer care links, postal address, and 1-click unsubscribe.",
+    "tags": [
+      "footer",
+      "ecommerce",
+      "social",
+      "unsubscribe"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:28px 32px;border-top:1px solid {{color.border}};background-color:{{color.bg}};font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:19px;color:{{color.muted}};\">\n    <div style=\"padding-bottom:12px;font-weight:bold;\">\n      <a href=\"https://example.com/shop\" style=\"color:{{color.text}};text-decoration:none;padding:0 8px;\">Shop</a> &middot;\n      <a href=\"https://example.com/returns\" style=\"color:{{color.text}};text-decoration:none;padding:0 8px;\">Returns</a> &middot;\n      <a href=\"https://example.com/stores\" style=\"color:{{color.text}};text-decoration:none;padding:0 8px;\">Stores</a> &middot;\n      <a href=\"https://example.com/support\" style=\"color:{{color.text}};text-decoration:none;padding:0 8px;\">Support</a>\n    </div>\n    <div style=\"padding-bottom:10px;\">Atelier &amp; Co. &middot; 210 Pine Street, Portland, OR 97205</div>\n    <div>\n      <a href=\"https://example.com/privacy\" style=\"color:{{color.muted}};text-decoration:underline;\">Privacy</a> &nbsp;|&nbsp;\n      <a href=\"https://example.com/preferences\" style=\"color:{{color.primary}};text-decoration:underline;\">Preferences</a> &nbsp;|&nbsp;\n      <a href=\"https://example.com/unsubscribe\" style=\"color:{{color.primary}};text-decoration:underline;\">Unsubscribe</a>\n    </div>\n  </td>\n</tr>"
+}

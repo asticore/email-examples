@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-delivery-photo-proof",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Package delivered confirmation card",
+    "description": "Delivered status block with timestamp, drop-off location note, and missing-package help link.",
+    "tags": [
+      "shipping",
+      "delivered",
+      "confirmation",
+      "transactional"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};\">\n      <tr>\n        <td style=\"padding:22px;font-family:Arial,Helvetica,sans-serif;\">\n          <span style=\"display:inline-block;padding:3px 10px;background-color:{{color.secondary}};color:#ffffff;font-size:11px;font-weight:bold;text-transform:uppercase;border-radius:10px;\">Delivered</span>\n          <div style=\"font-size:20px;font-weight:bold;color:{{color.text}};padding:10px 0 4px 0;\">Your package has arrived</div>\n          <div style=\"font-size:13px;line-height:20px;color:{{color.muted}};\">Left at: <strong>Front Porch / Covered Entry</strong> at 2:14 PM today.<br />Order #NS-4092 &middot; Signed by: Contactless Drop-off</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

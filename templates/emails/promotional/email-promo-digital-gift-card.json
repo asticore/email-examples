@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "slug": "email-promo-digital-gift-card",
+    "kind": "email",
+    "category": "promotional",
+    "title": "Digital gift card delivery email",
+    "subject": "Jordan sent you a $75.00 Atelier & Co. Gift Card!",
+    "preheader": "Your redemption code GIFT-7592-XK40 never expires.",
+    "description": "Gift card delivery email featuring styled voucher panel, top product picks to spend it on, and retail guarantee footer.",
+    "tags": [
+      "promotional",
+      "gift-card",
+      "gift",
+      "voucher"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "coupon-gift-card-voucher"
+    },
+    {
+      "$section": "product-three-col-catalog"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-app-and-legal"
+    }
+  ]
+}

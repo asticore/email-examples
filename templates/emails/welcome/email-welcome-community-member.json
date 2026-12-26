@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "slug": "email-welcome-community-member",
+    "kind": "email",
+    "category": "welcome",
+    "title": "Community and forum welcome email",
+    "subject": "Welcome to the community! Where to start",
+    "preheader": "Introduce yourself on Discord, browse top threads, and grab starter kits.",
+    "description": "Community onboarding email featuring centered hero, Discord/Forum/GitHub cards, top weekly reads, and preferences footer.",
+    "tags": [
+      "welcome",
+      "community",
+      "discord",
+      "forum"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    {
+      "$section": "hero-centered-cta"
+    },
+    {
+      "$section": "social-community-channels"
+    },
+    {
+      "$section": "editorial-numbered-digest"
+    },
+    {
+      "$section": "footer-legal-unsubscribe"
+    }
+  ]
+}

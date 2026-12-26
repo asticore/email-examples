@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-welcome-account-setup",
+    "kind": "email",
+    "category": "welcome",
+    "title": "SaaS workspace setup and CSM intro email",
+    "subject": "Your workspace is live — next steps inside",
+    "preheader": "Connect your first project and meet your dedicated onboarding specialist.",
+    "description": "Guided SaaS onboarding email with dual-CTA hero, 2x2 capability matrix, quickstart CLI snippet, and account manager booking card.",
+    "tags": [
+      "welcome",
+      "saas",
+      "setup",
+      "csm"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "hero-dual-cta-buttons"
+    },
+    {
+      "$section": "features-two-by-two-matrix"
+    },
+    {
+      "$section": "editorial-code-snippet-box"
+    },
+    {
+      "$section": "team-account-manager-card"
+    },
+    {
+      "$section": "footer-gdpr-compliance-notice"
+    }
+  ]
+}

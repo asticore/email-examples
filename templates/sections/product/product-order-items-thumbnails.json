@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "product-order-items-thumbnails",
+    "kind": "section",
+    "category": "product",
+    "title": "Order confirmation line items with thumbnails",
+    "description": "Itemized order fulfillment table pairing product photos, SKU variants, quantities, and line totals.",
+    "tags": [
+      "product",
+      "order-items",
+      "transactional",
+      "ecommerce"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:18px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-top:1px solid {{color.border}};\">\n      <tr>\n        <td width=\"68\" style=\"padding:14px 0;border-bottom:1px solid {{color.border}};\"><img src=\"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=480&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Headphones\" width=\"56\" style=\"display:block;width:56px;height:auto;border-radius:4px;\" /></td>\n        <td style=\"padding:14px 10px;border-bottom:1px solid {{color.border}};font-size:14px;color:{{color.text}};\"><strong>Studio ANC Headphones</strong><br /><span style=\"font-size:12px;color:{{color.muted}};\">Color: Midnight &middot; Qty: 1</span></td>\n        <td align=\"right\" style=\"padding:14px 0;border-bottom:1px solid {{color.border}};font-size:14px;font-weight:bold;color:{{color.text}};\">$159.00</td>\n      </tr>\n      <tr>\n        <td width=\"68\" style=\"padding:14px 0;border-bottom:1px solid {{color.border}};\"><img src=\"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=480&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Brass Lamp\" width=\"56\" style=\"display:block;width:56px;height:auto;border-radius:4px;\" /></td>\n        <td style=\"padding:14px 10px;border-bottom:1px solid {{color.border}};font-size:14px;color:{{color.text}};\"><strong>Brass Desk Lamp</strong><br /><span style=\"font-size:12px;color:{{color.muted}};\">Finish: Brushed &middot; Qty: 1</span></td>\n        <td align=\"right\" style=\"padding:14px 0;border-bottom:1px solid {{color.border}};font-size:14px;font-weight:bold;color:{{color.text}};\">$145.00</td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

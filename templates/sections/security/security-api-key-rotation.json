@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "security-api-key-rotation",
+    "kind": "section",
+    "category": "security",
+    "title": "Developer API token expiration warning",
+    "description": "Technical security notice showing masked API key prefix, expiration date, and Rotate Key CTA.",
+    "tags": [
+      "security",
+      "api-key",
+      "developer",
+      "rotation"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <span style=\"display:inline-block;padding:3px 8px;background-color:{{color.surface2}};color:{{color.primary}};font-size:11px;font-weight:bold;text-transform:uppercase;\">Developer Security</span>\n    <div style=\"font-size:20px;font-weight:bold;color:{{color.text}};padding:10px 0 6px 0;\">Production API key expires in 7 days</div>\n    <div style=\"font-size:14px;line-height:21px;color:{{color.muted}};padding-bottom:16px;\">Rotate your key before <strong>May 25, 00:00 UTC</strong> so automated webhooks and integrations stay connected.</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"border:1px solid {{color.border}};margin-bottom:18px;\">\n      <tr>\n        <td style=\"padding:12px 14px;font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">Key: <strong>ns_live_98a1&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;4f2c</strong></td>\n        <td align=\"right\" style=\"padding:12px 14px;font-size:12px;color:{{color.accent}};font-weight:bold;\">Expires May 25</td>\n      </tr>\n    </table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/settings/keys\" style=\"height:44px;v-text-anchor:middle;width:175px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Rotate API key</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/settings/keys\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Rotate API key</a>\n<!--<![endif]-->\n  </td>\n</tr>"
+}

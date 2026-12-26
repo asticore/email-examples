@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-security-magic-link",
+    "kind": "email",
+    "category": "security",
+    "title": "Passwordless magic sign-in link email",
+    "subject": "Sign in to your Northstar workspace",
+    "preheader": "One-click magic sign-in link — expires in 15 minutes.",
+    "description": "Passwordless authentication email featuring bulletproof VML login button, raw fallback URL, and minimal security footer.",
+    "tags": [
+      "security",
+      "magic-link",
+      "passwordless",
+      "login"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "security-magic-signin-button"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

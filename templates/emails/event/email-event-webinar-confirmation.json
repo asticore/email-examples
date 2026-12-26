@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-event-webinar-confirmation",
+    "kind": "email",
+    "category": "event",
+    "title": "Live webinar registration and speaker lineup email",
+    "subject": "You are registered: Scaling Design Systems (May 22)",
+    "preheader": "Add the session to your calendar and meet your speakers.",
+    "description": "Webinar confirmation email pairing calendar date card, 2-column speaker bios, agenda schedule, and workshop CTA.",
+    "tags": [
+      "event",
+      "webinar",
+      "speakers",
+      "registration"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    {
+      "$section": "event-date-calendar-card"
+    },
+    {
+      "$section": "event-speaker-lineup-two-col"
+    },
+    {
+      "$section": "event-agenda-schedule-table"
+    },
+    {
+      "$section": "cta-dark-secondary-card"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

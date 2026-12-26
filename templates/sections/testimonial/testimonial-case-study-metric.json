@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "testimonial-case-study-metric",
+    "kind": "section",
+    "category": "testimonial",
+    "title": "Case study ROI stat with client quote",
+    "description": "Split social-proof banner combining a bold +142% conversion stat box with an executive quote.",
+    "tags": [
+      "testimonial",
+      "case-study",
+      "roi",
+      "b2b"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};\">\n      <tr>\n        <td class=\"em-stack\" width=\"32%\" align=\"center\" valign=\"middle\" bgcolor=\"{{color.primary}}\" style=\"padding:22px 14px;background-color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;color:{{color.onPrimary}};\">\n          <div style=\"font-size:32px;font-weight:bold;\">+142%</div>\n          <div style=\"font-size:11px;text-transform:uppercase;letter-spacing:1px;padding-top:4px;\">Trial Conversions</div>\n        </td>\n        <td class=\"em-stack\" width=\"68%\" valign=\"middle\" style=\"padding:20px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-family:Georgia,Times,serif;font-size:15px;line-height:22px;font-style:italic;color:{{color.text}};padding-bottom:8px;\">&ldquo;Automated onboarding digests and quota alerts transformed how trials activate.&rdquo;</div>\n          <div style=\"font-size:12px;font-weight:bold;color:{{color.primary}};\">Liam Carter &mdash; VP Revenue, Vertex</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-welcome-ecommerce-perk",
+    "kind": "email",
+    "category": "welcome",
+    "title": "Retail welcome email with 25% voucher",
+    "subject": "Welcome! Here is 25% off your first order",
+    "preheader": "Use code WELCOME25 at checkout plus free returns on every order.",
+    "description": "Ecommerce welcome email pairing category nav header, dashed 25% coupon box, 3-column bestseller grid, and guarantee strip.",
+    "tags": [
+      "welcome",
+      "ecommerce",
+      "coupon",
+      "retail"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "hero-fullbleed-banner"
+    },
+    {
+      "$section": "coupon-dashed-code-box"
+    },
+    {
+      "$section": "product-three-col-catalog"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-app-and-legal"
+    }
+  ]
+}

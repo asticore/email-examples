@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-security-otp-code",
+    "kind": "email",
+    "category": "security",
+    "title": "Two-factor 6-digit OTP verification email",
+    "subject": "482910 is your verification code",
+    "preheader": "Use code 482910 within 10 minutes to complete sign-in.",
+    "description": "Focused 2FA code email with dark brand header, large spaced monospace OTP box, and security provenance footer.",
+    "tags": [
+      "security",
+      "otp",
+      "2fa",
+      "code"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-dark-primary-band"
+    },
+    {
+      "$section": "security-otp-verification-code"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

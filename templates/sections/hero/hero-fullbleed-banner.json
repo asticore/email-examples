@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-fullbleed-banner",
+    "kind": "section",
+    "category": "hero",
+    "title": "Full-width hero photo above headline and CTA",
+    "description": "Edge-to-edge 600px banner image followed by centered display copy and bulletproof VML button.",
+    "tags": [
+      "hero",
+      "image",
+      "full-width",
+      "vml"
+    ]
+  },
+  "html": "<tr>\n  <td bgcolor=\"{{color.surface}}\" style=\"padding:0;background-color:{{color.surface}};\">\n    <img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Modern studio workspace\" width=\"600\" style=\"display:block;width:100%;max-width:600px;height:auto;border:0;\" />\n  </td>\n</tr>\n<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:32px 36px 36px 36px;background-color:{{color.surface}};\">\n    <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.secondary}};text-transform:uppercase;letter-spacing:1.5px;padding-bottom:8px;\">Workspace 3.0</div>\n    <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:34px;font-weight:bold;color:{{color.text}};padding-bottom:12px;\">Designed for calm, focused teamwork</div>\n    <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:{{color.muted}};padding-bottom:24px;\">Faster search, cleaner permissions, and automated weekly digests across your entire organization.</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/release\" style=\"height:44px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">See what is new</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/release\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">See what is new</a>\n<!--<![endif]-->\n  </td>\n</tr>"
+}

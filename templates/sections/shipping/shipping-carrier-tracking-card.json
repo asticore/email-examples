@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-carrier-tracking-card",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Carrier tracking number and ETA box",
+    "description": "Shipment details card showing estimated arrival date, carrier name, tracking code, and live Track button.",
+    "tags": [
+      "shipping",
+      "carrier",
+      "eta",
+      "tracking"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border:1px solid {{color.border}};\">\n      <tr>\n        <td style=\"padding:20px;font-family:Arial,Helvetica,sans-serif;\">\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n            <tr>\n              <td class=\"em-stack\" valign=\"middle\">\n                <div style=\"font-size:11px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;\">Estimated Delivery</div>\n                <div style=\"font-size:20px;font-weight:bold;color:{{color.text}};padding:4px 0;\">Thursday, May 16 by 7:00 PM</div>\n                <div style=\"font-size:13px;color:{{color.muted}};\">UPS Express &middot; Tracking: <strong style=\"color:{{color.primary}};\">1Z999AA10123456784</strong></div>\n              </td>\n              <td class=\"em-stack\" align=\"right\" valign=\"middle\" style=\"padding-top:10px;\">\n                <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/track\" style=\"height:44px;v-text-anchor:middle;width:165px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Track package</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/track\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Track package</a>\n<!--<![endif]-->\n              </td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

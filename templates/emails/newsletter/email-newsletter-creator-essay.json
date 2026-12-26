@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "slug": "email-newsletter-creator-essay",
+    "kind": "email",
+    "category": "newsletter",
+    "title": "Long-form creator essay newsletter",
+    "subject": "Essay: Designing calm interfaces that age well",
+    "preheader": "A 5-minute read from Maya Lin plus reader takeaways.",
+    "description": "Single-column writer newsletter pairing editorial masthead, letter copy, key takeaway box, author bio spotlight, and forward bar.",
+    "tags": [
+      "newsletter",
+      "creator",
+      "essay",
+      "substack-style"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-view-in-browser"
+    },
+    {
+      "$section": "hero-editorial-digest-intro"
+    },
+    {
+      "$section": "editorial-letter-body"
+    },
+    {
+      "$section": "editorial-callout-note"
+    },
+    {
+      "$section": "team-host-bio-spotlight"
+    },
+    {
+      "$section": "social-share-newsletter"
+    },
+    {
+      "$section": "footer-legal-unsubscribe"
+    }
+  ]
+}

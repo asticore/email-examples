@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "slug": "email-feedback-winback-offer",
+    "kind": "email",
+    "category": "feedback",
+    "title": "Customer win-back poll and 48-hour offer email",
+    "subject": "We miss you — see what is new + 25% off to return",
+    "preheader": "Tell us what you are building next and claim 25% off.",
+    "description": "Re-engagement win-back campaign combining countdown banner, 1-click priority poll, release timeline, and dashed 25% voucher.",
+    "tags": [
+      "feedback",
+      "winback",
+      "re-engagement",
+      "coupon"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "announcement-top-promo-bar"
+    },
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    {
+      "$section": "hero-countdown-event-banner"
+    },
+    {
+      "$section": "survey-multiple-choice-feedback"
+    },
+    {
+      "$section": "features-timeline-milestones"
+    },
+    {
+      "$section": "coupon-dashed-code-box"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

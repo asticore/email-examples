@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-shipping-threshold",
+    "kind": "section",
+    "category": "announcement",
+    "title": "Free shipping progress threshold bar",
+    "description": "Tinted announcement strip with nested table progress meter showing proximity to free express shipping.",
+    "tags": [
+      "announcement",
+      "shipping",
+      "ecommerce",
+      "progress"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:14px 32px;background-color:{{color.surface2}};border-bottom:1px solid {{color.border}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td align=\"center\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:{{color.text}};padding-bottom:8px;\">\n          You are only <strong style=\"color:{{color.primary}};\">$14.00 away</strong> from Free Express Shipping!\n        </td>\n      </tr>\n      <tr>\n        <td>\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.border}}\" style=\"background-color:{{color.border}};\">\n            <tr>\n              <td width=\"78%\" bgcolor=\"{{color.accent}}\" style=\"height:6px;line-height:6px;font-size:6px;background-color:{{color.accent}};\">&nbsp;</td>\n              <td width=\"22%\" style=\"height:6px;line-height:6px;font-size:6px;\">&nbsp;</td>\n            </tr>\n          </table>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "slug": "email-shipping-out-for-delivery",
+    "kind": "email",
+    "category": "transactional",
+    "title": "Package out for delivery today email",
+    "subject": "Out for delivery today: Order #NS-4092",
+    "preheader": "Your courier is in your neighborhood — arriving by 7:00 PM.",
+    "description": "Day-of-delivery alert combining top status ribbon, carrier tracking card, cross-sell accessory bundle, and transactional footer.",
+    "tags": [
+      "transactional",
+      "delivery",
+      "shipping",
+      "eta"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-dark-primary-band"
+    },
+    {
+      "$section": "shipping-carrier-tracking-card"
+    },
+    {
+      "$section": "product-order-items-thumbnails"
+    },
+    {
+      "$section": "editorial-faq-blocks"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

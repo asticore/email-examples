@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-subscription-renewal",
+    "kind": "section",
+    "category": "receipt",
+    "title": "SaaS subscription renewal summary card",
+    "description": "Clean key-value billing receipt showing plan tier, card ending digits, billing cycle, and invoice PDF link.",
+    "tags": [
+      "receipt",
+      "subscription",
+      "billing",
+      "saas"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:14px;\">\n      <tr bgcolor=\"{{color.surface2}}\">\n        <td colspan=\"2\" style=\"padding:12px 16px;font-weight:bold;color:{{color.primary}};border-bottom:1px solid {{color.border}};\">Subscription Receipt &middot; #SUB-88412</td>\n      </tr>\n      <tr>\n        <td style=\"padding:10px 16px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Plan</td>\n        <td align=\"right\" style=\"padding:10px 16px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Pro Workspace (Monthly)</td>\n      </tr>\n      <tr>\n        <td style=\"padding:10px 16px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Payment Method</td>\n        <td align=\"right\" style=\"padding:10px 16px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Visa ending in 4242</td>\n      </tr>\n      <tr>\n        <td style=\"padding:10px 16px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Billing Period</td>\n        <td align=\"right\" style=\"padding:10px 16px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">May 1 &ndash; May 31, 2026</td>\n      </tr>\n      <tr bgcolor=\"{{color.bg}}\">\n        <td style=\"padding:12px 16px;font-weight:bold;color:{{color.text}};\">Amount Charged</td>\n        <td align=\"right\" style=\"padding:12px 16px;font-size:16px;font-weight:bold;color:{{color.primary}};\">$49.00 USD</td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

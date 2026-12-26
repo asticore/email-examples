@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "security-magic-signin-button",
+    "kind": "section",
+    "category": "security",
+    "title": "Passwordless magic link sign-in block",
+    "description": "One-click login section pairing a VML sign-in button with a plain-text fallback URL box.",
+    "tags": [
+      "security",
+      "magic-link",
+      "auth",
+      "login"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:22px;font-weight:bold;color:{{color.text}};padding-bottom:8px;\">Sign in to Northstar</div>\n    <div style=\"font-size:14px;line-height:21px;color:{{color.muted}};padding-bottom:22px;\">Click the button below to sign in instantly. This single-use link expires in 15 minutes.</div>\n    <div style=\"padding-bottom:22px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/auth/magic?t=9f82a\" style=\"height:44px;v-text-anchor:middle;width:215px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Sign in to workspace</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/auth/magic?t=9f82a\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Sign in to workspace</a>\n<!--<![endif]--></div>\n    <div style=\"font-size:12px;line-height:18px;color:{{color.muted}};border-top:1px solid {{color.border}};padding-top:14px;\">\n      Button not working? Paste this URL into your browser:<br />\n      <span style=\"font-family:'Courier New',Courier,monospace;color:{{color.primary}};word-break:break-all;\">https://example.com/auth/magic?token=9f82a7c14b</span>\n    </div>\n  </td>\n</tr>"
+}

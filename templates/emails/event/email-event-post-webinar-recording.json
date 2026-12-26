@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-event-post-webinar-recording",
+    "kind": "email",
+    "category": "event",
+    "title": "Webinar recording replay and slides email",
+    "subject": "Replay + slides: Scaling Design Systems Workshop",
+    "preheader": "Watch the 45-minute recording and grab the key takeaways.",
+    "description": "Post-event follow-up email with dual-CTA replay hero, key takeaway callout, binary feedback poll, and enterprise workshop card.",
+    "tags": [
+      "event",
+      "replay",
+      "recording",
+      "follow-up"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "hero-dual-cta-buttons"
+    },
+    {
+      "$section": "editorial-callout-note"
+    },
+    {
+      "$section": "survey-thumbs-binary-poll"
+    },
+    {
+      "$section": "cta-dark-secondary-card"
+    },
+    {
+      "$section": "footer-gdpr-compliance-notice"
+    }
+  ]
+}

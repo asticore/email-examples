@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "product-bundle-cross-sell",
+    "kind": "section",
+    "category": "product",
+    "title": "Cross-sell bundle recommendation strip",
+    "description": "Tinted post-purchase add-on box offering 15% off complementary accessories.",
+    "tags": [
+      "product",
+      "cross-sell",
+      "bundle",
+      "upsell"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:24px 32px;background-color:{{color.surface2}};border-top:1px solid {{color.border}};border-bottom:1px solid {{color.border}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack\" width=\"65%\" valign=\"middle\" style=\"font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};text-transform:uppercase;letter-spacing:1px;\">Bundle &amp; Save 15%</div>\n          <div style=\"font-size:17px;font-weight:bold;color:{{color.text}};padding:4px 0;\">Add the Travel Hard Case + Braided Cable</div>\n          <div style=\"font-size:13px;color:{{color.muted}};\">Ships free in the same box when added within 2 hours.</div>\n        </td>\n        <td class=\"em-stack-gap\" width=\"5%\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"30%\" align=\"right\" valign=\"middle\">\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/bundle\" style=\"height:44px;v-text-anchor:middle;width:145px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.secondary}}\">\n  <w:anchorlock/>\n  <center style=\"color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Add for $29</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/bundle\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.secondary}};color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Add for $29</a>\n<!--<![endif]-->\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

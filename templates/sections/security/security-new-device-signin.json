@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "security-new-device-signin",
+    "kind": "section",
+    "category": "security",
+    "title": "New device sign-in metadata table",
+    "description": "Security audit table showing device, browser, location, and IP address with an emergency Lock Account button.",
+    "tags": [
+      "security",
+      "login-alert",
+      "audit",
+      "device"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:20px;font-weight:bold;color:{{color.text}};padding-bottom:8px;\">New sign-in to your account</div>\n    <div style=\"font-size:14px;line-height:21px;color:{{color.muted}};padding-bottom:16px;\">We noticed a login from a new browser. If this was you, no action is needed.</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border:1px solid {{color.border}};font-size:13px;margin-bottom:20px;\">\n      <tr><td width=\"35%\" style=\"padding:10px 14px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Device</td><td style=\"padding:10px 14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">MacBook Pro &middot; Chrome 131</td></tr>\n      <tr><td style=\"padding:10px 14px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Location</td><td style=\"padding:10px 14px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Melbourne, Australia (approx.)</td></tr>\n      <tr><td style=\"padding:10px 14px;color:{{color.muted}};\">IP &amp; Time</td><td style=\"padding:10px 14px;color:{{color.text}};\">203.0.113.42 &middot; Today at 09:41 UTC</td></tr>\n    </table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/security/lock\" style=\"height:44px;v-text-anchor:middle;width:225px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.accent}}\">\n  <w:anchorlock/>\n  <center style=\"color:#111827;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Not you? Secure account</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/security/lock\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.accent}};color:#111827;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Not you? Secure account</a>\n<!--<![endif]-->\n  </td>\n</tr>"
+}

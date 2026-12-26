@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "cta-app-download-badges",
+    "kind": "section",
+    "category": "cta",
+    "title": "Mobile companion app download strip",
+    "description": "Cross-platform mobile promo section with table-built iOS App Store and Android Google Play buttons.",
+    "tags": [
+      "cta",
+      "mobile-app",
+      "ios",
+      "android"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:28px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Take your workspace anywhere</div>\n    <div style=\"font-size:13px;color:{{color.muted}};padding-bottom:16px;\">Real-time push alerts and instant approvals on iOS and Android.</div>\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack\" align=\"center\">\n          <a href=\"https://example.com/ios\" style=\"display:inline-block;padding:10px 18px;background-color:#111827;color:#ffffff;font-size:13px;font-weight:bold;text-decoration:none;border-radius:6px;\">&#63743; App Store (iOS)</a>\n        </td>\n        <td class=\"em-stack-gap\" width=\"12\">&nbsp;</td>\n        <td class=\"em-stack\" align=\"center\">\n          <a href=\"https://example.com/android\" style=\"display:inline-block;padding:10px 18px;background-color:{{color.primary}};color:{{color.onPrimary}};font-size:13px;font-weight:bold;text-decoration:none;border-radius:6px;\">&#9654; Google Play (Android)</a>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

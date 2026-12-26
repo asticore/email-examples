@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-saas-trial-ending",
+    "kind": "email",
+    "category": "saas",
+    "title": "SaaS free trial ending in 3 days email",
+    "subject": "3 days left on your Pro trial — keep your workspace live",
+    "preheader": "Compare Starter vs Pro plans or book 15 minutes with our team.",
+    "description": "High-converting SaaS trial expiry email with 3-day countdown box, two-tier pricing comparison, ROI case study, and CSM card.",
+    "tags": [
+      "saas",
+      "trial",
+      "conversion",
+      "pricing"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "pricing-trial-countdown-box"
+    },
+    {
+      "$section": "pricing-two-tier-comparison"
+    },
+    {
+      "$section": "testimonial-case-study-metric"
+    },
+    {
+      "$section": "team-account-manager-card"
+    },
+    {
+      "$section": "footer-gdpr-compliance-notice"
+    }
+  ]
+}

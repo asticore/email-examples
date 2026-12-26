@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "testimonial-two-col-reviews",
+    "kind": "section",
+    "category": "testimonial",
+    "title": "Two-column customer review quotes",
+    "description": "Side-by-side customer endorsements with star ratings and company attributions.",
+    "tags": [
+      "testimonial",
+      "two-col",
+      "quotes",
+      "responsive"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:18px;background-color:{{color.bg}};border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:13px;color:{{color.accent}};padding-bottom:6px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</div>\n          <div style=\"font-size:13px;line-height:20px;color:{{color.text}};padding-bottom:10px;\">&ldquo;Cleanest transactional receipt HTML we have ever integrated into our billing pipeline.&rdquo;</div>\n          <div style=\"font-size:12px;font-weight:bold;color:{{color.primary}};\">Devon Brooks &middot; CTO</div>\n        </td>\n        <td class=\"em-stack-gap\" width=\"4%\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"48%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:18px;background-color:{{color.bg}};border:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:13px;color:{{color.accent}};padding-bottom:6px;\">&#9733;&#9733;&#9733;&#9733;&#9733;</div>\n          <div style=\"font-size:13px;line-height:20px;color:{{color.text}};padding-bottom:10px;\">&ldquo;Swapping brand colors across 40 lifecycle emails took less than ten minutes.&rdquo;</div>\n          <div style=\"font-size:12px;font-weight:bold;color:{{color.secondary}};\">Priya Nair &middot; Growth Lead</div>\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-newsletter-curated-links",
+    "kind": "email",
+    "category": "newsletter",
+    "title": "Two-column editorial magazine roundup",
+    "subject": "This week in engineering & design systems",
+    "preheader": "Webhook retries, dark-mode tokens, community channels, and quick poll.",
+    "description": "Visual magazine newsletter with nav header, two-column article cards, bordered reader quote, inbox poll, and community strip.",
+    "tags": [
+      "newsletter",
+      "magazine",
+      "curated",
+      "two-col"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-nav"
+    },
+    {
+      "$section": "editorial-two-col-articles"
+    },
+    {
+      "$section": "testimonial-quote-box"
+    },
+    {
+      "$section": "survey-multiple-choice-feedback"
+    },
+    {
+      "$section": "social-community-channels"
+    },
+    {
+      "$section": "footer-two-col-brand-links"
+    }
+  ]
+}

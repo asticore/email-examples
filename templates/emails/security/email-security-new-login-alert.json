@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-security-new-login-alert",
+    "kind": "email",
+    "category": "security",
+    "title": "New device login security alert email",
+    "subject": "Security alert: New sign-in from Chrome on macOS",
+    "preheader": "Review device, location, and IP details or lock your account immediately.",
+    "description": "Account security alert pairing urgent status banner, device/IP audit table, password-updated confirmation guidelines, and lock CTA.",
+    "tags": [
+      "security",
+      "alert",
+      "device",
+      "audit"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-dark-primary-band"
+    },
+    {
+      "$section": "announcement-urgent-alert"
+    },
+    {
+      "$section": "security-new-device-signin"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

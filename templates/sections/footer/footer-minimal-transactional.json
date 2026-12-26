@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-minimal-transactional",
+    "kind": "section",
+    "category": "footer",
+    "title": "Minimal transactional security footer",
+    "description": "Distraction-free footer for receipts, OTP codes, and security alerts where marketing links are inappropriate.",
+    "tags": [
+      "footer",
+      "transactional",
+      "minimal",
+      "security"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;border-top:1px solid {{color.border}};background-color:{{color.bg}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:17px;color:{{color.muted}};\">\n    This is a mandatory transactional service notification regarding your Northstar account.<br />\n    Northstar Co. &middot; 120 Market Street, Suite 400, San Francisco, CA 94105 &middot; <a href=\"https://example.com/help\" style=\"color:{{color.primary}};text-decoration:underline;\">Help Center</a>\n  </td>\n</tr>"
+}

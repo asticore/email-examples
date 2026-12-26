@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "survey-multiple-choice-feedback",
+    "kind": "section",
+    "category": "survey",
+    "title": "Four-option multiple choice inbox poll",
+    "description": "Stacked full-width clickable option bars for segmentation or churn/win-back research.",
+    "tags": [
+      "survey",
+      "poll",
+      "segmentation",
+      "winback"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:17px;font-weight:bold;color:{{color.text}};padding-bottom:6px;\">Quick question: What is your top priority this quarter?</div>\n    <div style=\"font-size:13px;color:{{color.muted}};padding-bottom:14px;\">Click one answer &mdash; we will tailor future guides to match:</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr><td style=\"padding-bottom:8px;\"><a href=\"https://example.com/poll?a=launch\" style=\"display:block;padding:11px 16px;background-color:{{color.surface2}};border:1px solid {{color.primary}};border-radius:6px;font-size:14px;font-weight:bold;color:{{color.primary}};text-decoration:none;\">A. Launching a new product or website &rarr;</a></td></tr>\n      <tr><td style=\"padding-bottom:8px;\"><a href=\"https://example.com/poll?a=retention\" style=\"display:block;padding:11px 16px;background-color:{{color.bg}};border:1px solid {{color.border}};border-radius:6px;font-size:14px;font-weight:bold;color:{{color.text}};text-decoration:none;\">B. Improving lifecycle &amp; email retention &rarr;</a></td></tr>\n      <tr><td><a href=\"https://example.com/poll?a=mobile\" style=\"display:block;padding:11px 16px;background-color:{{color.bg}};border:1px solid {{color.border}};border-radius:6px;font-size:14px;font-weight:bold;color:{{color.text}};text-decoration:none;\">C. Shipping native Android &amp; iOS apps &rarr;</a></td></tr>\n    </table>\n  </td>\n</tr>"
+}

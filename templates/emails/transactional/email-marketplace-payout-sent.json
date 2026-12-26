@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-marketplace-payout-sent",
+    "kind": "email",
+    "category": "transactional",
+    "title": "Seller payout bank transfer confirmation",
+    "subject": "Payout sent: $1,558.00 is on the way to your bank",
+    "preheader": "Transfer #PO-7721 covering 18 orders has been initiated.",
+    "description": "Creator and marketplace seller payout notice with transfer statement table, 3-column performance KPIs, and minimal footer.",
+    "tags": [
+      "transactional",
+      "payout",
+      "marketplace",
+      "seller"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    {
+      "$section": "receipt-payout-statement"
+    },
+    {
+      "$section": "stats-three-col-kpis"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

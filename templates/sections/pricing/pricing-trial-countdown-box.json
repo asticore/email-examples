@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "pricing-trial-countdown-box",
+    "kind": "section",
+    "category": "pricing",
+    "title": "Trial expiration countdown banner",
+    "description": "SaaS trial reminder card with prominent 3-days-left counter badge and Keep Access CTA.",
+    "tags": [
+      "pricing",
+      "trial",
+      "countdown",
+      "saas"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border:1px solid {{color.border}};border-left:4px solid {{color.primary}};\">\n      <tr>\n        <td class=\"em-stack\" width=\"22%\" align=\"center\" valign=\"middle\" style=\"padding:20px 12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:34px;line-height:36px;font-weight:bold;color:{{color.primary}};\">03</div>\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.muted}};text-transform:uppercase;\">Days Left</div>\n        </td>\n        <td class=\"em-stack\" width=\"78%\" valign=\"middle\" style=\"padding:20px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:17px;font-weight:bold;color:{{color.text}};padding-bottom:4px;\">Your Pro trial ends Thursday</div>\n          <div style=\"font-size:13px;line-height:19px;color:{{color.muted}};padding-bottom:14px;\">Add a payment method now to keep your 4 active projects and custom domain live without interruption.</div>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/billing\" style=\"height:44px;v-text-anchor:middle;width:185px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Add billing details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/billing\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Add billing details</a>\n<!--<![endif]-->\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

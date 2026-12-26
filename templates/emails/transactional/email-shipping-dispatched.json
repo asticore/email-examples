@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "email-shipping-dispatched",
+    "kind": "email",
+    "category": "transactional",
+    "title": "Order shipped tracking notification email",
+    "subject": "Your order #NS-4092 is on the way!",
+    "preheader": "Arriving Thursday via UPS Express — track your package live.",
+    "description": "Complete shipment dispatch email with 4-step progress tracker, carrier ETA card, thumbnail line items, and shipping/billing addresses.",
+    "tags": [
+      "transactional",
+      "shipping",
+      "tracking",
+      "order"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-logo-centered"
+    },
+    {
+      "$section": "shipping-step-progress-tracker"
+    },
+    {
+      "$section": "shipping-carrier-tracking-card"
+    },
+    {
+      "$section": "product-order-items-thumbnails"
+    },
+    {
+      "$section": "receipt-two-col-billing-shipping"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

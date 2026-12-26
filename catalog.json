@@ -4,6 +4,7 @@
   "html5Free": true,
   "defaultColors": {
     "primary": "#4f46e5",
+    "secondary": "#0891b2",
     "accent": "#f59e0b",
     "bg": "#f4f6f8",
     "surface": "#ffffff",
@@ -16,271 +17,282 @@
   "categories": {
     "sections": [
       {
+        "id": "announcement",
+        "label": "Announcement",
+        "count": 4
+      },
+      {
         "id": "header",
         "label": "Header",
-        "count": 2
+        "count": 6
       },
       {
         "id": "hero",
         "label": "Hero",
-        "count": 2
+        "count": 8
+      },
+      {
+        "id": "editorial",
+        "label": "Editorial",
+        "count": 6
       },
       {
         "id": "features",
         "label": "Features",
-        "count": 2
+        "count": 6
+      },
+      {
+        "id": "stats",
+        "label": "Stats & KPIs",
+        "count": 4
       },
       {
         "id": "product",
         "label": "Product",
-        "count": 1
+        "count": 6
+      },
+      {
+        "id": "pricing",
+        "label": "Pricing",
+        "count": 4
+      },
+      {
+        "id": "coupon",
+        "label": "Coupon & Offer",
+        "count": 4
       },
       {
         "id": "receipt",
-        "label": "Receipt",
-        "count": 1
+        "label": "Receipt & Billing",
+        "count": 6
+      },
+      {
+        "id": "shipping",
+        "label": "Shipping & Tracking",
+        "count": 4
+      },
+      {
+        "id": "security",
+        "label": "Security & OTP",
+        "count": 5
+      },
+      {
+        "id": "event",
+        "label": "Event & Schedule",
+        "count": 4
+      },
+      {
+        "id": "survey",
+        "label": "Survey & NPS",
+        "count": 4
       },
       {
         "id": "testimonial",
         "label": "Testimonial",
-        "count": 1
+        "count": 4
+      },
+      {
+        "id": "team",
+        "label": "Author & Signature",
+        "count": 3
       },
       {
         "id": "cta",
         "label": "CTA",
-        "count": 1
+        "count": 4
       },
       {
         "id": "social",
-        "label": "Social",
-        "count": 1
+        "label": "Social & Apps",
+        "count": 4
       },
       {
         "id": "footer",
         "label": "Footer",
-        "count": 1
+        "count": 5
       }
     ],
     "emails": [
       {
         "id": "welcome",
-        "label": "Welcome",
-        "count": 1
+        "label": "Welcome & Onboarding",
+        "count": 5
       },
       {
         "id": "newsletter",
-        "label": "Newsletter",
-        "count": 1
+        "label": "Newsletter & Digest",
+        "count": 5
       },
       {
         "id": "transactional",
-        "label": "Transactional",
-        "count": 3
+        "label": "Transactional & Orders",
+        "count": 8
+      },
+      {
+        "id": "security",
+        "label": "Security & Auth",
+        "count": 4
+      },
+      {
+        "id": "saas",
+        "label": "SaaS & Billing",
+        "count": 5
+      },
+      {
+        "id": "ecommerce",
+        "label": "Ecommerce Lifecycle",
+        "count": 5
       },
       {
         "id": "promotional",
-        "label": "Promotional",
-        "count": 2
+        "label": "Promotional & Sales",
+        "count": 6
       },
       {
         "id": "event",
-        "label": "Event",
-        "count": 1
+        "label": "Events & Webinars",
+        "count": 4
+      },
+      {
+        "id": "feedback",
+        "label": "Surveys & Win-Back",
+        "count": 3
       }
     ]
   },
   "items": [
     {
-      "slug": "email-event-invitation",
-      "kind": "email",
-      "title": "Event invitation RSVP email",
-      "category": "event",
-      "categoryLabel": "Event",
-      "description": "Event invite email with hero headline, date/venue table, dual feature highlights, and RSVP CTA.",
-      "tags": [
-        "event",
-        "invitation",
-        "rsvp"
-      ],
-      "html5Free": true,
-      "file": "items/email-event-invitation.json",
-      "htmlFile": "items/email-event-invitation.html"
-    },
-    {
-      "slug": "email-newsletter-digest",
-      "kind": "email",
-      "title": "Weekly newsletter digest email",
-      "category": "newsletter",
-      "categoryLabel": "Newsletter",
-      "description": "Newsletter with nav header, split featured story, two-column highlights, quote, social row, and footer.",
-      "tags": [
-        "newsletter",
-        "digest",
-        "editorial"
-      ],
-      "html5Free": true,
-      "file": "items/email-newsletter-digest.json",
-      "htmlFile": "items/email-newsletter-digest.html"
-    },
-    {
-      "slug": "email-flash-sale",
-      "kind": "email",
-      "title": "Flash sale promo code email",
-      "category": "promotional",
-      "categoryLabel": "Promotional",
-      "description": "Sale campaign email with banner CTA, promo code highlight row, and two-column product showcase.",
-      "tags": [
-        "promotional",
-        "sale",
-        "coupon"
-      ],
-      "html5Free": true,
-      "file": "items/email-flash-sale.json",
-      "htmlFile": "items/email-flash-sale.html"
-    },
-    {
-      "slug": "email-product-launch",
-      "kind": "email",
-      "title": "Product launch announcement email",
-      "category": "promotional",
-      "categoryLabel": "Promotional",
-      "description": "Full launch email combining nav header, split hero, product grid, testimonial, and legal footer.",
-      "tags": [
-        "promotional",
-        "launch",
-        "product"
-      ],
-      "html5Free": true,
-      "file": "items/email-product-launch.json",
-      "htmlFile": "items/email-product-launch.html"
-    },
-    {
-      "slug": "email-invoice-receipt",
-      "kind": "email",
-      "title": "Billing invoice paid email",
-      "category": "transactional",
-      "categoryLabel": "Transactional",
-      "description": "Invoice receipt email featuring paid status badge, itemized billing table, and support footer.",
-      "tags": [
-        "transactional",
-        "invoice",
-        "billing"
-      ],
-      "html5Free": true,
-      "file": "items/email-invoice-receipt.json",
-      "htmlFile": "items/email-invoice-receipt.html"
-    },
-    {
-      "slug": "email-order-confirmation",
-      "kind": "email",
-      "title": "Order confirmation receipt email",
-      "category": "transactional",
-      "categoryLabel": "Transactional",
-      "description": "Complete transactional order confirmation with line-item receipt table and footer.",
-      "tags": [
-        "transactional",
-        "order",
-        "receipt"
-      ],
-      "html5Free": true,
-      "file": "items/email-order-confirmation.json",
-      "htmlFile": "items/email-order-confirmation.html"
-    },
-    {
-      "slug": "email-password-reset",
-      "kind": "email",
-      "title": "Password reset security email",
-      "category": "transactional",
-      "categoryLabel": "Transactional",
-      "description": "Focused security email with alert callout, bulletproof reset button, and expiry notice.",
-      "tags": [
-        "transactional",
-        "security",
-        "password"
-      ],
-      "html5Free": true,
-      "file": "items/email-password-reset.json",
-      "htmlFile": "items/email-password-reset.html"
-    },
-    {
-      "slug": "email-welcome-onboarding",
-      "kind": "email",
-      "title": "Welcome onboarding email",
-      "category": "welcome",
-      "categoryLabel": "Welcome",
-      "description": "Full welcome email with header, centered hero, 3-step guide, CTA strip, and legal footer.",
-      "tags": [
-        "welcome",
-        "onboarding",
-        "full-email"
-      ],
-      "html5Free": true,
-      "file": "items/email-welcome-onboarding.json",
-      "htmlFile": "items/email-welcome-onboarding.html"
-    },
-    {
-      "slug": "cta-banner-strip",
+      "slug": "announcement-shipping-threshold",
       "kind": "section",
-      "title": "Full-width primary CTA strip",
-      "category": "cta",
-      "categoryLabel": "CTA",
-      "description": "High-contrast call-to-action banner with accent VML button.",
+      "title": "Free shipping progress threshold bar",
+      "category": "announcement",
+      "categoryLabel": "Announcement",
+      "description": "Tinted announcement strip with nested table progress meter showing proximity to free express shipping.",
       "tags": [
-        "cta",
-        "banner",
-        "button"
+        "announcement",
+        "shipping",
+        "ecommerce",
+        "progress"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
       ],
       "html5Free": true,
-      "file": "items/cta-banner-strip.json",
-      "htmlFile": "items/cta-banner-strip.html"
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/announcement-shipping-threshold.json",
+      "htmlFile": "items/announcement-shipping-threshold.html"
     },
     {
-      "slug": "features-three-col-grid",
+      "slug": "announcement-view-in-browser",
       "kind": "section",
-      "title": "Three-step numbered feature row",
-      "category": "features",
-      "categoryLabel": "Features",
-      "description": "Three-column numbered onboarding steps inside presentation tables.",
+      "title": "Preheader utility bar with browser link",
+      "category": "announcement",
+      "categoryLabel": "Announcement",
+      "description": "Compact top utility row pairing issue summary copy with a View in Browser link.",
       "tags": [
-        "features",
-        "three-col",
-        "steps"
+        "announcement",
+        "preheader",
+        "utility"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface"
       ],
       "html5Free": true,
-      "file": "items/features-three-col-grid.json",
-      "htmlFile": "items/features-three-col-grid.html"
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/announcement-view-in-browser.json",
+      "htmlFile": "items/announcement-view-in-browser.html"
     },
     {
-      "slug": "features-two-col-icons",
+      "slug": "announcement-top-promo-bar",
       "kind": "section",
-      "title": "Two-column feature cards row",
-      "category": "features",
-      "categoryLabel": "Features",
-      "description": "Two side-by-side bordered feature boxes using spacer table column.",
+      "title": "Primary top promo announcement bar",
+      "category": "announcement",
+      "categoryLabel": "Announcement",
+      "description": "Full-width primary ribbon announcing a seasonal offer with underlined action link.",
       "tags": [
-        "features",
-        "two-col",
-        "cards"
+        "announcement",
+        "promo",
+        "ribbon",
+        "banner"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface"
       ],
       "html5Free": true,
-      "file": "items/features-two-col-icons.json",
-      "htmlFile": "items/features-two-col-icons.html"
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/announcement-top-promo-bar.json",
+      "htmlFile": "items/announcement-top-promo-bar.html"
     },
     {
-      "slug": "footer-legal-unsubscribe",
+      "slug": "announcement-urgent-alert",
       "kind": "section",
-      "title": "Legal address and unsubscribe footer",
-      "category": "footer",
-      "categoryLabel": "Footer",
-      "description": "CAN-SPAM compliant footer with mailing address, preferences, and unsubscribe.",
+      "title": "Urgent billing or account status banner",
+      "category": "announcement",
+      "categoryLabel": "Announcement",
+      "description": "Left-accented alert callout strip for action-required billing, security, or service notices.",
       "tags": [
-        "footer",
-        "legal",
-        "unsubscribe"
+        "announcement",
+        "alert",
+        "status",
+        "transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
       ],
       "html5Free": true,
-      "file": "items/footer-legal-unsubscribe.json",
-      "htmlFile": "items/footer-legal-unsubscribe.html"
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/announcement-urgent-alert.json",
+      "htmlFile": "items/announcement-urgent-alert.html"
+    },
+    {
+      "slug": "header-brand-pill-badge",
+      "kind": "section",
+      "title": "Brand wordmark with right status badge",
+      "category": "header",
+      "categoryLabel": "Header",
+      "description": "Two-column table header pairing left brand mark with a right tinted edition or plan badge.",
+      "tags": [
+        "header",
+        "badge",
+        "split",
+        "brand"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "surface2"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/header-brand-pill-badge.json",
+      "htmlFile": "items/header-brand-pill-badge.html"
     },
     {
       "slug": "header-logo-centered",
@@ -294,9 +306,71 @@
         "centered",
         "logo"
       ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface"
+      ],
       "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
       "file": "items/header-logo-centered.json",
       "htmlFile": "items/header-logo-centered.html"
+    },
+    {
+      "slug": "header-centered-nav-row",
+      "kind": "section",
+      "title": "Centered logo above category link bar",
+      "category": "header",
+      "categoryLabel": "Header",
+      "description": "Retail and editorial header stacking a centered brand wordmark above four navigation links.",
+      "tags": [
+        "header",
+        "centered",
+        "navigation",
+        "ecommerce"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/header-centered-nav-row.json",
+      "htmlFile": "items/header-centered-nav-row.html"
+    },
+    {
+      "slug": "header-split-cta-button",
+      "kind": "section",
+      "title": "Header with wordmark and compact button",
+      "category": "header",
+      "categoryLabel": "Header",
+      "description": "SaaS header placing the brand logo on the left and a bordered dashboard link button on the right.",
+      "tags": [
+        "header",
+        "cta",
+        "saas",
+        "split"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/header-split-cta-button.json",
+      "htmlFile": "items/header-split-cta-button.html"
     },
     {
       "slug": "header-logo-nav",
@@ -310,9 +384,72 @@
         "navigation",
         "split"
       ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
       "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
       "file": "items/header-logo-nav.json",
       "htmlFile": "items/header-logo-nav.html"
+    },
+    {
+      "slug": "header-dark-primary-band",
+      "kind": "section",
+      "title": "Solid primary color brand header band",
+      "category": "header",
+      "categoryLabel": "Header",
+      "description": "High-contrast header filled with primary brand color, white wordmark, and account link.",
+      "tags": [
+        "header",
+        "primary",
+        "contrast",
+        "band"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/header-dark-primary-band.json",
+      "htmlFile": "items/header-dark-primary-band.html"
+    },
+    {
+      "slug": "hero-primary-color-block",
+      "kind": "section",
+      "title": "Bold primary color-block hero banner",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "High-impact solid primary background hero with accent pill, white headline, and contrasting button.",
+      "tags": [
+        "hero",
+        "color-block",
+        "primary",
+        "vml"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/hero-primary-color-block.json",
+      "htmlFile": "items/hero-primary-color-block.html"
     },
     {
       "slug": "hero-centered-cta",
@@ -327,9 +464,166 @@
         "button",
         "vml"
       ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
       "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
       "file": "items/hero-centered-cta.json",
       "htmlFile": "items/hero-centered-cta.html"
+    },
+    {
+      "slug": "hero-dual-cta-buttons",
+      "kind": "section",
+      "title": "Centered hero with primary and secondary buttons",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Clean SaaS hero featuring stacked headline and side-by-side solid + outlined VML action buttons.",
+      "tags": [
+        "hero",
+        "dual-cta",
+        "buttons",
+        "responsive"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/hero-dual-cta-buttons.json",
+      "htmlFile": "items/hero-dual-cta-buttons.html"
+    },
+    {
+      "slug": "hero-editorial-digest-intro",
+      "kind": "section",
+      "title": "Editorial newsletter issue masthead",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Magazine-style newsletter opener with edition date, serif headline, deck, and author byline.",
+      "tags": [
+        "hero",
+        "editorial",
+        "newsletter",
+        "serif"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/hero-editorial-digest-intro.json",
+      "htmlFile": "items/hero-editorial-digest-intro.html"
+    },
+    {
+      "slug": "hero-fullbleed-banner",
+      "kind": "section",
+      "title": "Full-width hero photo above headline and CTA",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Edge-to-edge 600px banner image followed by centered display copy and bulletproof VML button.",
+      "tags": [
+        "hero",
+        "image",
+        "full-width",
+        "vml"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/hero-fullbleed-banner.json",
+      "htmlFile": "items/hero-fullbleed-banner.html"
+    },
+    {
+      "slug": "hero-metric-spotlight",
+      "kind": "section",
+      "title": "Monthly performance KPI spotlight hero",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Account summary hero featuring a large highlighted metric card, delta badge, and report button.",
+      "tags": [
+        "hero",
+        "kpi",
+        "report",
+        "saas"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/hero-metric-spotlight.json",
+      "htmlFile": "items/hero-metric-spotlight.html"
+    },
+    {
+      "slug": "hero-countdown-event-banner",
+      "kind": "section",
+      "title": "Sale countdown tiles hero banner",
+      "category": "hero",
+      "categoryLabel": "Hero",
+      "description": "Promotional hero displaying four bordered Days/Hours/Mins/Secs table tiles above a VML CTA.",
+      "tags": [
+        "hero",
+        "countdown",
+        "sale",
+        "promotional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/hero-countdown-event-banner.json",
+      "htmlFile": "items/hero-countdown-event-banner.html"
     },
     {
       "slug": "hero-split-image",
@@ -344,9 +638,603 @@
         "image",
         "button"
       ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
       "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
       "file": "items/hero-split-image.json",
       "htmlFile": "items/hero-split-image.html"
+    },
+    {
+      "slug": "editorial-code-snippet-box",
+      "kind": "section",
+      "title": "Developer quickstart code block section",
+      "category": "editorial",
+      "categoryLabel": "Editorial",
+      "description": "Dark terminal-style table cell rendering monospace curl / CLI commands safely in desktop and webmail.",
+      "tags": [
+        "editorial",
+        "code",
+        "developer",
+        "quickstart"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/editorial-code-snippet-box.json",
+      "htmlFile": "items/editorial-code-snippet-box.html"
+    },
+    {
+      "slug": "editorial-callout-note",
+      "kind": "section",
+      "title": "Key takeaway callout box",
+      "category": "editorial",
+      "categoryLabel": "Editorial",
+      "description": "Tinted editorial callout block with secondary left border for tips, TL;DR summaries, or reminders.",
+      "tags": [
+        "editorial",
+        "callout",
+        "note",
+        "tldr"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/editorial-callout-note.json",
+      "htmlFile": "items/editorial-callout-note.html"
+    },
+    {
+      "slug": "editorial-numbered-digest",
+      "kind": "section",
+      "title": "Numbered three-story weekly link digest",
+      "category": "editorial",
+      "categoryLabel": "Editorial",
+      "description": "Clean 01 / 02 / 03 curated reading list using table number badges and divider borders.",
+      "tags": [
+        "editorial",
+        "digest",
+        "numbered",
+        "newsletter"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/editorial-numbered-digest.json",
+      "htmlFile": "items/editorial-numbered-digest.html"
+    },
+    {
+      "slug": "editorial-letter-body",
+      "kind": "section",
+      "title": "Personal founder letter body copy",
+      "category": "editorial",
+      "categoryLabel": "Editorial",
+      "description": "Readable single-column letter section with personal salutation, well-spaced paragraphs, and inline link.",
+      "tags": [
+        "editorial",
+        "letter",
+        "copy",
+        "plain"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/editorial-letter-body.json",
+      "htmlFile": "items/editorial-letter-body.html"
+    },
+    {
+      "slug": "editorial-faq-blocks",
+      "kind": "section",
+      "title": "Three-question FAQ table section",
+      "category": "editorial",
+      "categoryLabel": "Editorial",
+      "description": "Static email-safe Q&A cards answering common billing, shipping, or onboarding questions.",
+      "tags": [
+        "editorial",
+        "faq",
+        "support",
+        "questions"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/editorial-faq-blocks.json",
+      "htmlFile": "items/editorial-faq-blocks.html"
+    },
+    {
+      "slug": "editorial-two-col-articles",
+      "kind": "section",
+      "title": "Two-column blog story cards",
+      "category": "editorial",
+      "categoryLabel": "Editorial",
+      "description": "Side-by-side editorial story previews with thumbnails, category labels, headlines, and read links.",
+      "tags": [
+        "editorial",
+        "articles",
+        "two-col",
+        "responsive"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/editorial-two-col-articles.json",
+      "htmlFile": "items/editorial-two-col-articles.html"
+    },
+    {
+      "slug": "features-alternating-rows",
+      "kind": "section",
+      "title": "Alternating image and copy feature splits",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Two stacked media-and-copy rows alternating left/right alignment for product release highlights.",
+      "tags": [
+        "features",
+        "alternating",
+        "split",
+        "release"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/features-alternating-rows.json",
+      "htmlFile": "items/features-alternating-rows.html"
+    },
+    {
+      "slug": "features-timeline-milestones",
+      "kind": "section",
+      "title": "Changelog and onboarding milestone timeline",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Left-bordered vertical timeline table highlighting release dates or onboarding phases.",
+      "tags": [
+        "features",
+        "timeline",
+        "changelog",
+        "roadmap"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/features-timeline-milestones.json",
+      "htmlFile": "items/features-timeline-milestones.html"
+    },
+    {
+      "slug": "features-three-col-grid",
+      "kind": "section",
+      "title": "Three-step numbered feature row",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Three-column numbered onboarding steps inside presentation tables.",
+      "tags": [
+        "features",
+        "three-col",
+        "steps"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/features-three-col-grid.json",
+      "htmlFile": "items/features-three-col-grid.html"
+    },
+    {
+      "slug": "features-two-by-two-matrix",
+      "kind": "section",
+      "title": "Two-by-two capability card grid",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Four bordered feature tiles arranged in two table rows with tricolor top accent borders.",
+      "tags": [
+        "features",
+        "grid",
+        "cards",
+        "multi-color"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/features-two-by-two-matrix.json",
+      "htmlFile": "items/features-two-by-two-matrix.html"
+    },
+    {
+      "slug": "features-two-col-icons",
+      "kind": "section",
+      "title": "Two-column feature cards row",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Two side-by-side bordered feature boxes using spacer table column.",
+      "tags": [
+        "features",
+        "two-col",
+        "cards"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/features-two-col-icons.json",
+      "htmlFile": "items/features-two-col-icons.html"
+    },
+    {
+      "slug": "features-icon-badge-list",
+      "kind": "section",
+      "title": "Vertical checklist with colored badge cells",
+      "category": "features",
+      "categoryLabel": "Features",
+      "description": "Three feature checklist rows using table-cell checkmark badges that need zero external images.",
+      "tags": [
+        "features",
+        "checklist",
+        "badges",
+        "onboarding"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/features-icon-badge-list.json",
+      "htmlFile": "items/features-icon-badge-list.html"
+    },
+    {
+      "slug": "stats-usage-progress-bars",
+      "kind": "section",
+      "title": "Account quota and usage progress bars",
+      "category": "stats",
+      "categoryLabel": "Stats & KPIs",
+      "description": "Nested table progress meters for SaaS quota alerts (API calls, storage, and active seats).",
+      "tags": [
+        "stats",
+        "quota",
+        "usage",
+        "saas"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/stats-usage-progress-bars.json",
+      "htmlFile": "items/stats-usage-progress-bars.html"
+    },
+    {
+      "slug": "stats-comparison-before-after",
+      "kind": "section",
+      "title": "Before vs After ROI comparison boxes",
+      "category": "stats",
+      "categoryLabel": "Stats & KPIs",
+      "description": "Two-column contrast cards comparing legacy manual workflow metrics against automated results.",
+      "tags": [
+        "stats",
+        "comparison",
+        "roi",
+        "before-after"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/stats-comparison-before-after.json",
+      "htmlFile": "items/stats-comparison-before-after.html"
+    },
+    {
+      "slug": "stats-three-col-kpis",
+      "kind": "section",
+      "title": "Three-column KPI metric strip",
+      "category": "stats",
+      "categoryLabel": "Stats & KPIs",
+      "description": "Three side-by-side stat tiles colored with primary, accent, and secondary brand tokens.",
+      "tags": [
+        "stats",
+        "kpi",
+        "metrics",
+        "three-col"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/stats-three-col-kpis.json",
+      "htmlFile": "items/stats-three-col-kpis.html"
+    },
+    {
+      "slug": "stats-weekly-activity-digest",
+      "kind": "section",
+      "title": "Weekly activity scorecard table",
+      "category": "stats",
+      "categoryLabel": "Stats & KPIs",
+      "description": "Four-row workspace activity digest with metric counts and week-over-week change badges.",
+      "tags": [
+        "stats",
+        "digest",
+        "scorecard",
+        "weekly"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/stats-weekly-activity-digest.json",
+      "htmlFile": "items/stats-weekly-activity-digest.html"
+    },
+    {
+      "slug": "product-bundle-cross-sell",
+      "kind": "section",
+      "title": "Cross-sell bundle recommendation strip",
+      "category": "product",
+      "categoryLabel": "Product",
+      "description": "Tinted post-purchase add-on box offering 15% off complementary accessories.",
+      "tags": [
+        "product",
+        "cross-sell",
+        "bundle",
+        "upsell"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/product-bundle-cross-sell.json",
+      "htmlFile": "items/product-bundle-cross-sell.html"
+    },
+    {
+      "slug": "product-featured-spotlight",
+      "kind": "section",
+      "title": "Featured product spotlight with sale price",
+      "category": "product",
+      "categoryLabel": "Product",
+      "description": "Split merchandising card with product photo, star rating, compare-at price, and VML Buy button.",
+      "tags": [
+        "product",
+        "spotlight",
+        "ecommerce",
+        "sale"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/product-featured-spotlight.json",
+      "htmlFile": "items/product-featured-spotlight.html"
+    },
+    {
+      "slug": "product-order-items-thumbnails",
+      "kind": "section",
+      "title": "Order confirmation line items with thumbnails",
+      "category": "product",
+      "categoryLabel": "Product",
+      "description": "Itemized order fulfillment table pairing product photos, SKU variants, quantities, and line totals.",
+      "tags": [
+        "product",
+        "order-items",
+        "transactional",
+        "ecommerce"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/product-order-items-thumbnails.json",
+      "htmlFile": "items/product-order-items-thumbnails.html"
+    },
+    {
+      "slug": "product-abandoned-cart-items",
+      "kind": "section",
+      "title": "Saved abandoned cart items list with CTA",
+      "category": "product",
+      "categoryLabel": "Product",
+      "description": "Two saved cart item rows with product thumbnails, variant details, prices, and Return to Cart button.",
+      "tags": [
+        "product",
+        "abandoned-cart",
+        "cart",
+        "ecommerce"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/product-abandoned-cart-items.json",
+      "htmlFile": "items/product-abandoned-cart-items.html"
+    },
+    {
+      "slug": "product-three-col-catalog",
+      "kind": "section",
+      "title": "Three-column product catalog grid",
+      "category": "product",
+      "categoryLabel": "Product",
+      "description": "Three side-by-side product tiles with photos, names, prices, and direct shop links.",
+      "tags": [
+        "product",
+        "three-col",
+        "catalog",
+        "ecommerce"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/product-three-col-catalog.json",
+      "htmlFile": "items/product-three-col-catalog.html"
     },
     {
       "slug": "product-card-row",
@@ -360,41 +1248,891 @@
         "ecommerce",
         "two-col"
       ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
       "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
       "file": "items/product-card-row.json",
       "htmlFile": "items/product-card-row.html"
+    },
+    {
+      "slug": "pricing-feature-comparison-table",
+      "kind": "section",
+      "title": "Plan tier capability matrix table",
+      "category": "pricing",
+      "categoryLabel": "Pricing",
+      "description": "Clean four-column table comparing Free, Pro, and Team capabilities inside an email.",
+      "tags": [
+        "pricing",
+        "matrix",
+        "table",
+        "comparison"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/pricing-feature-comparison-table.json",
+      "htmlFile": "items/pricing-feature-comparison-table.html"
+    },
+    {
+      "slug": "pricing-plan-upgrade-card",
+      "kind": "section",
+      "title": "Single highlighted Pro upgrade offer card",
+      "category": "pricing",
+      "categoryLabel": "Pricing",
+      "description": "Bordered upgrade box showing annual discount, included perks, and direct checkout CTA.",
+      "tags": [
+        "pricing",
+        "upgrade",
+        "card",
+        "offer"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/pricing-plan-upgrade-card.json",
+      "htmlFile": "items/pricing-plan-upgrade-card.html"
+    },
+    {
+      "slug": "pricing-trial-countdown-box",
+      "kind": "section",
+      "title": "Trial expiration countdown banner",
+      "category": "pricing",
+      "categoryLabel": "Pricing",
+      "description": "SaaS trial reminder card with prominent 3-days-left counter badge and Keep Access CTA.",
+      "tags": [
+        "pricing",
+        "trial",
+        "countdown",
+        "saas"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/pricing-trial-countdown-box.json",
+      "htmlFile": "items/pricing-trial-countdown-box.html"
+    },
+    {
+      "slug": "pricing-two-tier-comparison",
+      "kind": "section",
+      "title": "Two-column Starter vs Pro plan cards",
+      "category": "pricing",
+      "categoryLabel": "Pricing",
+      "description": "Side-by-side pricing cards with monthly rates, bulleted inclusions, and contrasting VML CTAs.",
+      "tags": [
+        "pricing",
+        "plans",
+        "two-col",
+        "saas"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/pricing-two-tier-comparison.json",
+      "htmlFile": "items/pricing-two-tier-comparison.html"
+    },
+    {
+      "slug": "coupon-dashed-code-box",
+      "kind": "section",
+      "title": "Dashed promo code voucher box",
+      "category": "coupon",
+      "categoryLabel": "Coupon & Offer",
+      "description": "Centered dashed-border coupon block with bold monospace discount code, expiry date, and redeem button.",
+      "tags": [
+        "coupon",
+        "promo-code",
+        "discount",
+        "voucher"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/coupon-dashed-code-box.json",
+      "htmlFile": "items/coupon-dashed-code-box.html"
+    },
+    {
+      "slug": "coupon-gift-card-voucher",
+      "kind": "section",
+      "title": "Digital gift card voucher panel",
+      "category": "coupon",
+      "categoryLabel": "Coupon & Offer",
+      "description": "Styled gift card presentation table displaying dollar value, sender message, and redemption PIN.",
+      "tags": [
+        "coupon",
+        "gift-card",
+        "voucher",
+        "ecommerce"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/coupon-gift-card-voucher.json",
+      "htmlFile": "items/coupon-gift-card-voucher.html"
+    },
+    {
+      "slug": "coupon-referral-reward-card",
+      "kind": "section",
+      "title": "Give $20 Get $20 referral invite block",
+      "category": "coupon",
+      "categoryLabel": "Coupon & Offer",
+      "description": "Referral reward card with copyable personal invite URL box and direct share button.",
+      "tags": [
+        "coupon",
+        "referral",
+        "reward",
+        "growth"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/coupon-referral-reward-card.json",
+      "htmlFile": "items/coupon-referral-reward-card.html"
+    },
+    {
+      "slug": "coupon-loyalty-points-balance",
+      "kind": "section",
+      "title": "VIP loyalty points balance and tier bar",
+      "category": "coupon",
+      "categoryLabel": "Coupon & Offer",
+      "description": "Rewards balance summary showing available points, dollar value, and Gold status progress.",
+      "tags": [
+        "coupon",
+        "loyalty",
+        "rewards",
+        "vip"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/coupon-loyalty-points-balance.json",
+      "htmlFile": "items/coupon-loyalty-points-balance.html"
+    },
+    {
+      "slug": "receipt-payout-statement",
+      "kind": "section",
+      "title": "Creator or seller payout transfer statement",
+      "category": "receipt",
+      "categoryLabel": "Receipt & Billing",
+      "description": "Marketplace payout table detailing gross sales, platform fee deduction, and net bank deposit.",
+      "tags": [
+        "receipt",
+        "payout",
+        "marketplace",
+        "fintech"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/receipt-payout-statement.json",
+      "htmlFile": "items/receipt-payout-statement.html"
     },
     {
       "slug": "receipt-order-summary",
       "kind": "section",
       "title": "Order invoice summary table",
       "category": "receipt",
-      "categoryLabel": "Receipt",
+      "categoryLabel": "Receipt & Billing",
       "description": "Structured line-item billing summary with subtotal and bold total row.",
       "tags": [
         "receipt",
         "invoice",
         "table"
       ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
       "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
       "file": "items/receipt-order-summary.json",
       "htmlFile": "items/receipt-order-summary.html"
     },
     {
-      "slug": "social-links-row",
+      "slug": "receipt-refund-processed",
       "kind": "section",
-      "title": "Social link buttons row",
-      "category": "social",
-      "categoryLabel": "Social",
-      "description": "Centered table row of bordered text social links with zero SVG icons.",
+      "title": "Refund processed breakdown table",
+      "category": "receipt",
+      "categoryLabel": "Receipt & Billing",
+      "description": "Transactional refund notice listing returned items, refund amount, and bank settlement window.",
       "tags": [
-        "social",
-        "links",
-        "row"
+        "receipt",
+        "refund",
+        "return",
+        "transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
       ],
       "html5Free": true,
-      "file": "items/social-links-row.json",
-      "htmlFile": "items/social-links-row.html"
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/receipt-refund-processed.json",
+      "htmlFile": "items/receipt-refund-processed.html"
+    },
+    {
+      "slug": "receipt-subscription-renewal",
+      "kind": "section",
+      "title": "SaaS subscription renewal summary card",
+      "category": "receipt",
+      "categoryLabel": "Receipt & Billing",
+      "description": "Clean key-value billing receipt showing plan tier, card ending digits, billing cycle, and invoice PDF link.",
+      "tags": [
+        "receipt",
+        "subscription",
+        "billing",
+        "saas"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/receipt-subscription-renewal.json",
+      "htmlFile": "items/receipt-subscription-renewal.html"
+    },
+    {
+      "slug": "receipt-tax-invoice-header",
+      "kind": "section",
+      "title": "Tax invoice metadata header block",
+      "category": "receipt",
+      "categoryLabel": "Receipt & Billing",
+      "description": "Structured invoice header table with Invoice ID, issue date, due date, VAT number, and Paid badge.",
+      "tags": [
+        "receipt",
+        "invoice",
+        "tax",
+        "b2b"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/receipt-tax-invoice-header.json",
+      "htmlFile": "items/receipt-tax-invoice-header.html"
+    },
+    {
+      "slug": "receipt-two-col-billing-shipping",
+      "kind": "section",
+      "title": "Two-column shipping and billing address block",
+      "category": "receipt",
+      "categoryLabel": "Receipt & Billing",
+      "description": "Order metadata block displaying Shipping Address and Delivery Method alongside Billing Address.",
+      "tags": [
+        "receipt",
+        "addresses",
+        "shipping",
+        "two-col"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/receipt-two-col-billing-shipping.json",
+      "htmlFile": "items/receipt-two-col-billing-shipping.html"
+    },
+    {
+      "slug": "shipping-carrier-tracking-card",
+      "kind": "section",
+      "title": "Carrier tracking number and ETA box",
+      "category": "shipping",
+      "categoryLabel": "Shipping & Tracking",
+      "description": "Shipment details card showing estimated arrival date, carrier name, tracking code, and live Track button.",
+      "tags": [
+        "shipping",
+        "carrier",
+        "eta",
+        "tracking"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/shipping-carrier-tracking-card.json",
+      "htmlFile": "items/shipping-carrier-tracking-card.html"
+    },
+    {
+      "slug": "shipping-step-progress-tracker",
+      "kind": "section",
+      "title": "Four-stage shipment milestone tracker",
+      "category": "shipping",
+      "categoryLabel": "Shipping & Tracking",
+      "description": "Visual table-cell progress bar highlighting Ordered, Packed, Shipped, and Out for Delivery stages.",
+      "tags": [
+        "shipping",
+        "tracker",
+        "progress",
+        "order"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/shipping-step-progress-tracker.json",
+      "htmlFile": "items/shipping-step-progress-tracker.html"
+    },
+    {
+      "slug": "shipping-pickup-ready-qr",
+      "kind": "section",
+      "title": "In-store pickup ready verification pass",
+      "category": "shipping",
+      "categoryLabel": "Shipping & Tracking",
+      "description": "Click-and-collect pickup card displaying large Pickup Code, store address, and hold deadline.",
+      "tags": [
+        "shipping",
+        "pickup",
+        "retail",
+        "pass"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/shipping-pickup-ready-qr.json",
+      "htmlFile": "items/shipping-pickup-ready-qr.html"
+    },
+    {
+      "slug": "shipping-delivery-photo-proof",
+      "kind": "section",
+      "title": "Package delivered confirmation card",
+      "category": "shipping",
+      "categoryLabel": "Shipping & Tracking",
+      "description": "Delivered status block with timestamp, drop-off location note, and missing-package help link.",
+      "tags": [
+        "shipping",
+        "delivered",
+        "confirmation",
+        "transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/shipping-delivery-photo-proof.json",
+      "htmlFile": "items/shipping-delivery-photo-proof.html"
+    },
+    {
+      "slug": "security-api-key-rotation",
+      "kind": "section",
+      "title": "Developer API token expiration warning",
+      "category": "security",
+      "categoryLabel": "Security & OTP",
+      "description": "Technical security notice showing masked API key prefix, expiration date, and Rotate Key CTA.",
+      "tags": [
+        "security",
+        "api-key",
+        "developer",
+        "rotation"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/security-api-key-rotation.json",
+      "htmlFile": "items/security-api-key-rotation.html"
+    },
+    {
+      "slug": "security-new-device-signin",
+      "kind": "section",
+      "title": "New device sign-in metadata table",
+      "category": "security",
+      "categoryLabel": "Security & OTP",
+      "description": "Security audit table showing device, browser, location, and IP address with an emergency Lock Account button.",
+      "tags": [
+        "security",
+        "login-alert",
+        "audit",
+        "device"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/security-new-device-signin.json",
+      "htmlFile": "items/security-new-device-signin.html"
+    },
+    {
+      "slug": "security-otp-verification-code",
+      "kind": "section",
+      "title": "One-time 6-digit verification code block",
+      "category": "security",
+      "categoryLabel": "Security & OTP",
+      "description": "High-legibility OTP authentication block with monospace verification digits and 10-minute expiry warning.",
+      "tags": [
+        "security",
+        "otp",
+        "2fa",
+        "verification"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/security-otp-verification-code.json",
+      "htmlFile": "items/security-otp-verification-code.html"
+    },
+    {
+      "slug": "security-password-changed-confirm",
+      "kind": "section",
+      "title": "Password updated confirmation alert",
+      "category": "security",
+      "categoryLabel": "Security & OTP",
+      "description": "Post-change security confirmation notice with timestamp and emergency reset link if unauthorized.",
+      "tags": [
+        "security",
+        "password",
+        "confirmation",
+        "alert"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/security-password-changed-confirm.json",
+      "htmlFile": "items/security-password-changed-confirm.html"
+    },
+    {
+      "slug": "security-magic-signin-button",
+      "kind": "section",
+      "title": "Passwordless magic link sign-in block",
+      "category": "security",
+      "categoryLabel": "Security & OTP",
+      "description": "One-click login section pairing a VML sign-in button with a plain-text fallback URL box.",
+      "tags": [
+        "security",
+        "magic-link",
+        "auth",
+        "login"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/security-magic-signin-button.json",
+      "htmlFile": "items/security-magic-signin-button.html"
+    },
+    {
+      "slug": "event-date-calendar-card",
+      "kind": "section",
+      "title": "Calendar leaf date badge and webinar RSVP",
+      "category": "event",
+      "categoryLabel": "Event & Schedule",
+      "description": "Split event card featuring a visual table calendar tile beside session details and RSVP button.",
+      "tags": [
+        "event",
+        "webinar",
+        "calendar",
+        "rsvp"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/event-date-calendar-card.json",
+      "htmlFile": "items/event-date-calendar-card.html"
+    },
+    {
+      "slug": "event-ticket-pass-summary",
+      "kind": "section",
+      "title": "Event registration ticket pass block",
+      "category": "event",
+      "categoryLabel": "Event & Schedule",
+      "description": "Confirmed attendee pass showing badge tier, confirmation code, venue address, and calendar links.",
+      "tags": [
+        "event",
+        "ticket",
+        "pass",
+        "confirmation"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/event-ticket-pass-summary.json",
+      "htmlFile": "items/event-ticket-pass-summary.html"
+    },
+    {
+      "slug": "event-agenda-schedule-table",
+      "kind": "section",
+      "title": "Time-slotted conference agenda table",
+      "category": "event",
+      "categoryLabel": "Event & Schedule",
+      "description": "Three-slot event schedule table with timestamps, session titles, and track badges.",
+      "tags": [
+        "event",
+        "agenda",
+        "schedule",
+        "table"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/event-agenda-schedule-table.json",
+      "htmlFile": "items/event-agenda-schedule-table.html"
+    },
+    {
+      "slug": "event-speaker-lineup-two-col",
+      "kind": "section",
+      "title": "Two-column event speaker profile cards",
+      "category": "event",
+      "categoryLabel": "Event & Schedule",
+      "description": "Featured speakers row with circular portraits, names, roles, and session topics.",
+      "tags": [
+        "event",
+        "speakers",
+        "two-col",
+        "conference"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/event-speaker-lineup-two-col.json",
+      "htmlFile": "items/event-speaker-lineup-two-col.html"
+    },
+    {
+      "slug": "survey-multiple-choice-feedback",
+      "kind": "section",
+      "title": "Four-option multiple choice inbox poll",
+      "category": "survey",
+      "categoryLabel": "Survey & NPS",
+      "description": "Stacked full-width clickable option bars for segmentation or churn/win-back research.",
+      "tags": [
+        "survey",
+        "poll",
+        "segmentation",
+        "winback"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/survey-multiple-choice-feedback.json",
+      "htmlFile": "items/survey-multiple-choice-feedback.html"
+    },
+    {
+      "slug": "survey-five-star-rating",
+      "kind": "section",
+      "title": "One-click 5-star product review bar",
+      "category": "survey",
+      "categoryLabel": "Survey & NPS",
+      "description": "Five bordered star buttons enabling instant post-purchase rating from any email client.",
+      "tags": [
+        "survey",
+        "stars",
+        "review",
+        "ecommerce"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/survey-five-star-rating.json",
+      "htmlFile": "items/survey-five-star-rating.html"
+    },
+    {
+      "slug": "survey-thumbs-binary-poll",
+      "kind": "section",
+      "title": "Quick two-button CSAT support poll",
+      "category": "survey",
+      "categoryLabel": "Survey & NPS",
+      "description": "Simple binary satisfaction prompt for newsletter issues or closed support tickets.",
+      "tags": [
+        "survey",
+        "csat",
+        "poll",
+        "support"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/survey-thumbs-binary-poll.json",
+      "htmlFile": "items/survey-thumbs-binary-poll.html"
+    },
+    {
+      "slug": "survey-nps-zero-to-ten",
+      "kind": "section",
+      "title": "Zero-to-ten clickable NPS rating scale",
+      "category": "survey",
+      "categoryLabel": "Survey & NPS",
+      "description": "11-cell table Net Promoter Score survey widget allowing 1-click rating straight from the inbox.",
+      "tags": [
+        "survey",
+        "nps",
+        "feedback",
+        "rating"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/survey-nps-zero-to-ten.json",
+      "htmlFile": "items/survey-nps-zero-to-ten.html"
     },
     {
       "slug": "testimonial-quote-box",
@@ -408,9 +2146,2237 @@
         "quote",
         "accent"
       ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "text"
+      ],
       "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
       "file": "items/testimonial-quote-box.json",
       "htmlFile": "items/testimonial-quote-box.html"
+    },
+    {
+      "slug": "testimonial-case-study-metric",
+      "kind": "section",
+      "title": "Case study ROI stat with client quote",
+      "category": "testimonial",
+      "categoryLabel": "Testimonial",
+      "description": "Split social-proof banner combining a bold +142% conversion stat box with an executive quote.",
+      "tags": [
+        "testimonial",
+        "case-study",
+        "roi",
+        "b2b"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/testimonial-case-study-metric.json",
+      "htmlFile": "items/testimonial-case-study-metric.html"
+    },
+    {
+      "slug": "testimonial-two-col-reviews",
+      "kind": "section",
+      "title": "Two-column customer review quotes",
+      "category": "testimonial",
+      "categoryLabel": "Testimonial",
+      "description": "Side-by-side customer endorsements with star ratings and company attributions.",
+      "tags": [
+        "testimonial",
+        "two-col",
+        "quotes",
+        "responsive"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/testimonial-two-col-reviews.json",
+      "htmlFile": "items/testimonial-two-col-reviews.html"
+    },
+    {
+      "slug": "testimonial-star-review-card",
+      "kind": "section",
+      "title": "Verified 5-star customer review card",
+      "category": "testimonial",
+      "categoryLabel": "Testimonial",
+      "description": "Bordered social-proof review tile with gold star rating, headline, quote, and verified badge.",
+      "tags": [
+        "testimonial",
+        "review",
+        "stars",
+        "social-proof"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/testimonial-star-review-card.json",
+      "htmlFile": "items/testimonial-star-review-card.html"
+    },
+    {
+      "slug": "team-account-manager-card",
+      "kind": "section",
+      "title": "Dedicated account manager booking card",
+      "category": "team",
+      "categoryLabel": "Author & Signature",
+      "description": "Customer success specialist intro card with portrait, direct email, and Book a Call button.",
+      "tags": [
+        "team",
+        "csm",
+        "onboarding",
+        "booking"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/team-account-manager-card.json",
+      "htmlFile": "items/team-account-manager-card.html"
+    },
+    {
+      "slug": "team-host-bio-spotlight",
+      "kind": "section",
+      "title": "Editorial author bio footer box",
+      "category": "team",
+      "categoryLabel": "Author & Signature",
+      "description": "Newsletter writer biography card with portrait, short background blurb, and archive link.",
+      "tags": [
+        "team",
+        "author",
+        "bio",
+        "newsletter"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/team-host-bio-spotlight.json",
+      "htmlFile": "items/team-host-bio-spotlight.html"
+    },
+    {
+      "slug": "team-founder-signature",
+      "kind": "section",
+      "title": "Personal founder sign-off with avatar",
+      "category": "team",
+      "categoryLabel": "Author & Signature",
+      "description": "Warm personal signature row pairing a circular headshot with founder name, title, and P.S. note.",
+      "tags": [
+        "team",
+        "signature",
+        "founder",
+        "personal"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/team-founder-signature.json",
+      "htmlFile": "items/team-founder-signature.html"
+    },
+    {
+      "slug": "cta-banner-strip",
+      "kind": "section",
+      "title": "Full-width primary CTA strip",
+      "category": "cta",
+      "categoryLabel": "CTA",
+      "description": "High-contrast call-to-action banner with accent VML button.",
+      "tags": [
+        "cta",
+        "banner",
+        "button"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "onPrimary",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/cta-banner-strip.json",
+      "htmlFile": "items/cta-banner-strip.html"
+    },
+    {
+      "slug": "cta-dark-secondary-card",
+      "kind": "section",
+      "title": "Inset secondary-color CTA banner",
+      "category": "cta",
+      "categoryLabel": "CTA",
+      "description": "Padded inset banner filled with secondary brand color, white headline, and high-contrast accent CTA.",
+      "tags": [
+        "cta",
+        "secondary",
+        "inset",
+        "multi-color"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "secondary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/cta-dark-secondary-card.json",
+      "htmlFile": "items/cta-dark-secondary-card.html"
+    },
+    {
+      "slug": "cta-app-download-badges",
+      "kind": "section",
+      "title": "Mobile companion app download strip",
+      "category": "cta",
+      "categoryLabel": "CTA",
+      "description": "Cross-platform mobile promo section with table-built iOS App Store and Android Google Play buttons.",
+      "tags": [
+        "cta",
+        "mobile-app",
+        "ios",
+        "android"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/cta-app-download-badges.json",
+      "htmlFile": "items/cta-app-download-badges.html"
+    },
+    {
+      "slug": "cta-split-banner-action",
+      "kind": "section",
+      "title": "Split tinted call-to-action card",
+      "category": "cta",
+      "categoryLabel": "CTA",
+      "description": "Two-column CTA panel pairing left headline and subcopy with a right bulletproof VML button.",
+      "tags": [
+        "cta",
+        "split",
+        "card",
+        "responsive"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/cta-split-banner-action.json",
+      "htmlFile": "items/cta-split-banner-action.html"
+    },
+    {
+      "slug": "social-share-newsletter",
+      "kind": "section",
+      "title": "Forward or share newsletter issue bar",
+      "category": "social",
+      "categoryLabel": "Social & Apps",
+      "description": "Editorial sharing prompt with one-click share links for X, LinkedIn, and email forwarding.",
+      "tags": [
+        "social",
+        "share",
+        "newsletter",
+        "forward"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/social-share-newsletter.json",
+      "htmlFile": "items/social-share-newsletter.html"
+    },
+    {
+      "slug": "social-links-row",
+      "kind": "section",
+      "title": "Social link buttons row",
+      "category": "social",
+      "categoryLabel": "Social & Apps",
+      "description": "Centered table row of bordered text social links with zero SVG icons.",
+      "tags": [
+        "social",
+        "links",
+        "row"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/social-links-row.json",
+      "htmlFile": "items/social-links-row.html"
+    },
+    {
+      "slug": "social-community-channels",
+      "kind": "section",
+      "title": "Three-column community channels strip",
+      "category": "social",
+      "categoryLabel": "Social & Apps",
+      "description": "Three bordered cards inviting readers to Discord, Community Forum, and GitHub Discussions.",
+      "tags": [
+        "social",
+        "community",
+        "discord",
+        "three-col"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/social-community-channels.json",
+      "htmlFile": "items/social-community-channels.html"
+    },
+    {
+      "slug": "social-trust-badges-strip",
+      "kind": "section",
+      "title": "Three-pillar ecommerce guarantee strip",
+      "category": "social",
+      "categoryLabel": "Social & Apps",
+      "description": "Retail reassurance bar highlighting 30-Day Free Returns, 2-Year Warranty, and 24/7 Support.",
+      "tags": [
+        "social",
+        "trust",
+        "guarantee",
+        "ecommerce"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/social-trust-badges-strip.json",
+      "htmlFile": "items/social-trust-badges-strip.html"
+    },
+    {
+      "slug": "footer-app-and-legal",
+      "kind": "section",
+      "title": "Full retail footer with social and legal links",
+      "category": "footer",
+      "categoryLabel": "Footer",
+      "description": "Comprehensive ecommerce footer combining social row, customer care links, postal address, and 1-click unsubscribe.",
+      "tags": [
+        "footer",
+        "ecommerce",
+        "social",
+        "unsubscribe"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/footer-app-and-legal.json",
+      "htmlFile": "items/footer-app-and-legal.html"
+    },
+    {
+      "slug": "footer-gdpr-compliance-notice",
+      "kind": "section",
+      "title": "GDPR and B2B subscription provenance footer",
+      "category": "footer",
+      "categoryLabel": "Footer",
+      "description": "Compliance-ready B2B footer stating recipient opt-in reason, DPO contact, and instant opt-out.",
+      "tags": [
+        "footer",
+        "gdpr",
+        "compliance",
+        "b2b"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/footer-gdpr-compliance-notice.json",
+      "htmlFile": "items/footer-gdpr-compliance-notice.html"
+    },
+    {
+      "slug": "footer-legal-unsubscribe",
+      "kind": "section",
+      "title": "Legal address and unsubscribe footer",
+      "category": "footer",
+      "categoryLabel": "Footer",
+      "description": "CAN-SPAM compliant footer with mailing address, preferences, and unsubscribe.",
+      "tags": [
+        "footer",
+        "legal",
+        "unsubscribe"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/footer-legal-unsubscribe.json",
+      "htmlFile": "items/footer-legal-unsubscribe.html"
+    },
+    {
+      "slug": "footer-minimal-transactional",
+      "kind": "section",
+      "title": "Minimal transactional security footer",
+      "category": "footer",
+      "categoryLabel": "Footer",
+      "description": "Distraction-free footer for receipts, OTP codes, and security alerts where marketing links are inappropriate.",
+      "tags": [
+        "footer",
+        "transactional",
+        "minimal",
+        "security"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/footer-minimal-transactional.json",
+      "htmlFile": "items/footer-minimal-transactional.html"
+    },
+    {
+      "slug": "footer-two-col-brand-links",
+      "kind": "section",
+      "title": "Two-column brand address and quick links footer",
+      "category": "footer",
+      "categoryLabel": "Footer",
+      "description": "Split footer with company postal address on the left and account/unsubscribe links on the right.",
+      "tags": [
+        "footer",
+        "two-col",
+        "links",
+        "legal"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/footer-two-col-brand-links.json",
+      "htmlFile": "items/footer-two-col-brand-links.html"
+    },
+    {
+      "slug": "email-welcome-community-member",
+      "kind": "email",
+      "title": "Community and forum welcome email",
+      "subject": "Welcome to the community! Where to start",
+      "preheader": "Introduce yourself on Discord, browse top threads, and grab starter kits.",
+      "category": "welcome",
+      "categoryLabel": "Welcome & Onboarding",
+      "description": "Community onboarding email featuring centered hero, Discord/Forum/GitHub cards, top weekly reads, and preferences footer.",
+      "tags": [
+        "welcome",
+        "community",
+        "discord",
+        "forum"
+      ],
+      "sections": [
+        "header-brand-pill-badge",
+        "hero-centered-cta",
+        "social-community-channels",
+        "editorial-numbered-digest",
+        "footer-legal-unsubscribe"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-welcome-community-member.json",
+      "htmlFile": "items/email-welcome-community-member.html"
+    },
+    {
+      "slug": "email-welcome-founder-letter",
+      "kind": "email",
+      "title": "Personal founder welcome letter email",
+      "subject": "Welcome aboard — a quick personal note",
+      "preheader": "Three quick tips to get the most out of your new workspace.",
+      "category": "welcome",
+      "categoryLabel": "Welcome & Onboarding",
+      "description": "Personal founder welcome email combining plain-style letter copy, badge checklist, founder signature, and minimal footer.",
+      "tags": [
+        "welcome",
+        "founder",
+        "personal",
+        "onboarding"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "editorial-letter-body",
+        "features-icon-badge-list",
+        "team-founder-signature",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-welcome-founder-letter.json",
+      "htmlFile": "items/email-welcome-founder-letter.html"
+    },
+    {
+      "slug": "email-welcome-ecommerce-perk",
+      "kind": "email",
+      "title": "Retail welcome email with 25% voucher",
+      "subject": "Welcome! Here is 25% off your first order",
+      "preheader": "Use code WELCOME25 at checkout plus free returns on every order.",
+      "category": "welcome",
+      "categoryLabel": "Welcome & Onboarding",
+      "description": "Ecommerce welcome email pairing category nav header, dashed 25% coupon box, 3-column bestseller grid, and guarantee strip.",
+      "tags": [
+        "welcome",
+        "ecommerce",
+        "coupon",
+        "retail"
+      ],
+      "sections": [
+        "header-centered-nav-row",
+        "hero-fullbleed-banner",
+        "coupon-dashed-code-box",
+        "product-three-col-catalog",
+        "social-trust-badges-strip",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-welcome-ecommerce-perk.json",
+      "htmlFile": "items/email-welcome-ecommerce-perk.html"
+    },
+    {
+      "slug": "email-welcome-account-setup",
+      "kind": "email",
+      "title": "SaaS workspace setup and CSM intro email",
+      "subject": "Your workspace is live — next steps inside",
+      "preheader": "Connect your first project and meet your dedicated onboarding specialist.",
+      "category": "welcome",
+      "categoryLabel": "Welcome & Onboarding",
+      "description": "Guided SaaS onboarding email with dual-CTA hero, 2x2 capability matrix, quickstart CLI snippet, and account manager booking card.",
+      "tags": [
+        "welcome",
+        "saas",
+        "setup",
+        "csm"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "hero-dual-cta-buttons",
+        "features-two-by-two-matrix",
+        "editorial-code-snippet-box",
+        "team-account-manager-card",
+        "footer-gdpr-compliance-notice"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-welcome-account-setup.json",
+      "htmlFile": "items/email-welcome-account-setup.html"
+    },
+    {
+      "slug": "email-welcome-onboarding",
+      "kind": "email",
+      "title": "Welcome onboarding email",
+      "subject": "Welcome onboarding email",
+      "preheader": "Full welcome email with header, centered hero, 3-step guide, CTA strip, and legal footer.",
+      "category": "welcome",
+      "categoryLabel": "Welcome & Onboarding",
+      "description": "Full welcome email with header, centered hero, 3-step guide, CTA strip, and legal footer.",
+      "tags": [
+        "welcome",
+        "onboarding",
+        "full-email"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-welcome-onboarding.json",
+      "htmlFile": "items/email-welcome-onboarding.html"
+    },
+    {
+      "slug": "email-newsletter-creator-essay",
+      "kind": "email",
+      "title": "Long-form creator essay newsletter",
+      "subject": "Essay: Designing calm interfaces that age well",
+      "preheader": "A 5-minute read from Maya Lin plus reader takeaways.",
+      "category": "newsletter",
+      "categoryLabel": "Newsletter & Digest",
+      "description": "Single-column writer newsletter pairing editorial masthead, letter copy, key takeaway box, author bio spotlight, and forward bar.",
+      "tags": [
+        "newsletter",
+        "creator",
+        "essay",
+        "substack-style"
+      ],
+      "sections": [
+        "announcement-view-in-browser",
+        "hero-editorial-digest-intro",
+        "editorial-letter-body",
+        "editorial-callout-note",
+        "team-host-bio-spotlight",
+        "social-share-newsletter",
+        "footer-legal-unsubscribe"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-newsletter-creator-essay.json",
+      "htmlFile": "items/email-newsletter-creator-essay.html"
+    },
+    {
+      "slug": "email-newsletter-product-roundup",
+      "kind": "email",
+      "title": "Monthly product changelog roundup email",
+      "subject": "What shipped in April: Multi-palette tokens & heatmaps",
+      "preheader": "See every new feature, release milestone, and quickstart command.",
+      "category": "newsletter",
+      "categoryLabel": "Newsletter & Digest",
+      "description": "Product release newsletter combining split header, alternating feature rows, release timeline, CLI snippet, and CTA banner.",
+      "tags": [
+        "newsletter",
+        "changelog",
+        "product-update",
+        "saas"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "hero-split-image",
+        "features-alternating-rows",
+        "features-timeline-milestones",
+        "cta-split-banner-action",
+        "footer-gdpr-compliance-notice"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-newsletter-product-roundup.json",
+      "htmlFile": "items/email-newsletter-product-roundup.html"
+    },
+    {
+      "slug": "email-newsletter-numbered-brief",
+      "kind": "email",
+      "title": "Sunday numbered 3-story briefing email",
+      "subject": "Sunday Dispatch #48: Why teams bet on boring tech",
+      "preheader": "Zero-downtime migrations, plain-markup deliverability, and 50 onboarding calls.",
+      "category": "newsletter",
+      "categoryLabel": "Newsletter & Digest",
+      "description": "Editorial briefing newsletter with browser utility bar, issue masthead, numbered 3-story digest, takeaway note, and share bar.",
+      "tags": [
+        "newsletter",
+        "briefing",
+        "editorial",
+        "numbered"
+      ],
+      "sections": [
+        "announcement-view-in-browser",
+        "header-brand-pill-badge",
+        "hero-editorial-digest-intro",
+        "editorial-numbered-digest",
+        "editorial-callout-note",
+        "social-share-newsletter",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-newsletter-numbered-brief.json",
+      "htmlFile": "items/email-newsletter-numbered-brief.html"
+    },
+    {
+      "slug": "email-newsletter-curated-links",
+      "kind": "email",
+      "title": "Two-column editorial magazine roundup",
+      "subject": "This week in engineering & design systems",
+      "preheader": "Webhook retries, dark-mode tokens, community channels, and quick poll.",
+      "category": "newsletter",
+      "categoryLabel": "Newsletter & Digest",
+      "description": "Visual magazine newsletter with nav header, two-column article cards, bordered reader quote, inbox poll, and community strip.",
+      "tags": [
+        "newsletter",
+        "magazine",
+        "curated",
+        "two-col"
+      ],
+      "sections": [
+        "header-logo-nav",
+        "editorial-two-col-articles",
+        "testimonial-quote-box",
+        "survey-multiple-choice-feedback",
+        "social-community-channels",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-newsletter-curated-links.json",
+      "htmlFile": "items/email-newsletter-curated-links.html"
+    },
+    {
+      "slug": "email-newsletter-digest",
+      "kind": "email",
+      "title": "Weekly newsletter digest email",
+      "subject": "Weekly newsletter digest email",
+      "preheader": "Newsletter with nav header, split featured story, two-column highlights, quote, social row, and footer.",
+      "category": "newsletter",
+      "categoryLabel": "Newsletter & Digest",
+      "description": "Newsletter with nav header, split featured story, two-column highlights, quote, social row, and footer.",
+      "tags": [
+        "newsletter",
+        "digest",
+        "editorial"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-newsletter-digest.json",
+      "htmlFile": "items/email-newsletter-digest.html"
+    },
+    {
+      "slug": "email-invoice-receipt",
+      "kind": "email",
+      "title": "Billing invoice paid email",
+      "subject": "Billing invoice paid email",
+      "preheader": "Invoice receipt email featuring paid status badge, itemized billing table, and support footer.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Invoice receipt email featuring paid status badge, itemized billing table, and support footer.",
+      "tags": [
+        "transactional",
+        "invoice",
+        "billing"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/email-invoice-receipt.json",
+      "htmlFile": "items/email-invoice-receipt.html"
+    },
+    {
+      "slug": "email-order-confirmation",
+      "kind": "email",
+      "title": "Order confirmation receipt email",
+      "subject": "Order confirmation receipt email",
+      "preheader": "Complete transactional order confirmation with line-item receipt table and footer.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Complete transactional order confirmation with line-item receipt table and footer.",
+      "tags": [
+        "transactional",
+        "order",
+        "receipt"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-order-confirmation.json",
+      "htmlFile": "items/email-order-confirmation.html"
+    },
+    {
+      "slug": "email-shipping-dispatched",
+      "kind": "email",
+      "title": "Order shipped tracking notification email",
+      "subject": "Your order #NS-4092 is on the way!",
+      "preheader": "Arriving Thursday via UPS Express — track your package live.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Complete shipment dispatch email with 4-step progress tracker, carrier ETA card, thumbnail line items, and shipping/billing addresses.",
+      "tags": [
+        "transactional",
+        "shipping",
+        "tracking",
+        "order"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "shipping-step-progress-tracker",
+        "shipping-carrier-tracking-card",
+        "product-order-items-thumbnails",
+        "receipt-two-col-billing-shipping",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-shipping-dispatched.json",
+      "htmlFile": "items/email-shipping-dispatched.html"
+    },
+    {
+      "slug": "email-shipping-delivered-proof",
+      "kind": "email",
+      "title": "Package delivered confirmation and review email",
+      "subject": "Delivered: Your order #NS-4092 has arrived",
+      "preheader": "Left at Front Porch at 2:14 PM — let us know how everything looks.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Post-delivery confirmation pairing drop-off proof card, order items, 1-click 5-star review bar, and guarantee strip.",
+      "tags": [
+        "transactional",
+        "delivered",
+        "proof",
+        "review"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "shipping-delivery-photo-proof",
+        "product-order-items-thumbnails",
+        "survey-five-star-rating",
+        "social-trust-badges-strip",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-shipping-delivered-proof.json",
+      "htmlFile": "items/email-shipping-delivered-proof.html"
+    },
+    {
+      "slug": "email-shipping-out-for-delivery",
+      "kind": "email",
+      "title": "Package out for delivery today email",
+      "subject": "Out for delivery today: Order #NS-4092",
+      "preheader": "Your courier is in your neighborhood — arriving by 7:00 PM.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Day-of-delivery alert combining top status ribbon, carrier tracking card, cross-sell accessory bundle, and transactional footer.",
+      "tags": [
+        "transactional",
+        "delivery",
+        "shipping",
+        "eta"
+      ],
+      "sections": [
+        "header-dark-primary-band",
+        "shipping-carrier-tracking-card",
+        "product-order-items-thumbnails",
+        "editorial-faq-blocks",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-shipping-out-for-delivery.json",
+      "htmlFile": "items/email-shipping-out-for-delivery.html"
+    },
+    {
+      "slug": "email-password-reset",
+      "kind": "email",
+      "title": "Password reset security email",
+      "subject": "Password reset security email",
+      "preheader": "Focused security email with alert callout, bulletproof reset button, and expiry notice.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Focused security email with alert callout, bulletproof reset button, and expiry notice.",
+      "tags": [
+        "transactional",
+        "security",
+        "password"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-password-reset.json",
+      "htmlFile": "items/email-password-reset.html"
+    },
+    {
+      "slug": "email-refund-confirmation",
+      "kind": "email",
+      "title": "Return received and refund issued email",
+      "subject": "Refund issued: $106.33 credited to your Visa",
+      "preheader": "Your return #RET-309 has been processed — funds arrive in 3–5 days.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Clear refund receipt email with itemized credit breakdown, billing FAQ blocks, and distraction-free transactional footer.",
+      "tags": [
+        "transactional",
+        "refund",
+        "return",
+        "billing"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "receipt-refund-processed",
+        "editorial-faq-blocks",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/email-refund-confirmation.json",
+      "htmlFile": "items/email-refund-confirmation.html"
+    },
+    {
+      "slug": "email-marketplace-payout-sent",
+      "kind": "email",
+      "title": "Seller payout bank transfer confirmation",
+      "subject": "Payout sent: $1,558.00 is on the way to your bank",
+      "preheader": "Transfer #PO-7721 covering 18 orders has been initiated.",
+      "category": "transactional",
+      "categoryLabel": "Transactional & Orders",
+      "description": "Creator and marketplace seller payout notice with transfer statement table, 3-column performance KPIs, and minimal footer.",
+      "tags": [
+        "transactional",
+        "payout",
+        "marketplace",
+        "seller"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "receipt-payout-statement",
+        "stats-three-col-kpis",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-marketplace-payout-sent.json",
+      "htmlFile": "items/email-marketplace-payout-sent.html"
+    },
+    {
+      "slug": "email-security-new-login-alert",
+      "kind": "email",
+      "title": "New device login security alert email",
+      "subject": "Security alert: New sign-in from Chrome on macOS",
+      "preheader": "Review device, location, and IP details or lock your account immediately.",
+      "category": "security",
+      "categoryLabel": "Security & Auth",
+      "description": "Account security alert pairing urgent status banner, device/IP audit table, password-updated confirmation guidelines, and lock CTA.",
+      "tags": [
+        "security",
+        "alert",
+        "device",
+        "audit"
+      ],
+      "sections": [
+        "header-dark-primary-band",
+        "announcement-urgent-alert",
+        "security-new-device-signin",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-security-new-login-alert.json",
+      "htmlFile": "items/email-security-new-login-alert.html"
+    },
+    {
+      "slug": "email-security-magic-link",
+      "kind": "email",
+      "title": "Passwordless magic sign-in link email",
+      "subject": "Sign in to your Northstar workspace",
+      "preheader": "One-click magic sign-in link — expires in 15 minutes.",
+      "category": "security",
+      "categoryLabel": "Security & Auth",
+      "description": "Passwordless authentication email featuring bulletproof VML login button, raw fallback URL, and minimal security footer.",
+      "tags": [
+        "security",
+        "magic-link",
+        "passwordless",
+        "login"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "security-magic-signin-button",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-security-magic-link.json",
+      "htmlFile": "items/email-security-magic-link.html"
+    },
+    {
+      "slug": "email-security-api-key-expiring",
+      "kind": "email",
+      "title": "Production API key rotation reminder email",
+      "subject": "Action required: Production API key expires May 25",
+      "preheader": "Rotate ns_live_98a1...4f2c before May 25 to avoid webhook downtime.",
+      "category": "security",
+      "categoryLabel": "Security & Auth",
+      "description": "Developer ops email combining API key expiration table, CLI rotation snippet, and minimal transactional footer.",
+      "tags": [
+        "security",
+        "api-key",
+        "developer",
+        "ops"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "security-api-key-rotation",
+        "editorial-code-snippet-box",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-security-api-key-expiring.json",
+      "htmlFile": "items/email-security-api-key-expiring.html"
+    },
+    {
+      "slug": "email-security-otp-code",
+      "kind": "email",
+      "title": "Two-factor 6-digit OTP verification email",
+      "subject": "482910 is your verification code",
+      "preheader": "Use code 482910 within 10 minutes to complete sign-in.",
+      "category": "security",
+      "categoryLabel": "Security & Auth",
+      "description": "Focused 2FA code email with dark brand header, large spaced monospace OTP box, and security provenance footer.",
+      "tags": [
+        "security",
+        "otp",
+        "2fa",
+        "code"
+      ],
+      "sections": [
+        "header-dark-primary-band",
+        "security-otp-verification-code",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/email-security-otp-code.json",
+      "htmlFile": "items/email-security-otp-code.html"
+    },
+    {
+      "slug": "email-saas-quota-limit-warning",
+      "kind": "email",
+      "title": "85% API quota threshold upgrade email",
+      "subject": "Heads up: Workspace has reached 85% of monthly API quota",
+      "preheader": "Review current cycle meters or unlock unlimited capacity on Pro Annual.",
+      "category": "saas",
+      "categoryLabel": "SaaS & Billing",
+      "description": "Proactive usage threshold email displaying nested progress bars, Pro annual upgrade card, and tier capability matrix.",
+      "tags": [
+        "saas",
+        "quota",
+        "usage-alert",
+        "upsell"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "announcement-urgent-alert",
+        "stats-usage-progress-bars",
+        "pricing-plan-upgrade-card",
+        "pricing-feature-comparison-table",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-saas-quota-limit-warning.json",
+      "htmlFile": "items/email-saas-quota-limit-warning.html"
+    },
+    {
+      "slug": "email-saas-weekly-usage-report",
+      "kind": "email",
+      "title": "Automated weekly SaaS metrics digest email",
+      "subject": "Weekly Report: $48,920 processed (+18.4%)",
+      "preheader": "Your 7-day revenue, delivery KPIs, and activity trends.",
+      "category": "saas",
+      "categoryLabel": "SaaS & Billing",
+      "description": "Automated SaaS analytics email pairing KPI spotlight hero, 3-column stat tiles, weekly scorecard table, and mobile app download bar.",
+      "tags": [
+        "saas",
+        "analytics",
+        "weekly-report",
+        "kpi"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "hero-metric-spotlight",
+        "stats-three-col-kpis",
+        "stats-weekly-activity-digest",
+        "cta-app-download-badges",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-saas-weekly-usage-report.json",
+      "htmlFile": "items/email-saas-weekly-usage-report.html"
+    },
+    {
+      "slug": "email-saas-payment-failed-dunning",
+      "kind": "email",
+      "title": "Failed payment dunning recovery email",
+      "subject": "Action required: Payment of $49.00 could not be processed",
+      "preheader": "Update Visa ending 4242 before May 28 to keep Pro features active.",
+      "category": "saas",
+      "categoryLabel": "SaaS & Billing",
+      "description": "Dunning recovery email with urgent billing alert, subscription summary card, split update-card CTA, and FAQ.",
+      "tags": [
+        "saas",
+        "dunning",
+        "billing-alert",
+        "recovery"
+      ],
+      "sections": [
+        "header-dark-primary-band",
+        "announcement-urgent-alert",
+        "receipt-subscription-renewal",
+        "cta-split-banner-action",
+        "editorial-faq-blocks",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-saas-payment-failed-dunning.json",
+      "htmlFile": "items/email-saas-payment-failed-dunning.html"
+    },
+    {
+      "slug": "email-saas-subscription-renewed",
+      "kind": "email",
+      "title": "Monthly subscription invoice paid email",
+      "subject": "Receipt for your May Pro subscription ($49.00)",
+      "preheader": "Tax invoice #INV-2026-1042 is paid in full — summary inside.",
+      "category": "saas",
+      "categoryLabel": "SaaS & Billing",
+      "description": "B2B SaaS renewal receipt combining tax invoice header, subscription key-value card, billing FAQ, and minimal footer.",
+      "tags": [
+        "saas",
+        "invoice",
+        "renewal",
+        "receipt"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "receipt-tax-invoice-header",
+        "receipt-subscription-renewal",
+        "editorial-faq-blocks",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": false,
+      "file": "items/email-saas-subscription-renewed.json",
+      "htmlFile": "items/email-saas-subscription-renewed.html"
+    },
+    {
+      "slug": "email-saas-trial-ending",
+      "kind": "email",
+      "title": "SaaS free trial ending in 3 days email",
+      "subject": "3 days left on your Pro trial — keep your workspace live",
+      "preheader": "Compare Starter vs Pro plans or book 15 minutes with our team.",
+      "category": "saas",
+      "categoryLabel": "SaaS & Billing",
+      "description": "High-converting SaaS trial expiry email with 3-day countdown box, two-tier pricing comparison, ROI case study, and CSM card.",
+      "tags": [
+        "saas",
+        "trial",
+        "conversion",
+        "pricing"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "pricing-trial-countdown-box",
+        "pricing-two-tier-comparison",
+        "testimonial-case-study-metric",
+        "team-account-manager-card",
+        "footer-gdpr-compliance-notice"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-saas-trial-ending.json",
+      "htmlFile": "items/email-saas-trial-ending.html"
+    },
+    {
+      "slug": "email-ecommerce-abandoned-cart",
+      "kind": "email",
+      "title": "Abandoned cart recovery email with free-shipping bar",
+      "subject": "You left something behind (just $14 from free express shipping)",
+      "preheader": "Your Field Watch and Canvas Daypack are reserved in your bag.",
+      "category": "ecommerce",
+      "categoryLabel": "Ecommerce Lifecycle",
+      "description": "Cart recovery email combining free-shipping progress bar, saved cart items with thumbnails, verified 5-star review, and guarantee strip.",
+      "tags": [
+        "ecommerce",
+        "abandoned-cart",
+        "recovery",
+        "cart"
+      ],
+      "sections": [
+        "announcement-shipping-threshold",
+        "header-centered-nav-row",
+        "product-abandoned-cart-items",
+        "testimonial-star-review-card",
+        "social-trust-badges-strip",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-ecommerce-abandoned-cart.json",
+      "htmlFile": "items/email-ecommerce-abandoned-cart.html"
+    },
+    {
+      "slug": "email-ecommerce-back-in-stock",
+      "kind": "email",
+      "title": "Back-in-stock alert and bundle cross-sell email",
+      "subject": "Back in stock: Studio ANC Headphones (limited batch)",
+      "preheader": "Your waitlist item just restocked — bundle accessories and save 15%.",
+      "category": "ecommerce",
+      "categoryLabel": "Ecommerce Lifecycle",
+      "description": "Restock alert email featuring top promo strip, product spotlight card, 15%-off accessory bundle strip, and two-column buyer reviews.",
+      "tags": [
+        "ecommerce",
+        "back-in-stock",
+        "waitlist",
+        "product"
+      ],
+      "sections": [
+        "announcement-top-promo-bar",
+        "header-centered-nav-row",
+        "product-featured-spotlight",
+        "product-bundle-cross-sell",
+        "testimonial-two-col-reviews",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-ecommerce-back-in-stock.json",
+      "htmlFile": "items/email-ecommerce-back-in-stock.html"
+    },
+    {
+      "slug": "email-ecommerce-pickup-ready",
+      "kind": "email",
+      "title": "Click-and-collect store pickup ready email",
+      "subject": "Ready for pickup: Show code PK-849 at Downtown Flagship",
+      "preheader": "Open 10 AM – 7 PM daily. Held for you through Tuesday, May 21.",
+      "category": "ecommerce",
+      "categoryLabel": "Ecommerce Lifecycle",
+      "description": "Retail pickup notification pairing verification pass code, thumbnail order items, pickup FAQ, and minimal transactional footer.",
+      "tags": [
+        "ecommerce",
+        "pickup",
+        "bopis",
+        "retail"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "shipping-pickup-ready-qr",
+        "product-order-items-thumbnails",
+        "editorial-faq-blocks",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-ecommerce-pickup-ready.json",
+      "htmlFile": "items/email-ecommerce-pickup-ready.html"
+    },
+    {
+      "slug": "email-ecommerce-post-purchase-review",
+      "kind": "email",
+      "title": "Post-purchase review request and loyalty points email",
+      "subject": "How did we do? Rate your recent order & earn 150 points",
+      "preheader": "Tap a star rating right inside this email to claim bonus Gold points.",
+      "category": "ecommerce",
+      "categoryLabel": "Ecommerce Lifecycle",
+      "description": "Post-purchase lifecycle email pairing 1-click 5-star rating bar, loyalty points balance card, and 3-column recommended products.",
+      "tags": [
+        "ecommerce",
+        "review-request",
+        "loyalty",
+        "post-purchase"
+      ],
+      "sections": [
+        "header-centered-nav-row",
+        "survey-five-star-rating",
+        "coupon-loyalty-points-balance",
+        "product-three-col-catalog",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-ecommerce-post-purchase-review.json",
+      "htmlFile": "items/email-ecommerce-post-purchase-review.html"
+    },
+    {
+      "slug": "email-ecommerce-vip-loyalty-reward",
+      "kind": "email",
+      "title": "VIP Gold tier unlocked reward email",
+      "subject": "You unlocked $18.50 in VIP Gold rewards!",
+      "preheader": "Redeem your points balance or share $20 with a friend.",
+      "category": "ecommerce",
+      "categoryLabel": "Ecommerce Lifecycle",
+      "description": "Customer retention email highlighting VIP loyalty balance, referral reward card, 2-column product showcase, and trust strip.",
+      "tags": [
+        "ecommerce",
+        "vip",
+        "loyalty",
+        "retention"
+      ],
+      "sections": [
+        "announcement-top-promo-bar",
+        "header-centered-nav-row",
+        "coupon-loyalty-points-balance",
+        "product-card-row",
+        "coupon-referral-reward-card",
+        "social-trust-badges-strip",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-ecommerce-vip-loyalty-reward.json",
+      "htmlFile": "items/email-ecommerce-vip-loyalty-reward.html"
+    },
+    {
+      "slug": "email-promo-referral-program",
+      "kind": "email",
+      "title": "Customer referral Give $20 Get $20 campaign",
+      "subject": "Give $20, Get $20 for every friend you invite",
+      "preheader": "Your personal referral link is ready — no cap on rewards.",
+      "category": "promotional",
+      "categoryLabel": "Promotional & Sales",
+      "description": "Viral referral campaign combining referral link card, 3-step how-it-works row, two-column customer reviews, and share strip.",
+      "tags": [
+        "promotional",
+        "referral",
+        "viral",
+        "credits"
+      ],
+      "sections": [
+        "header-brand-pill-badge",
+        "coupon-referral-reward-card",
+        "features-three-col-grid",
+        "testimonial-two-col-reviews",
+        "social-share-newsletter",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-promo-referral-program.json",
+      "htmlFile": "items/email-promo-referral-program.html"
+    },
+    {
+      "slug": "email-promo-digital-gift-card",
+      "kind": "email",
+      "title": "Digital gift card delivery email",
+      "subject": "Jordan sent you a $75.00 Atelier & Co. Gift Card!",
+      "preheader": "Your redemption code GIFT-7592-XK40 never expires.",
+      "category": "promotional",
+      "categoryLabel": "Promotional & Sales",
+      "description": "Gift card delivery email featuring styled voucher panel, top product picks to spend it on, and retail guarantee footer.",
+      "tags": [
+        "promotional",
+        "gift-card",
+        "gift",
+        "voucher"
+      ],
+      "sections": [
+        "header-centered-nav-row",
+        "coupon-gift-card-voucher",
+        "product-three-col-catalog",
+        "social-trust-badges-strip",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-promo-digital-gift-card.json",
+      "htmlFile": "items/email-promo-digital-gift-card.html"
+    },
+    {
+      "slug": "email-flash-sale",
+      "kind": "email",
+      "title": "Flash sale promo code email",
+      "subject": "Flash sale promo code email",
+      "preheader": "Sale campaign email with banner CTA, promo code highlight row, and two-column product showcase.",
+      "category": "promotional",
+      "categoryLabel": "Promotional & Sales",
+      "description": "Sale campaign email with banner CTA, promo code highlight row, and two-column product showcase.",
+      "tags": [
+        "promotional",
+        "sale",
+        "coupon"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-flash-sale.json",
+      "htmlFile": "items/email-flash-sale.html"
+    },
+    {
+      "slug": "email-product-launch",
+      "kind": "email",
+      "title": "Product launch announcement email",
+      "subject": "Product launch announcement email",
+      "preheader": "Full launch email combining nav header, split hero, product grid, testimonial, and legal footer.",
+      "category": "promotional",
+      "categoryLabel": "Promotional & Sales",
+      "description": "Full launch email combining nav header, split hero, product grid, testimonial, and legal footer.",
+      "tags": [
+        "promotional",
+        "launch",
+        "product"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-product-launch.json",
+      "htmlFile": "items/email-product-launch.html"
+    },
+    {
+      "slug": "email-promo-annual-plan-discount",
+      "kind": "email",
+      "title": "SaaS annual plan 2-months-free campaign email",
+      "subject": "Save $120/yr: Switch to Annual & get 2 months free",
+      "preheader": "Before-vs-after ROI breakdown and full Pro vs Team comparison inside.",
+      "category": "promotional",
+      "categoryLabel": "Promotional & Sales",
+      "description": "B2B upgrade campaign pairing solid primary color-block hero, Before/After ROI cards, plan matrix table, and case-study quote.",
+      "tags": [
+        "promotional",
+        "saas",
+        "annual-sale",
+        "upgrade"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "hero-primary-color-block",
+        "stats-comparison-before-after",
+        "pricing-feature-comparison-table",
+        "testimonial-case-study-metric",
+        "footer-gdpr-compliance-notice"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-promo-annual-plan-discount.json",
+      "htmlFile": "items/email-promo-annual-plan-discount.html"
+    },
+    {
+      "slug": "email-promo-seasonal-collection",
+      "kind": "email",
+      "title": "Seasonal lookbook and 3-column catalog email",
+      "subject": "New Arrivals: Spring Studio Collection + 25% off",
+      "preheader": "Explore everyday essentials crafted for travel and focused work.",
+      "category": "promotional",
+      "categoryLabel": "Promotional & Sales",
+      "description": "Visual retail campaign with top ribbon, nav header, full-bleed hero, 3-column catalog, dashed voucher code, and guarantee strip.",
+      "tags": [
+        "promotional",
+        "seasonal",
+        "lookbook",
+        "ecommerce"
+      ],
+      "sections": [
+        "announcement-top-promo-bar",
+        "header-centered-nav-row",
+        "hero-fullbleed-banner",
+        "product-three-col-catalog",
+        "coupon-dashed-code-box",
+        "social-trust-badges-strip",
+        "footer-app-and-legal"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-promo-seasonal-collection.json",
+      "htmlFile": "items/email-promo-seasonal-collection.html"
+    },
+    {
+      "slug": "email-event-invitation",
+      "kind": "email",
+      "title": "Event invitation RSVP email",
+      "subject": "Event invitation RSVP email",
+      "preheader": "Event invite email with hero headline, date/venue table, dual feature highlights, and RSVP CTA.",
+      "category": "event",
+      "categoryLabel": "Events & Webinars",
+      "description": "Event invite email with hero headline, date/venue table, dual feature highlights, and RSVP CTA.",
+      "tags": [
+        "event",
+        "invitation",
+        "rsvp"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": false,
+      "file": "items/email-event-invitation.json",
+      "htmlFile": "items/email-event-invitation.html"
+    },
+    {
+      "slug": "email-event-conference-pass",
+      "kind": "email",
+      "title": "In-person conference attendee ticket email",
+      "subject": "Your Northstar Summit Pass (#TKT-4920) & Schedule",
+      "preheader": "Pier 27 San Francisco — doors open 8:30 AM. Calendar links inside.",
+      "category": "event",
+      "categoryLabel": "Events & Webinars",
+      "description": "Attendee check-in pass email with ticket badge card, time-slotted agenda, venue FAQ, and mobile companion app links.",
+      "tags": [
+        "event",
+        "conference",
+        "ticket",
+        "pass"
+      ],
+      "sections": [
+        "header-dark-primary-band",
+        "event-ticket-pass-summary",
+        "event-agenda-schedule-table",
+        "editorial-faq-blocks",
+        "cta-app-download-badges",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-event-conference-pass.json",
+      "htmlFile": "items/email-event-conference-pass.html"
+    },
+    {
+      "slug": "email-event-webinar-confirmation",
+      "kind": "email",
+      "title": "Live webinar registration and speaker lineup email",
+      "subject": "You are registered: Scaling Design Systems (May 22)",
+      "preheader": "Add the session to your calendar and meet your speakers.",
+      "category": "event",
+      "categoryLabel": "Events & Webinars",
+      "description": "Webinar confirmation email pairing calendar date card, 2-column speaker bios, agenda schedule, and workshop CTA.",
+      "tags": [
+        "event",
+        "webinar",
+        "speakers",
+        "registration"
+      ],
+      "sections": [
+        "header-brand-pill-badge",
+        "event-date-calendar-card",
+        "event-speaker-lineup-two-col",
+        "event-agenda-schedule-table",
+        "cta-dark-secondary-card",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-event-webinar-confirmation.json",
+      "htmlFile": "items/email-event-webinar-confirmation.html"
+    },
+    {
+      "slug": "email-event-post-webinar-recording",
+      "kind": "email",
+      "title": "Webinar recording replay and slides email",
+      "subject": "Replay + slides: Scaling Design Systems Workshop",
+      "preheader": "Watch the 45-minute recording and grab the key takeaways.",
+      "category": "event",
+      "categoryLabel": "Events & Webinars",
+      "description": "Post-event follow-up email with dual-CTA replay hero, key takeaway callout, binary feedback poll, and enterprise workshop card.",
+      "tags": [
+        "event",
+        "replay",
+        "recording",
+        "follow-up"
+      ],
+      "sections": [
+        "header-split-cta-button",
+        "hero-dual-cta-buttons",
+        "editorial-callout-note",
+        "survey-thumbs-binary-poll",
+        "cta-dark-secondary-card",
+        "footer-gdpr-compliance-notice"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-event-post-webinar-recording.json",
+      "htmlFile": "items/email-event-post-webinar-recording.html"
+    },
+    {
+      "slug": "email-feedback-winback-offer",
+      "kind": "email",
+      "title": "Customer win-back poll and 48-hour offer email",
+      "subject": "We miss you — see what is new + 25% off to return",
+      "preheader": "Tell us what you are building next and claim 25% off.",
+      "category": "feedback",
+      "categoryLabel": "Surveys & Win-Back",
+      "description": "Re-engagement win-back campaign combining countdown banner, 1-click priority poll, release timeline, and dashed 25% voucher.",
+      "tags": [
+        "feedback",
+        "winback",
+        "re-engagement",
+        "coupon"
+      ],
+      "sections": [
+        "announcement-top-promo-bar",
+        "header-brand-pill-badge",
+        "hero-countdown-event-banner",
+        "survey-multiple-choice-feedback",
+        "features-timeline-milestones",
+        "coupon-dashed-code-box",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "accent",
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-feedback-winback-offer.json",
+      "htmlFile": "items/email-feedback-winback-offer.html"
+    },
+    {
+      "slug": "email-feedback-nps-check-in",
+      "kind": "email",
+      "title": "Quarterly 0–10 NPS customer check-in email",
+      "subject": "Quick 1-click question from Jordan (Co-founder)",
+      "preheader": "Tap 0–10 right inside this email — takes two seconds.",
+      "category": "feedback",
+      "categoryLabel": "Surveys & Win-Back",
+      "description": "High-response NPS check-in pairing personal founder note, clickable 0–10 table score bar, and founder signature.",
+      "tags": [
+        "feedback",
+        "nps",
+        "survey",
+        "check-in"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "editorial-letter-body",
+        "survey-nps-zero-to-ten",
+        "team-founder-signature",
+        "footer-two-col-brand-links"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "surface",
+        "surface2",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": false,
+      "responsiveStack": true,
+      "file": "items/email-feedback-nps-check-in.json",
+      "htmlFile": "items/email-feedback-nps-check-in.html"
+    },
+    {
+      "slug": "email-feedback-support-csat",
+      "kind": "email",
+      "title": "Support ticket closed CSAT rating email",
+      "subject": "Ticket #SUP-1928 resolved — how did Elena do?",
+      "preheader": "One click lets our support team know if your issue is solved.",
+      "category": "feedback",
+      "categoryLabel": "Surveys & Win-Back",
+      "description": "Post-support CSAT survey email with binary Yes/Follow-up poll, specialist contact card, and minimal transactional footer.",
+      "tags": [
+        "feedback",
+        "csat",
+        "support",
+        "ticket"
+      ],
+      "sections": [
+        "header-logo-centered",
+        "survey-thumbs-binary-poll",
+        "team-account-manager-card",
+        "footer-minimal-transactional"
+      ],
+      "tokens": [
+        "bg",
+        "border",
+        "muted",
+        "onPrimary",
+        "primary",
+        "secondary",
+        "surface",
+        "text"
+      ],
+      "html5Free": true,
+      "outlookVml": true,
+      "responsiveStack": true,
+      "file": "items/email-feedback-support-csat.json",
+      "htmlFile": "items/email-feedback-support-csat.html"
     }
   ]
 }

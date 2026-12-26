@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "coupon-referral-reward-card",
+    "kind": "section",
+    "category": "coupon",
+    "title": "Give $20 Get $20 referral invite block",
+    "description": "Referral reward card with copyable personal invite URL box and direct share button.",
+    "tags": [
+      "coupon",
+      "referral",
+      "reward",
+      "growth"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border:1px solid {{color.border}};\">\n      <tr>\n        <td align=\"center\" style=\"padding:26px 24px;font-family:Arial,Helvetica,sans-serif;\">\n          <span style=\"display:inline-block;padding:4px 10px;background-color:{{color.accent}};color:#111827;font-size:11px;font-weight:bold;text-transform:uppercase;border-radius:10px;\">Referral Program</span>\n          <div style=\"font-size:22px;font-weight:bold;color:{{color.text}};padding:10px 0 6px 0;\">Give $20, Get $20 in account credit</div>\n          <div style=\"font-size:14px;line-height:20px;color:{{color.muted}};padding-bottom:16px;\">Share your personal invite link below. Every friend who subscribes gets $20 off their first month.</div>\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface}}\" style=\"border:1px solid {{color.border}};margin-bottom:16px;\">\n            <tr>\n              <td align=\"center\" style=\"padding:10px 14px;font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.primary}};font-weight:bold;\">https://example.com/invite/alex-r94</td>\n            </tr>\n          </table>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/referrals\" style=\"height:44px;v-text-anchor:middle;width:180px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.secondary}}\">\n  <w:anchorlock/>\n  <center style=\"color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;\">Invite a friend</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/referrals\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.secondary}};color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;line-height:44px;text-align:center;text-decoration:none;border-radius:6px;padding:0 24px;-webkit-text-size-adjust:none;\">Invite a friend</a>\n<!--<![endif]-->\n        </td>\n      </tr>\n    </table>\n  </td>\n</tr>"
+}

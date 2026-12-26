@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-letter-body",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Personal founder letter body copy",
+    "description": "Readable single-column letter section with personal salutation, well-spaced paragraphs, and inline link.",
+    "tags": [
+      "editorial",
+      "letter",
+      "copy",
+      "plain"
+    ]
+  },
+  "html": "<tr>\n  <td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:30px 36px 20px 36px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Alex,</p>\n    <p style=\"margin:0 0 14px 0;color:{{color.muted}};\">Thank you for joining us this week. We built this workspace so your team can spend less time wrestling brittle formatting and more time shipping meaningful work to customers.</p>\n    <p style=\"margin:0 0 14px 0;color:{{color.muted}};\">Over the next few days we will share three short guides covering <a href=\"https://example.com/guides\" style=\"color:{{color.primary}};font-weight:bold;text-decoration:underline;\">palette tokens</a>, team permissions, and automated exports. Reply directly to this email anytime &mdash; every note comes straight to our product team.</p>\n  </td>\n</tr>"
+}
