@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-workshop-cohort-personal-welcome",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style instructor personal note before Day 1",
+    "description": "Warm professor welcome asking students one goal ahead of Monday lecture.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Welcome to Cohort 12, Alex!</p>\n    <p style=\"margin:0 0 14px 0;\">I read every student bio over coffee this morning — excited to have 38 systems builders from 11 timezones in the room Monday.</p>\n    <p style=\"margin:0 0 16px 0;\">Hit reply with 2 sentences on the distributed-systems headache you most want to solve at work this summer. <a href=\"https://example.com/p/plain-workshop-cohort-personal-welcome\" style=\"color:{{color.primary}};text-decoration:underline;\">Syllabus & Zoom link.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Prof. Elena Rostova</p>\n  </td></tr>"
+}

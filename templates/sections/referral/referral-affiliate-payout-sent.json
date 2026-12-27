@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "referral-affiliate-payout-sent",
+    "kind": "section",
+    "category": "referral",
+    "title": "Partner Commission Payout: $640.00 sent via Wise / ACH!",
+    "description": "Monthly creator/affiliate commission statement breaking down clicks and conversions.",
+    "tags": [
+      "referral",
+      "table",
+      "non-html5"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.accent}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:11px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Partner Commission Payout: $640.00 sent via Wise / ACH!</td>\n        <td align=\"right\" style=\"padding:11px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.accent}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">$640.00 PAID</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">May Conversions</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">8 New Annual Pro Teams (20% RevShare)</td></tr><tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Effective EPC</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">$1.84 per unique link click</td></tr>\n      <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/s/referral-affiliate-payout-sent\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Download Tax Statement</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/s/referral-affiliate-payout-sent\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Download Tax Statement</a>\n<!--<![endif]--></td></tr>\n    </table>\n  </td></tr>"
+}

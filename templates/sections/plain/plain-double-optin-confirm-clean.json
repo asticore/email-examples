@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-double-optin-confirm-clean",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style single-sentence double opt-in confirmation",
+    "description": "Ultra-high-deliverability confirmation email boosting domain sender score.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi!</p>\n    <p style=\"margin:0 0 14px 0;\">Please click the confirmation link below so inbox providers know you genuinely requested Tuesday essays from The Morning Ledger:</p>\n    <p style=\"margin:0 0 16px 0;\">Confirm my email subscription (1 click). <a href=\"https://example.com/p/plain-double-optin-confirm-clean\" style=\"color:{{color.primary}};text-decoration:underline;\">If you didn’t request this, simply ignore this note — you won’t hear from us again.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">undefined</p>\n  </td></tr>"
+}

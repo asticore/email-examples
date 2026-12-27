@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "legal-california-auto-renewal",
+    "kind": "section",
+    "category": "legal",
+    "title": "California ARL clear auto-renewal disclosure",
+    "description": "Statutory renewal transparency table stating exact rate, date, and 1-click cancel.",
+    "tags": [
+      "legal",
+      "table",
+      "non-html5"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.primary}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:11px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">California ARL clear auto-renewal disclosure</td>\n        <td align=\"right\" style=\"padding:11px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">ARL DISCLOSURE</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">First Charge Date</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">June 4, 2026 ($49.00/mo until canceled)</td></tr><tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Cancel Anytime</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Settings → Billing → 1-Click Cancel</td></tr>\n      <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/s/legal-california-auto-renewal\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Manage Subscription</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/s/legal-california-auto-renewal\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Manage Subscription</a>\n<!--<![endif]--></td></tr>\n    </table>\n  </td></tr>"
+}

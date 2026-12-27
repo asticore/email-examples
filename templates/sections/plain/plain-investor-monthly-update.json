@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-investor-monthly-update",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style startup monthly investor update block",
+    "description": "Crisp bulleted founder update covering ARR, burn, wins, and 1 ask.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi everyone,</p>\n    <p style=\"margin:0 0 14px 0;\">Quick May update for Northstar Labs: Net ARR reached $4.2M (+9% MoM), net burn dropped to $18k, and cash in bank stands at $6.4M (30+ yrs runway).</p>\n    <p style=\"margin:0 0 16px 0;\">One ask this month: we are hiring one Staff Rust Storage Engineer — warm intros to former database kernel folks hugely appreciated. <a href=\"https://example.com/p/plain-investor-monthly-update\" style=\"color:{{color.primary}};text-decoration:underline;\">View full KPI sheet.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Noah & Amara</p>\n  </td></tr>"
+}

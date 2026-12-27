@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-churned-user-6mo-what-shipped",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style 6-month \"we fixed what you asked for\" note",
+    "description": "Zero-pressure follow-up when the exact missing feature a user cited ships.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Carlos,</p>\n    <p style=\"margin:0 0 14px 0;\">Back in November you canceled because we lacked EU Frankfurt data residency — fair call at the time.</p>\n    <p style=\"margin:0 0 16px 0;\">Quick note that our Frankfurt sovereign region went GA yesterday with free automated migration. Let me know if you’d like a fresh 30-day sandbox. <a href=\"https://example.com/p/plain-churned-user-6mo-what-shipped\" style=\"color:{{color.primary}};text-decoration:underline;\">See Frankfurt region details.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Noah</p>\n  </td></tr>"
+}

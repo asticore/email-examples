@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-sunset-list-hygiene-goodbye",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style 90-day unengaged list-hygiene sunset",
+    "description": "Deliverability-protecting breakup note removing inactive subscribers cleanly.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi there,</p>\n    <p style=\"margin:0 0 14px 0;\">We noticed you haven’t opened The Morning Ledger in about three months — totally understand how crowded inboxes get.</p>\n    <p style=\"margin:0 0 16px 0;\">To keep our sender reputation clean (and respect your inbox), we’ve paused future issues automatically. Want to stay subscribed? <a href=\"https://example.com/p/plain-sunset-list-hygiene-goodbye\" style=\"color:{{color.primary}};text-decoration:underline;\">Click once here to keep receiving Tuesday essays.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">Warmly, Clara</p>\n  </td></tr>"
+}

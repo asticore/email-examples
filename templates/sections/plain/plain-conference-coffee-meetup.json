@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-conference-coffee-meetup",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style conference hallway-track coffee note",
+    "description": "Low-key peer note scheduling 15-minute espresso near convention venue.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hey Raj,</p>\n    <p style=\"margin:0 0 14px 0;\">Saw on the speaker list you’re also in Amsterdam for SystemsConf next Wednesday! I’ll be three blocks from the venue at Lot61 Coffee 8:30–10:00 AM.</p>\n    <p style=\"margin:0 0 16px 0;\">Zero agenda — stop by for a flat white on me if you have 15 minutes between tracks. <a href=\"https://example.com/p/plain-conference-coffee-meetup\" style=\"color:{{color.primary}};text-decoration:underline;\">Text me or grab a slot.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Marcus</p>\n  </td></tr>"
+}

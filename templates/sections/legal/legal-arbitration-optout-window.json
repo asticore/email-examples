@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "legal-arbitration-optout-window",
+    "kind": "section",
+    "category": "legal",
+    "title": "30-day arbitration opt-out instructions card",
+    "description": "Clear consumer rights block detailing simple email opt-out procedure.",
+    "tags": [
+      "legal",
+      "table",
+      "non-html5"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.primary}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:11px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">30-day arbitration opt-out instructions card</td>\n        <td align=\"right\" style=\"padding:11px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">30-DAY WINDOW</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Opt-Out Deadline</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Within 30 days of account registration</td></tr><tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">How to Opt Out</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Email legal-optout@example.com with account email</td></tr>\n      \n    </table>\n  </td></tr>"
+}

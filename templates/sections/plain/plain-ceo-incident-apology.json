@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-ceo-incident-apology",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style CEO candid downtime apology",
+    "description": "Humble, direct plain-style letter taking full ownership after an outage.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi team,</p>\n    <p style=\"margin:0 0 14px 0;\">Yesterday between 14:08 and 14:22 UTC our webhook queue stalled for 14 minutes during an index migration. Zero events were lost, but delayed alerts broke your trust.</p>\n    <p style=\"margin:0 0 16px 0;\">We have already credited $49 to your June invoice automatically and shipped hard per-tenant connection caps. <a href=\"https://example.com/p/plain-ceo-incident-apology\" style=\"color:{{color.primary}};text-decoration:underline;\">Read our full technical postmortem.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Noah Vance, CEO</p>\n  </td></tr>"
+}

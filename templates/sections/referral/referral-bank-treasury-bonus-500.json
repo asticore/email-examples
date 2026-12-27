@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "referral-bank-treasury-bonus-500",
+    "kind": "section",
+    "category": "referral",
+    "title": "Startup Treasury Referral: Both companies earn $500 cash bonus",
+    "description": "B2B fintech referral block when referred company funds $25k operating account.",
+    "tags": [
+      "referral",
+      "table",
+      "non-html5"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.accent}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:11px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Startup Treasury Referral: Both companies earn $500 cash bonus</td>\n        <td align=\"right\" style=\"padding:11px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.accent}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">$500 EACH CO.</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Requirement</td><td width=\"58%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">$25k+ initial deposit held 60 days</td></tr>\n      <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/s/referral-bank-treasury-bonus-500\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Copy Founder Invite</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/s/referral-bank-treasury-bonus-500\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Copy Founder Invite</a>\n<!--<![endif]--></td></tr>\n    </table>\n  </td></tr>"
+}

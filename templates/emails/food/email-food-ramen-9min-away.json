@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-food-ramen-9min-away",
+    "kind": "email",
+    "category": "food",
+    "title": "Leaving on Your Blue Porch Bench Per Delivery Note",
+    "subject": "Hot & Sealed: Courier Sam Is 9 Minutes Away With Ramen Danbo!",
+    "preheader": "Broth packed separately so noodles arrive springy.",
+    "description": "On the Way: Broth packed separately so noodles arrive springy.",
+    "tags": [
+      "food",
+      "on-the-way",
+      "deliverability-clean"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">On the Way</div>\n    <h2 style=\"margin:7px 0 10px 0;font-size:21px;line-height:28px;color:{{color.text}};\">Leaving on Your Blue Porch Bench Per Delivery Note</h2>\n    <p style=\"margin:0 0 15px 0;font-size:14px;line-height:21px;color:{{color.muted}};\">100% of your $8.00 tip goes directly to courier Sam.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:16px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;border-right:1px solid {{color.border}};\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Arrival Est</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:3px;\">18:34 Local (9 Mins)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Drop Mode</div><div style=\"font-size:13px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Contactless Porch + 1 Ring</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/em/email-food-ramen-9min-away\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/em/email-food-ramen-9min-away\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">View Details</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "food-mealkit-menu-cutoff"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-open-source-maintainer-thanks",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style corporate sponsorship note to OSS author",
+    "description": "Genuine engineering gratitude message notifying maintainer of $500/mo backing.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Kenji,</p>\n    <p style=\"margin:0 0 14px 0;\">Our entire test runner relies on your static parser crate, so our engineering team voted to sponsor your work at $500/month for the next year.</p>\n    <p style=\"margin:0 0 16px 0;\">No logo placement or feature demands — just wanted to say thank you for keeping open source fast and clean. <a href=\"https://example.com/p/plain-open-source-maintainer-thanks\" style=\"color:{{color.primary}};text-decoration:underline;\">Confirmed via GitHub Sponsors.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Tensor Engineering</p>\n  </td></tr>"
+}

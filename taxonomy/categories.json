@@ -31,7 +31,17 @@
     { "id": "changelog", "label": "Changelog & Status" },
     { "id": "nonprofit", "label": "Nonprofit & Giving" },
     { "id": "media", "label": "Video, Podcast & Gallery" },
-    { "id": "divider", "label": "Dividers & Chapter Bars" }
+    { "id": "divider", "label": "Dividers & Chapter Bars" },
+    { "id": "legal", "label": "Legal, GDPR & Compliance" },
+    { "id": "insurance", "label": "Insurance & Claims" },
+    { "id": "utilities", "label": "Utilities, Energy & Telecom" },
+    { "id": "automotive", "label": "Automotive & EV Charging" },
+    { "id": "food", "label": "Food, Grocery & Meal Kits" },
+    { "id": "gaming", "label": "Gaming, Tournaments & Drops" },
+    { "id": "government", "label": "Civic, Permits & Municipal" },
+    { "id": "iot", "label": "Smart Home & IoT Alerts" },
+    { "id": "referral", "label": "Referrals & Ambassadors" },
+    { "id": "plain", "label": "Plain-Style Personal Letters" }
   ],
   "emails": [
     { "id": "welcome", "label": "Welcome & Onboarding" },
@@ -55,6 +65,16 @@
     { "id": "nonprofit", "label": "Donations & Nonprofit" },
     { "id": "b2b", "label": "B2B, Quotes & Contracts" },
     { "id": "marketplace", "label": "Marketplace & Sellers" },
-    { "id": "membership", "label": "Memberships & Subscriptions" }
+    { "id": "membership", "label": "Memberships & Subscriptions" },
+    { "id": "drip", "label": "Lifecycle Drip & Sunset" },
+    { "id": "legal", "label": "Legal, Privacy & Notices" },
+    { "id": "insurance", "label": "Insurance & Policy Claims" },
+    { "id": "utilities", "label": "Utilities, Solar & Fiber" },
+    { "id": "automotive", "label": "Automotive, EV & Service" },
+    { "id": "food", "label": "Restaurants, Grocery & Meal Kits" },
+    { "id": "iot", "label": "Smart Devices & Home Alerts" },
+    { "id": "plain", "label": "Plain-Style High-Inbox Letters" },
+    { "id": "loyalty", "label": "Loyalty, VIP & Referrals" },
+    { "id": "internal", "label": "Internal Ops & Team Updates" }
   ]
 }

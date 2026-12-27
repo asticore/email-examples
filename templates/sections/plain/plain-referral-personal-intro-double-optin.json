@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-referral-personal-intro-double-optin",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style double-opt-in warm introduction request",
+    "description": "Polite permission check before connecting two founders via email.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Nadia,</p>\n    <p style=\"margin:0 0 14px 0;\">My friend Soren (Staff Storage Lead in Stockholm) is researching deterministic billing ledgers and immediately made me think of VervePay.</p>\n    <p style=\"margin:0 0 16px 0;\">Any interest in a quick intro, or too heads-down on Q2 launch right now? Zero pressure either way!</p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Samir</p>\n  </td></tr>"
+}

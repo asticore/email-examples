@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-customer-interview-thankyou",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style user-research interview thank-you",
+    "description": "Warm PM follow-up sharing notes captured and $75 thank-you gift link.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Evelyn,</p>\n    <p style=\"margin:0 0 14px 0;\">Thank you again for sharing 25 minutes of candid feedback on our mobile lab-results view today — already filed 3 concrete fixes for Friday’s sprint.</p>\n    <p style=\"margin:0 0 16px 0;\">Here is the $75 independent bookshop gift credit we promised as a small thank-you. <a href=\"https://example.com/p/plain-customer-interview-thankyou\" style=\"color:{{color.primary}};text-decoration:underline;\">Claim your $75 Bookshop credit.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Hannah Park</p>\n  </td></tr>"
+}

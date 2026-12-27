@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-podcast-guest-invitation",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style podcast guest invitation letter",
+    "description": "Personal host outreach citing specific essay and 35-minute remote setup.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Daniel,</p>\n    <p style=\"margin:0 0 14px 0;\">Loved your write-up on migrating 400M Postgres rows over lunch. Tessa and I co-host Signal & Noise FM (~28,000 backend engineers per episode).</p>\n    <p style=\"margin:0 0 16px 0;\">Would you be up for a relaxed 35-minute remote conversation in June? Zero prep needed — we ship a USB mic if you need one. <a href=\"https://example.com/p/plain-podcast-guest-invitation\" style=\"color:{{color.primary}};text-decoration:underline;\">Pick any Tuesday morning that works.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Samir</p>\n  </td></tr>"
+}

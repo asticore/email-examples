@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-vip-shopper-handmade-delay",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style workshop maker 3-day kiln delay note",
+    "description": "Honest artisan note turning a minor shipping delay into deeper brand trust.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Liam,</p>\n    <p style=\"margin:0 0 14px 0;\">Writing from the Braga studio — Batch #09 came out of Tuesday’s kiln firing with slightly uneven rim glaze, so we are refiring fresh pieces tonight.</p>\n    <p style=\"margin:0 0 16px 0;\">Your order ships Monday via free upgraded 2-Day Express instead of Friday Ground. Reply anytime if you need a gift card by Friday instead. <a href=\"https://example.com/p/plain-vip-shopper-handmade-delay\" style=\"color:{{color.primary}};text-decoration:underline;\">Track Workshop Batch #09.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Mateo (Head Ceramicist)</p>\n  </td></tr>"
+}

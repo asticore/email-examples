@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-price-grandfather-loyalty",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style early-customer price-lock promise",
+    "description": "Personal founder letter locking early adopters at their original rate forever.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Claire,</p>\n    <p style=\"margin:0 0 14px 0;\">Next month our public Pro tier moves from $39 to $59/mo after adding multi-region replicas and unlimited viewers.</p>\n    <p style=\"margin:0 0 16px 0;\">Because you backed us in Year 1, your workspace stays at $39/mo for as long as you keep your subscription — zero action needed. <a href=\"https://example.com/p/plain-price-grandfather-loyalty\" style=\"color:{{color.primary}};text-decoration:underline;\">Read our public pricing post.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Noah & Amara</p>\n  </td></tr>"
+}

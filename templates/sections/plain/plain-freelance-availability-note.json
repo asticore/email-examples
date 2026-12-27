@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-freelance-availability-note",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style studio quarterly availability check-in",
+    "description": "Tasteful independent designer/consultant quarterly availability note.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Claire,</p>\n    <p style=\"margin:0 0 14px 0;\">Wrapping up our spring fintech design-systems engagement next Friday and opening one product-design slot for July–August.</p>\n    <p style=\"margin:0 0 16px 0;\">Sharing two fresh shipped case studies below in case your team has a Q3 launch queued up. <a href=\"https://example.com/p/plain-freelance-availability-note\" style=\"color:{{color.primary}};text-decoration:underline;\">See recent shipped work.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Sienna (Vesper Studio)</p>\n  </td></tr>"
+}

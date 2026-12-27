@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-book-recommendation-gift",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style complimentary hardcover gift offer",
+    "description": "Relationship-building note offering to mail a favorite technical book.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Julian,</p>\n    <p style=\"margin:0 0 14px 0;\">After our chat about calm software craftsmanship, I kept thinking about Christopher Alexander’s \"The Timeless Way of Building.\"</p>\n    <p style=\"margin:0 0 16px 0;\">We keep a stack at the studio — drop a mailing address if you’d like a copy (no strings, my treat). <a href=\"https://example.com/p/plain-book-recommendation-gift\" style=\"color:{{color.primary}};text-decoration:underline;\">Send shipping address.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Clara</p>\n  </td></tr>"
+}

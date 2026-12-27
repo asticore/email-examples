@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-iot-smoke-monthly-green",
+    "kind": "email",
+    "category": "iot",
+    "title": "Quiet Automated Self-Test Passed Across Every Floor",
+    "subject": "Monthly Safety Check: All 5 Smoke & CO Sensors Tested Healthy ✓",
+    "preheader": "8+ years battery remaining — zero 3 AM chirp guarantee active.",
+    "description": "Monthly Peace: 8+ years battery remaining — zero 3 AM chirp guarantee active.",
+    "tags": [
+      "iot",
+      "monthly-peace",
+      "deliverability-clean"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Monthly Peace</div>\n    <h2 style=\"margin:7px 0 10px 0;font-size:21px;line-height:28px;color:{{color.text}};\">Quiet Automated Self-Test Passed Across Every Floor</h2>\n    <p style=\"margin:0 0 15px 0;font-size:14px;line-height:21px;color:{{color.muted}};\">Share this annual PDF summary with your insurer for a 5% fire-alarm credit.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:16px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;border-right:1px solid {{color.border}};\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Sensors Online</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:3px;\">5 of 5 (Hall, Kitchen, Bsmt)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">CO Electrochemical</div><div style=\"font-size:13px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">100% Calibrated ✓</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/em/email-iot-smoke-monthly-green\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/em/email-iot-smoke-monthly-green\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">View Details</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "iot-smartlock-low-battery"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

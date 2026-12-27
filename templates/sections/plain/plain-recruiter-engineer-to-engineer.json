@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-recruiter-engineer-to-engineer",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style engineering manager hiring note",
+    "description": "Direct EM-written outreach stating exact project, stack, and comp band.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Soren,</p>\n    <p style=\"margin:0 0 14px 0;\">I lead the 6-person storage team at Tensor (not a recruiter — read your blog post on LSM compaction heuristics last week).</p>\n    <p style=\"margin:0 0 16px 0;\">We’re hiring one Staff Engineer ($230k–$265k + 0.35% equity, remote EU/US) to own our NVMe page cache. <a href=\"https://example.com/p/plain-recruiter-engineer-to-engineer\" style=\"color:{{color.primary}};text-decoration:underline;\">Here is our 1-page engineering memo on the role.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Elena Rostova, VP Infra</p>\n  </td></tr>"
+}

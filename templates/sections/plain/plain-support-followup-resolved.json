@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-support-followup-resolved",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style engineer \"did that fix hold?\" check-in",
+    "description": "48-hour post-fix personal check from the engineer who merged the bugfix.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Tomasz,</p>\n    <p style=\"margin:0 0 14px 0;\">Checking in 48 hours after we deployed `v3.8.2` for your Safari modal scroll bug — everything staying smooth on your end?</p>\n    <p style=\"margin:0 0 16px 0;\">No need to reply if all good; just hit reply if you spot even a flicker.</p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Liam (Frontend Systems)</p>\n  </td></tr>"
+}

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-iot-guest-pin-expired",
+    "kind": "email",
+    "category": "iot",
+    "title": "Temporary Houseguest Keypad Code Is No Longer Active",
+    "subject": "Security Hygiene: Weekend Guest PIN #4920 Expired Automatically",
+    "preheader": "Revoked on schedule at 11:00 AM today.",
+    "description": "Access Revoked: Revoked on schedule at 11:00 AM today.",
+    "tags": [
+      "iot",
+      "access-revoked",
+      "deliverability-clean"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Access Revoked</div>\n    <h2 style=\"margin:7px 0 10px 0;font-size:21px;line-height:28px;color:{{color.text}};\">Temporary Houseguest Keypad Code Is No Longer Active</h2>\n    <p style=\"margin:0 0 15px 0;font-size:14px;line-height:21px;color:{{color.muted}};\">No forgotten permanent spare keys floating around.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:16px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;border-right:1px solid {{color.border}};\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Expired Label</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:3px;\">Cousin Sam Visit (#4920)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Active Codes Left</div><div style=\"font-size:13px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">2 Family + 1 Friday Clean</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/em/email-iot-guest-pin-expired\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/em/email-iot-guest-pin-expired\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">View Details</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "iot-smartlock-low-battery"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

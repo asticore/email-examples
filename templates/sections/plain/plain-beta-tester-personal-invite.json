@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-beta-tester-personal-invite",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style private beta invitation for power users",
+    "description": "Personal PM note inviting top 50 users to test a new workflow.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Hannah,</p>\n    <p style=\"margin:0 0 14px 0;\">Because your studio is one of our heaviest keyboard-shortcut teams, I wanted to invite you to try our new SQL Notebook view before public beta.</p>\n    <p style=\"margin:0 0 16px 0;\">I toggled the flag onto your workspace just now — tell me brutally what feels clunky. <a href=\"https://example.com/p/plain-beta-tester-personal-invite\" style=\"color:{{color.primary}};text-decoration:underline;\">Open a blank SQL Notebook.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Devon (Product)</p>\n  </td></tr>"
+}

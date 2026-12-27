@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-csm-quiet-account-checkin",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style CSM helpful check-in (no upsell)",
+    "description": "Low-pressure retention check-in offering architecture help when usage dips.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hey Marcus,</p>\n    <p style=\"margin:0 0 14px 0;\">Noticed your team connected the staging database last Tuesday, though the webhook worker hasn’t fired an event yet.</p>\n    <p style=\"margin:0 0 16px 0;\">Usually that’s a 1-line IAM read permission quirk on RDS — happy to hop on a 10-minute screen-share or send the exact SQL grant. <a href=\"https://example.com/p/plain-csm-quiet-account-checkin\" style=\"color:{{color.primary}};text-decoration:underline;\">Grab 10 minutes on my calendar if helpful.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Maya (Solutions Engineering)</p>\n  </td></tr>"
+}

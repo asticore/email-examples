@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-security-disclosure-thankyou",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style CISO thank-you for bug report",
+    "description": "Direct engineering thank-you confirming 3-hour patch and $500 bounty.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi @dan_ships,</p>\n    <p style=\"margin:0 0 14px 0;\">Confirmed and patched globally in `v3.8.1`! Your reproduction curl on the OAuth state edge case was crystal clear.</p>\n    <p style=\"margin:0 0 16px 0;\">We’d love to send a $500 bounty via Wise/ACH and credit your handle on our `/security/thanks` page. <a href=\"https://example.com/p/plain-security-disclosure-thankyou\" style=\"color:{{color.primary}};text-decoration:underline;\">Submit payout details securely.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Rajesh, Security Lead</p>\n  </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-ae-no-fluff-followup",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style post-demo 3-bullet recap note",
+    "description": "Clean engineering-led sales follow-up with zero tracking-heavy graphics.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Priya,</p>\n    <p style=\"margin:0 0 14px 0;\">Great walking through your multi-region failover setup earlier. As promised, zero slide decks — just the three links we discussed:</p>\n    <p style=\"margin:0 0 16px 0;\">1) Read-replica latency benchmarks, 2) Signed SOC 2 Type II packet, and 3) Sandbox Docker compose file. <a href=\"https://example.com/p/plain-ae-no-fluff-followup\" style=\"color:{{color.primary}};text-decoration:underline;\">Open your shared sandbox here.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">Best, Rachel</p>\n  </td></tr>"
+}

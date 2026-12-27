@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "plain-founder-day1-welcome",
+    "kind": "section",
+    "category": "plain",
+    "title": "Plain-style founder personal welcome note",
+    "description": "Zero-banner personal HTML letter designed to land in Gmail Primary tab.",
+    "tags": [
+      "plain",
+      "plain-style",
+      "primary-inbox",
+      "deliverability"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 34px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:24px;color:{{color.text}};\">\n    <p style=\"margin:0 0 14px 0;\">Hi Alex,</p>\n    <p style=\"margin:0 0 14px 0;\">I wanted to say a quick personal thank you for trying Pulseboard today. We built it after getting tired of bloated BI dashboards that take 12 seconds to load.</p>\n    <p style=\"margin:0 0 16px 0;\">If you run into even a tiny snag connecting Postgres, hit reply — your note comes straight to my inbox, not a bot. <a href=\"https://example.com/p/plain-founder-day1-welcome\" style=\"color:{{color.primary}};text-decoration:underline;\">Here is our 2-minute quickstart doc.</a></p>\n    <p style=\"margin:0;color:{{color.muted}};font-size:14px;\">— Noah (Co-founder, Pulseboard)</p>\n  </td></tr>"
+}
