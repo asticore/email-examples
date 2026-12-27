@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "booking-salon-stylist-appointment",
+    "kind": "section",
+    "category": "booking",
+    "title": "Salon cut & color appointment reminder",
+    "description": "Personal care card listing stylist name, 90-minute service block, and cancel policy.",
+    "tags": [
+      "booking",
+      "details",
+      "table",
+      "card"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:12px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Salon cut & color appointment reminder</td>\n        <td align=\"right\" style=\"padding:12px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">THU 14:00</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Stylist</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Elena Vance · Senior Colorist</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Service</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Balayage Refresh + Trim (90 Mins · $185)</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Studio</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Atelier Hair · 24h free reschedule</td></tr>\n      <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/booking-salon-stylist-appointment\" style=\"height:40px;v-text-anchor:middle;width:184px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Confirm via 1-Click</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/booking-salon-stylist-appointment\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Confirm via 1-Click</a>\n<!--<![endif]--></td></tr>\n    </table>\n  </td></tr>"
+}

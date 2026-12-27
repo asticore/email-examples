@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "product-restock-low-inventory",
+    "kind": "section",
+    "category": "product",
+    "title": "Back-in-stock single spotlight with meter",
+    "description": "High-intent restock block showing exact size availability and 1-click reserve CTA.",
+    "tags": [
+      "product",
+      "ecommerce",
+      "merchandising"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\"><tr>\n      <td class=\"em-stack\" width=\"180\" valign=\"middle\" style=\"padding:14px;\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=520&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Cast-Iron Espresso Kettle\" width=\"152\" style=\"display:block;width:152px;border-radius:5px;\" /></td>\n      <td class=\"em-stack\" valign=\"middle\" style=\"padding:16px 18px 16px 4px;font-family:Arial,Helvetica,sans-serif;\">\n        <span style=\"display:inline-block;padding:2px 8px;background-color:{{color.surface2}};color:{{color.primary}};font-size:10px;font-weight:bold;border-radius:3px;\">ONLY 14 LEFT</span>\n        <div style=\"font-size:17px;font-weight:bold;color:{{color.text}};margin:6px 0 4px 0;\">Cast-Iron Espresso Kettle</div>\n        <div style=\"font-size:12px;color:{{color.muted}};margin-bottom:10px;\">High-intent restock block showing exact size availability and 1-click reserve CTA.</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.primary}};margin-bottom:12px;\">$94.00 <span style=\"font-size:12px;color:{{color.muted}};text-decoration:line-through;font-weight:normal;\">$110.00</span></div>\n        <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/item/product-restock-low-inventory\" style=\"height:40px;v-text-anchor:middle;width:150px;\" arcsize=\"14%\" strokecolor=\"{{color.primary}}\" fillcolor=\"{{color.surface}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Reserve Item</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/item/product-restock-low-inventory\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.surface}};color:{{color.primary}};border:2px solid {{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:6px;padding:0 18px;-webkit-text-size-adjust:none;\">Reserve Item</a>\n<!--<![endif]-->\n      </td>\n    </tr></table>\n  </td></tr>"
+}

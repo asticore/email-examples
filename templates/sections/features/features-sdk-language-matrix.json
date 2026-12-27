@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "features-sdk-language-matrix",
+    "kind": "section",
+    "category": "features",
+    "title": "Official SDK runtime support matrix",
+    "description": "Developer table listing TypeScript, Python, Go, and Rust client packages with version tags.",
+    "tags": [
+      "features",
+      "grid",
+      "table"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n          <td class=\"em-stack\" width=\"210\" valign=\"middle\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Official SDK runtime support matrix\" width=\"210\" style=\"display:block;width:210px;border-radius:6px;\" /></td>\n          <td class=\"em-stack-gap\" width=\"20\">&nbsp;</td>\n          <td class=\"em-stack\" valign=\"middle\">\n            <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">Official SDK runtime support matrix</div>\n            <div style=\"font-size:13px;line-height:21px;color:{{color.text}};\">&bull; <strong>TypeScript v4</strong> &mdash; verified production ready<br />&bull; <strong>Python 3.12+</strong> &mdash; native single-click setup<br />&bull; <strong>Go Modules</strong> &amp; <strong>Rust Tokio</strong></div>\n          </td>\n        </tr></table>\n      </td></tr>"
+}

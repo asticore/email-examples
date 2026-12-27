@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-dashed-coupon-cutline",
+    "kind": "section",
+    "category": "divider",
+    "title": "Dashed voucher tear-line with scissors cue",
+    "description": "Retail promotional separator framing redeemable coupon blocks.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};\"><div style=\"border-top:2px dashed {{color.border}};padding-top:8px;font-family:'Courier New',Courier,monospace;font-size:11px;color:{{color.muted}};\">&#9986; DETACH OR SAVE AT CHECKOUT</div></td></tr>"
+}

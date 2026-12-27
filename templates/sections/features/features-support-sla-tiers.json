@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "features-support-sla-tiers",
+    "kind": "section",
+    "category": "features",
+    "title": "Support response SLA comparison rows",
+    "description": "Service-level breakdown comparing P1 15-minute response, dedicated Slack, and TAM reviews.",
+    "tags": [
+      "features",
+      "grid",
+      "table"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:14px;\">Support response SLA comparison rows</div>\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n          <td class=\"em-stack\" width=\"25%\" style=\"padding:10px;border:1px solid {{color.border}};background-color:{{color.surface2}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};\">01</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:4px;\">P1 < 15 Mins</div></td>\n          <td class=\"em-stack\" width=\"25%\" style=\"padding:10px;border:1px solid {{color.border}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};\">02</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:4px;\">Private Slack</div></td>\n          <td class=\"em-stack\" width=\"25%\" style=\"padding:10px;border:1px solid {{color.border}};background-color:{{color.surface2}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};\">03</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:4px;\">Quarterly QBR</div></td>\n          <td class=\"em-stack\" width=\"25%\" style=\"padding:10px;border:1px solid {{color.border}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};\">04</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:4px;\">24/7 Pager</div></td>\n        </tr></table>\n      </td></tr>"
+}

@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "features-hosting-edge-specs",
+    "kind": "section",
+    "category": "features",
+    "title": "Cloud infrastructure spec sheet rows",
+    "description": "Technical table detailing NVMe storage, dedicated vCPU, DDoS shield, and daily snapshots.",
+    "tags": [
+      "features",
+      "grid",
+      "table"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n          <td class=\"em-stack\" width=\"210\" valign=\"middle\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=520&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Cloud infrastructure spec sheet rows\" width=\"210\" style=\"display:block;width:210px;border-radius:6px;\" /></td>\n          <td class=\"em-stack-gap\" width=\"20\">&nbsp;</td>\n          <td class=\"em-stack\" valign=\"middle\">\n            <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">Cloud infrastructure spec sheet rows</div>\n            <div style=\"font-size:13px;line-height:21px;color:{{color.text}};\">&bull; <strong>NVMe Gen4 SSD</strong> &mdash; verified production ready<br />&bull; <strong>Anycast DDoS</strong> &mdash; native single-click setup<br />&bull; <strong>Hourly Backups</strong> &amp; <strong>Private VPC</strong></div>\n          </td>\n        </tr></table>\n      </td></tr>"
+}

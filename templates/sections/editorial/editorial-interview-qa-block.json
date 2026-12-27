@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-interview-qa-block",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Two-turn Q&A interview dialogue section",
+    "description": "Magazine interview formatting distinguishing interviewer questions and guest answers.",
+    "tags": [
+      "editorial",
+      "interview",
+      "qa",
+      "dialogue"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n      <div style=\"padding-bottom:14px;\">\n        <div style=\"font-size:12px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;\">Q: What changed most when your team crossed 50 engineers?</div>\n        <div style=\"font-family:Georgia,Times,serif;font-size:15px;line-height:23px;color:{{color.text}};margin-top:6px;\"><strong>Maya Lin:</strong> Written RFCs stopped being optional ceremony. A two-page decision doc saves three weeks of misaligned sprint work.</div>\n      </div>\n      <div style=\"padding-top:14px;border-top:1px solid {{color.border}};\">\n        <div style=\"font-size:12px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;\">Q: One metric you review every Monday morning?</div>\n        <div style=\"font-family:Georgia,Times,serif;font-size:15px;line-height:23px;color:{{color.text}};margin-top:6px;\"><strong>Maya Lin:</strong> Time-to-first-value for new signups &mdash; specifically whether they complete one real workflow within 12 minutes.</div>\n      </div>\n    </td></tr>"
+}

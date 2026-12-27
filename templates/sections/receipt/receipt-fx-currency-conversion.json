@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-fx-currency-conversion",
+    "kind": "section",
+    "category": "receipt",
+    "title": "Multi-currency FX conversion trade receipt",
+    "description": "Fintech currency exchange confirmation locking mid-market USD to EUR conversion rate.",
+    "tags": [
+      "receipt",
+      "invoice",
+      "billing",
+      "ledger"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">Multi-currency FX conversion trade receipt</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Converted USD Principal</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$2,000.00</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Mid-Market Rate (0.9214)</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">€1,842.80</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Conversion Fee (0.35%)</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$7.00</td></tr>\n      <tr><td style=\"padding-top:12px;font-size:14px;font-weight:bold;color:{{color.text}};\">Total</td><td align=\"right\" style=\"padding-top:12px;font-family:'Courier New',Courier,monospace;font-size:16px;font-weight:bold;color:{{color.primary}};\">€1,842.80</td></tr>\n    </table>\n  </td></tr>"
+}

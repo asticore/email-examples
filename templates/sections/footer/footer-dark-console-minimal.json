@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-dark-console-minimal",
+    "kind": "section",
+    "category": "footer",
+    "title": "High-contrast dark surface technical footer",
+    "description": "Dark-background SaaS alert footer with workspace slug, notification rules link, and status URL.",
+    "tags": [
+      "footer",
+      "legal",
+      "unsubscribe",
+      "compliance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.text}}\" style=\"padding:22px 32px;background-color:{{color.text}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:{{color.surface}};\">\n    <div style=\"font-weight:bold;color:{{color.surface}};margin-bottom:4px;\">High-contrast dark surface technical footer</div>\n    <div>Workspace: prod-us-east · Edit Alert Routing · System Status · Security Advisories</div>\n    <div style=\"margin-top:8px;\"><a href=\"https://example.com/prefs\" style=\"color:{{color.accent}};text-decoration:underline;\">Email Preferences</a> &nbsp;&middot;&nbsp; <a href=\"https://example.com/unsub\" style=\"color:{{color.accent}};text-decoration:underline;\">Unsubscribe</a> &nbsp;&middot;&nbsp; 440 Terry Ave N, Seattle, WA 98109</div>\n  </td></tr>"
+}

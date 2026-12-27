@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "cta-leave-review-earn-points",
+    "kind": "section",
+    "category": "cta",
+    "title": "Review your recent purchase for 150 points",
+    "description": "Post-delivery UGC prompt rewarding verified photo reviews with loyalty points.",
+    "tags": [
+      "cta",
+      "conversion",
+      "button",
+      "vml"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.primary}}\" style=\"background-color:{{color.primary}};border-radius:8px;border:1px solid {{color.border}};\"><tr>\n      <td class=\"em-stack\" style=\"padding:20px 22px;font-family:Arial,Helvetica,sans-serif;\">\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.onPrimary}};\">Review your recent purchase for 150 points</div>\n        <div style=\"font-size:13px;color:{{color.onPrimary}};margin-top:4px;\">Takes 45 seconds — earn $15 toward your next order.</div>\n      </td>\n      <td class=\"em-stack\" align=\"right\" valign=\"middle\" style=\"padding:20px 22px;\">\n        <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/cta-leave-review-earn-points\" style=\"height:42px;v-text-anchor:middle;width:184px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.surface}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Write Quick Review</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/cta-leave-review-earn-points\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.surface}};color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Write Quick Review</a>\n<!--<![endif]-->\n      </td>\n    </tr></table>\n  </td></tr>"
+}

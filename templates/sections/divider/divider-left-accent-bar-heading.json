@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-left-accent-bar-heading",
+    "kind": "section",
+    "category": "divider",
+    "title": "4px left-accented section heading block",
+    "description": "Clean structural heading with thick primary left border.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:18px 32px 8px 32px;background-color:{{color.surface}};\"><div style=\"border-left:4px solid {{color.primary}};padding-left:12px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;color:{{color.text}};\">Key Architecture Takeaways</div></td></tr>"
+}

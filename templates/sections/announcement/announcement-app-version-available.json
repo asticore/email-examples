@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-app-version-available",
+    "kind": "section",
+    "category": "announcement",
+    "title": "New mobile app version release strip",
+    "description": "Compact banner prompting mobile subscribers to update to v4.2 on iOS and Android.",
+    "tags": [
+      "announcement",
+      "app",
+      "update",
+      "release"
+    ]
+  },
+  "html": "<tr><td align=\"center\" bgcolor=\"{{color.primary}}\" style=\"padding:10px 22px;background-color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.onPrimary}};\">\n      <strong>v4.2 Mobile App Out Now:</strong> Offline sync + instant biometric login &middot; <a href=\"https://example.com/ios\" style=\"color:{{color.onPrimary}};text-decoration:underline;\">iOS</a> / <a href=\"https://example.com/android\" style=\"color:{{color.onPrimary}};text-decoration:underline;\">Android</a>\n    </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-university-academy-crest",
+    "kind": "section",
+    "category": "header",
+    "title": "University & online academy header",
+    "description": "Academic institution header with department subtitle and student dashboard link.",
+    "tags": [
+      "header",
+      "education",
+      "university",
+      "lms"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:20px 32px;border-bottom:2px solid {{color.primary}};background-color:{{color.surface2}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td><div style=\"font-family:Georgia,Times,serif;font-size:20px;font-weight:bold;color:{{color.text}};\">Westbridge Executive Institute</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:{{color.muted}};text-transform:uppercase;letter-spacing:0.8px;\">Office of the Registrar &amp; Cohort Learning</div></td>\n        <td align=\"right\" valign=\"middle\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;\"><a href=\"https://example.com/campus\" style=\"color:{{color.primary}};font-weight:bold;\">Campus Portal &rarr;</a></td>\n      </tr></table>\n    </td></tr>"
+}

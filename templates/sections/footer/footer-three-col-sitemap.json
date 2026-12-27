@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-three-col-sitemap",
+    "kind": "section",
+    "category": "footer",
+    "title": "3-column product, resources & legal footer",
+    "description": "Structured SaaS footer organizing Product, Docs, and Account links above physical address.",
+    "tags": [
+      "footer",
+      "legal",
+      "unsubscribe",
+      "compliance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:{{color.muted}};\">\n    <div style=\"font-weight:bold;color:{{color.text}};margin-bottom:4px;\">3-column product, resources & legal footer</div>\n    <div>Product · Docs · Security · Manage Preferences · 548 Market St, San Francisco, CA 94104</div>\n    <div style=\"margin-top:8px;\"><a href=\"https://example.com/prefs\" style=\"color:{{color.primary}};text-decoration:underline;\">Email Preferences</a> &nbsp;&middot;&nbsp; <a href=\"https://example.com/unsub\" style=\"color:{{color.primary}};text-decoration:underline;\">Unsubscribe</a> &nbsp;&middot;&nbsp; 440 Terry Ave N, Seattle, WA 98109</div>\n  </td></tr>"
+}

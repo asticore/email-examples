@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-realestate-fair-housing",
+    "kind": "section",
+    "category": "footer",
+    "title": "Real estate Fair Housing & MLS brokerage footer",
+    "description": "Property compliance footer stating Equal Housing Opportunity and MLS data accuracy disclaimer.",
+    "tags": [
+      "footer",
+      "legal",
+      "unsubscribe",
+      "compliance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:{{color.muted}};\">\n    <div style=\"font-weight:bold;color:{{color.text}};margin-bottom:4px;\">Real estate Fair Housing & MLS brokerage footer</div>\n    <div>Equal Housing Opportunity · Information deemed reliable from NWMLS but not guaranteed · DRE #01948210</div>\n    <div style=\"margin-top:8px;\"><a href=\"https://example.com/prefs\" style=\"color:{{color.primary}};text-decoration:underline;\">Email Preferences</a> &nbsp;&middot;&nbsp; <a href=\"https://example.com/unsub\" style=\"color:{{color.primary}};text-decoration:underline;\">Unsubscribe</a> &nbsp;&middot;&nbsp; 440 Terry Ave N, Seattle, WA 98109</div>\n  </td></tr>"
+}

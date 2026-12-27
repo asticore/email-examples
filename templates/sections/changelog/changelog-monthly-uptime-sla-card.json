@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "changelog-monthly-uptime-sla-card",
+    "kind": "section",
+    "category": "changelog",
+    "title": "April 2026 reliability & 99.994% SLA report",
+    "description": "Monthly operational transparency card across API, Auth, and Dashboard.",
+    "tags": [
+      "changelog",
+      "details",
+      "table",
+      "card"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:12px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">April 2026 reliability & 99.994% SLA report</td>\n        <td align=\"right\" style=\"padding:12px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">99.994% SLA</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">API Ingestion</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">100.00% uptime · 11.4ms global p50</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Web Console</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">99.99% uptime · 0 P1 incidents in April</td></tr>\n      <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/changelog-monthly-uptime-sla-card\" style=\"height:40px;v-text-anchor:middle;width:184px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Status History</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/changelog-monthly-uptime-sla-card\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">View Status History</a>\n<!--<![endif]--></td></tr>\n    </table>\n  </td></tr>"
+}

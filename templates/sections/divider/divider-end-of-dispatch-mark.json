@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-end-of-dispatch-mark",
+    "kind": "section",
+    "category": "divider",
+    "title": "End-of-issue colophon sign-off mark",
+    "description": "Magazine-style end mark signaling completion of the weekly briefing.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};font-family:'Courier New',Courier,monospace;font-size:12px;font-weight:bold;color:{{color.secondary}};\">&#9632; END OF ISSUE #48</td></tr>"
+}

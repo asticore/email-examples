@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "media-photo-mosaic-two-by-two",
+    "kind": "section",
+    "category": "media",
+    "title": "2x2 editorial photo gallery table mosaic",
+    "description": "Four balanced table image cells showcasing studio craftsmanship without flex or grid.",
+    "tags": [
+      "media",
+      "media",
+      "thumbnail",
+      "table-safe"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};margin-bottom:6px;\">GALLERY · 4 PHOTOS</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:12px;\">Behind the Scenes at Our Kyoto & Braga Workshops</div>\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n          <tr><td width=\"49%\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=560&amp;q=80&amp;auto=format&amp;fit=crop\" width=\"260\" alt=\"Photo 1\" style=\"display:block;width:100%;border-radius:5px;\" /></td><td width=\"2%\">&nbsp;</td><td width=\"49%\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=560&amp;q=80&amp;auto=format&amp;fit=crop\" width=\"260\" alt=\"Photo 2\" style=\"display:block;width:100%;border-radius:5px;\" /></td></tr>\n          <tr><td colspan=\"3\" height=\"8\" style=\"font-size:8px;line-height:8px;\">&nbsp;</td></tr>\n          <tr><td width=\"49%\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=560&amp;q=80&amp;auto=format&amp;fit=crop\" width=\"260\" alt=\"Photo 3\" style=\"display:block;width:100%;border-radius:5px;\" /></td><td width=\"2%\">&nbsp;</td><td width=\"49%\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=560&amp;q=80&amp;auto=format&amp;fit=crop\" width=\"260\" alt=\"Photo 4\" style=\"display:block;width:100%;border-radius:5px;\" /></td></tr>\n        </table>\n      </td></tr>"
+}

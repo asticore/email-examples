@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "media-photo-contest-winner",
+    "kind": "section",
+    "category": "media",
+    "title": "Community photo awards grand-prize spotlight",
+    "description": "Winning submission showcase crediting photographer, lens settings, and location.",
+    "tags": [
+      "media",
+      "media",
+      "thumbnail",
+      "table-safe"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:8px;overflow:hidden;\">\n          <tr><td><a href=\"https://example.com/media-photo-contest-winner\" target=\"_blank\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=520&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Community photo awards grand-prize spotlight\" width=\"536\" style=\"display:block;width:100%;max-width:536px;\" /></a></td></tr>\n          <tr><td style=\"padding:16px 20px;\">\n            <span style=\"display:inline-block;padding:3px 9px;background-color:{{color.primary}};color:{{color.onPrimary}};font-size:10px;font-weight:bold;border-radius:4px;\">WINNER · 2,400 ENTRIES</span>\n            <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:8px 0 4px 0;\">Community photo awards grand-prize spotlight</div>\n            <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:12px;\">Shot by @kenji_m · Dolomites Dawn · 35mm f/2.8</div>\n            <a href=\"https://example.com/media-photo-contest-winner\" style=\"font-size:13px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Open Media &rarr;</a>\n          </td></tr>\n        </table>\n      </td></tr>"
+}

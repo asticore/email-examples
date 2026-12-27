@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-nonprofit-mission-strip",
+    "kind": "section",
+    "category": "header",
+    "title": "Nonprofit foundation header with Donate pill",
+    "description": "Mission-driven organization header pairing charity name with compact VML-safe donate link.",
+    "tags": [
+      "header",
+      "nonprofit",
+      "charity",
+      "donate"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:18px 32px;border-bottom:1px solid {{color.border}};background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;color:{{color.text}};\">CleanWater Initiative</td>\n        <td align=\"right\"><a href=\"https://example.com/donate\" style=\"display:inline-block;padding:6px 14px;background-color:{{color.accent}};color:{{color.onPrimary}};border-radius:14px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;text-decoration:none;\">2x Match Active</a></td>\n      </tr></table>\n    </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "survey-ces-effort-scale",
+    "kind": "section",
+    "category": "survey",
+    "title": "Customer Effort Score (1–5) onboarding poll",
+    "description": "Measures how easy it was to connect data and launch first workspace.",
+    "tags": [
+      "survey",
+      "feedback",
+      "poll",
+      "one-click"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:4px;\">Customer Effort Score (1–5) onboarding poll</div>\n    <div style=\"font-size:12px;color:{{color.muted}};margin-bottom:12px;\">Measures how easy it was to connect data and launch first workspace. (1 click &mdash; records instantly)</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-ces-effort-scale?v=1\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">1 · Very Hard</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-ces-effort-scale?v=2\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">2 · Hard</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-ces-effort-scale?v=3\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">3 · Neutral</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-ces-effort-scale?v=4\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">4 · Easy</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-ces-effort-scale?v=5\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">5 · Effortless</a></td></tr></table>\n  </td></tr>"
+}

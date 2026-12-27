@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-travel-destination-deal",
+    "kind": "section",
+    "category": "hero",
+    "title": "Travel destination postcard hero with fare pill",
+    "description": "Hospitality hero showcasing destination photo, fare-from badge, and booking dates.",
+    "tags": [
+      "hero",
+      "travel",
+      "flight",
+      "hospitality"
+    ]
+  },
+  "html": "<tr><td bgcolor=\"{{color.surface}}\" style=\"background-color:{{color.surface}};\">\n      <img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Destination\" width=\"600\" style=\"display:block;width:100%;max-width:600px;\" />\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-pad\" style=\"padding:26px 32px;font-family:Arial,Helvetica,sans-serif;\">\n          <span style=\"display:inline-block;padding:4px 10px;background-color:{{color.accent}};color:{{color.onPrimary}};font-size:11px;font-weight:bold;border-radius:4px;\">NONSTOP FARES FROM $429 RT</span>\n          <h1 style=\"margin:12px 0 8px 0;font-size:26px;color:{{color.text}};\">Autumn in Lisbon &amp; Porto</h1>\n          <p style=\"margin:0 0 18px 0;font-size:14px;line-height:21px;color:{{color.muted}};\">Travel September&ndash;November with complimentary seat selection and zero change fees.</p>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/flights\" style=\"height:42px;v-text-anchor:middle;width:206px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Search Flexible Dates</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/flights\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Search Flexible Dates</a>\n<!--<![endif]-->\n        </td>\n      </tr></table>\n    </td></tr>"
+}

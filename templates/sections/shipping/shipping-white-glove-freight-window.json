@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-white-glove-freight-window",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Scheduled white-glove freight 4h window",
+    "description": "Furniture/appliance delivery card confirming 2-person room-of-choice appointment.",
+    "tags": [
+      "shipping",
+      "logistics",
+      "tracking",
+      "delivery"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.secondary}};border-radius:5px;\"><tr>\n      <td style=\"padding:16px 18px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};letter-spacing:0.8px;\">SCHEDULED · SAT 9:00 AM–1:00 PM</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0;\">Scheduled white-glove freight 4h window</div>\n        <div style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.primary}};margin-bottom:6px;\">Ref: <strong>FREIGHT-BOL-3301</strong></div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">Driver calls 30 mins prior · Adult signature required</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

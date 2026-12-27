@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "cta-schedule-onboarding-concierge",
+    "kind": "section",
+    "category": "cta",
+    "title": "Free white-glove data migration call CTA",
+    "description": "High-touch onboarding banner offering complimentary CSV/API import help.",
+    "tags": [
+      "cta",
+      "conversion",
+      "button",
+      "vml"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.primary}}\" style=\"background-color:{{color.primary}};border-radius:8px;border:1px solid {{color.border}};\"><tr>\n      <td class=\"em-stack\" style=\"padding:20px 22px;font-family:Arial,Helvetica,sans-serif;\">\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.onPrimary}};\">Free white-glove data migration call CTA</div>\n        <div style=\"font-size:13px;color:{{color.onPrimary}};margin-top:4px;\">Our migration team moves your historical records in 48 hours free.</div>\n      </td>\n      <td class=\"em-stack\" align=\"right\" valign=\"middle\" style=\"padding:20px 22px;\">\n        <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/cta-schedule-onboarding-concierge\" style=\"height:42px;v-text-anchor:middle;width:184px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.surface}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Book Free Migration</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/cta-schedule-onboarding-concierge\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.surface}};color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Book Free Migration</a>\n<!--<![endif]-->\n      </td>\n    </tr></table>\n  </td></tr>"
+}

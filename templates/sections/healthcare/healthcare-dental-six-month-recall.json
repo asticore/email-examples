@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "healthcare-dental-six-month-recall",
+    "kind": "section",
+    "category": "healthcare",
+    "title": "6-month dental hygiene & exam reminder",
+    "description": "Preventive dental care card highlighting unused annual insurance cleaning benefit.",
+    "tags": [
+      "healthcare",
+      "details",
+      "table",
+      "card"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:12px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">6-month dental hygiene & exam reminder</td>\n        <td align=\"right\" style=\"padding:12px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">DUE THIS MONTH</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Last Cleaning</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">November 18 (6 months ago)</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Hygienist</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\"> Rachel Kim, RDH · 45-Min Prophylaxis</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Insurance Note</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">100% covered twice yearly on Delta PPO</td></tr>\n      <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/healthcare-dental-six-month-recall\" style=\"height:40px;v-text-anchor:middle;width:184px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Book Morning Slot</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/healthcare-dental-six-month-recall\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Book Morning Slot</a>\n<!--<![endif]--></td></tr>\n    </table>\n  </td></tr>"
+}

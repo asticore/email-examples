@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-saas-roi-benchmark",
+    "kind": "section",
+    "category": "hero",
+    "title": "SaaS ROI benchmark hero with 3 KPI strip",
+    "description": "B2B value-report hero pairing executive headline with a 3-column bordered metric strip.",
+    "tags": [
+      "hero",
+      "saas",
+      "roi",
+      "b2b"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:34px 32px;background-color:{{color.surface}};\">\n      <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;\">Monthly Executive Summary</div>\n      <h1 style=\"margin:8px 0 18px 0;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;color:{{color.text}};\">Your Team Saved 142 Engineering Hours in April</h1>\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};margin-bottom:20px;\"><tr>\n        <td class=\"em-stack\" width=\"33%\" align=\"center\" style=\"padding:14px 8px;border-right:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:22px;font-weight:bold;color:{{color.primary}};\">99.4%</div><div style=\"font-size:11px;color:{{color.muted}};\">CI Pass Rate</div></td>\n        <td class=\"em-stack\" width=\"34%\" align=\"center\" style=\"padding:14px 8px;border-right:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:22px;font-weight:bold;color:{{color.secondary}};\">3.2m</div><div style=\"font-size:11px;color:{{color.muted}};\">Median Build</div></td>\n        <td class=\"em-stack\" width=\"33%\" align=\"center\" style=\"padding:14px 8px;font-family:Arial,Helvetica,sans-serif;\"><div style=\"font-size:22px;font-weight:bold;color:{{color.text}};\">$11.4k</div><div style=\"font-size:11px;color:{{color.muted}};\">Compute Saved</div></td>\n      </tr></table>\n      <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/report\" style=\"height:42px;v-text-anchor:middle;width:220px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Download Full PDF Report</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/report\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Download Full PDF Report</a>\n<!--<![endif]-->\n    </td></tr>"
+}

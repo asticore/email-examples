@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "healthcare-post-discharge-followup",
+    "kind": "section",
+    "category": "healthcare",
+    "title": "Post-procedure recovery & warning signs card",
+    "description": "Clinical discharge summary highlighting normal recovery timeline and 24/7 nurse phone.",
+    "tags": [
+      "healthcare",
+      "details",
+      "table",
+      "card"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:12px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Post-procedure recovery & warning signs card</td>\n        <td align=\"right\" style=\"padding:12px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">CARE GUIDE</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">48h Care</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Keep dressing dry · Elevate 20 mins 3x/day</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Follow-Up Check</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Tue May 28 @ 14:00 (Suture check)</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">24/7 Nurse Triage</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Call (800) 555-0194 for fever > 100.4°F</td></tr>\n      \n    </table>\n  </td></tr>"
+}

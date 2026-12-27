@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-b2b-invoice-letterhead",
+    "kind": "section",
+    "category": "header",
+    "title": "Formal B2B accounting letterhead header",
+    "description": "Corporate billing letterhead displaying company tax ID, invoice desk email, and remittance reference.",
+    "tags": [
+      "header",
+      "b2b",
+      "invoice",
+      "letterhead"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px 18px 32px;border-bottom:2px solid {{color.border}};background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-stack\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:{{color.text}};\">VANGUARD CLOUD INC.</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:{{color.muted}};\">Tax ID: US-94-3829104 &middot; Accounts Receivable</div></td>\n        <td class=\"em-stack\" align=\"right\" style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.text}};\">DOC #INV-2026-8841<br /><span style=\"color:{{color.secondary}};font-weight:bold;\">STATUS: PAID</span></td>\n      </tr></table>\n    </td></tr>"
+}

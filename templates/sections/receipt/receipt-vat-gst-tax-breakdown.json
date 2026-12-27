@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-vat-gst-tax-breakdown",
+    "kind": "section",
+    "category": "receipt",
+    "title": "EU VAT / GST reverse-charge tax table",
+    "description": "International tax invoice block displaying net taxable base, VAT ID, and 20% VAT line.",
+    "tags": [
+      "receipt",
+      "invoice",
+      "billing",
+      "ledger"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">EU VAT / GST reverse-charge tax table</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Net Services Base</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">€400.00</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">VAT (20% DE19948210)</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">€80.00</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Paid via SEPA Direct</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">€480.00</td></tr>\n      <tr><td style=\"padding-top:12px;font-size:14px;font-weight:bold;color:{{color.text}};\">Total</td><td align=\"right\" style=\"padding-top:12px;font-family:'Courier New',Courier,monospace;font-size:16px;font-weight:bold;color:{{color.primary}};\">€480.00</td></tr>\n    </table>\n  </td></tr>"
+}

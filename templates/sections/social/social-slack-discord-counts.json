@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "social-slack-discord-counts",
+    "kind": "section",
+    "category": "social",
+    "title": "Live Slack & Discord community member counters",
+    "description": "Two-column community channel strip displaying active builder counts.",
+    "tags": [
+      "social",
+      "links",
+      "badges",
+      "channels"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};border-top:1px solid {{color.border}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-slack-discord-counts\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Slack · 11,400 Members</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-slack-discord-counts\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Discord · 18,900 Online</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-slack-discord-counts\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Weekly Forum</a></td></tr></table>\n  </td></tr>"
+}

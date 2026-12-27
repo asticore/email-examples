@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-tinted-callout-subheader",
+    "kind": "section",
+    "category": "divider",
+    "title": "Tinted surface2 category ribbon bar",
+    "description": "Soft tinted band introducing secondary digest links or community notes.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:10px 32px;background-color:{{color.surface2}};border-top:1px solid {{color.border}};border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.2px;color:{{color.primary}};\">COMMUNITY & ECOSYSTEM PICKS</td></tr>"
+}

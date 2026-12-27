@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "cta-waitlist-priority-jump",
+    "kind": "section",
+    "category": "cta",
+    "title": "Move up 500 spots on early-access waitlist",
+    "description": "Launch-hype CTA letting waitlisted users unlock immediate sandbox access.",
+    "tags": [
+      "cta",
+      "conversion",
+      "button",
+      "vml"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border-radius:8px;border:1px solid {{color.border}};\"><tr>\n      <td class=\"em-stack\" style=\"padding:20px 22px;font-family:Arial,Helvetica,sans-serif;\">\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};\">Move up 500 spots on early-access waitlist</div>\n        <div style=\"font-size:13px;color:{{color.muted}};margin-top:4px;\">Complete your 3-question stack profile for priority Wave 2 access.</div>\n      </td>\n      <td class=\"em-stack\" align=\"right\" valign=\"middle\" style=\"padding:20px 22px;\">\n        <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/cta-waitlist-priority-jump\" style=\"height:42px;v-text-anchor:middle;width:184px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Unlock Priority Access</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/cta-waitlist-priority-jump\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Unlock Priority Access</a>\n<!--<![endif]-->\n      </td>\n    </tr></table>\n  </td></tr>"
+}

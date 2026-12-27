@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "pricing-membership-club-levels",
+    "kind": "section",
+    "category": "pricing",
+    "title": "Paid community Silver vs Patron tiers",
+    "description": "Creator membership table comparing weekly dispatch, private Discord, and quarterly workshops.",
+    "tags": [
+      "pricing",
+      "plans",
+      "billing",
+      "saas"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:6px;\">Paid community Silver vs Patron tiers</div>\n    <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:14px;\">Creator membership table comparing weekly dispatch, private Discord, and quarterly workshops.</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" style=\"padding:14px 10px;border:1px solid {{color.border}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Tier 1</div><div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-top:4px;\">$8/mo Reader</div></td>\n      <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" bgcolor=\"{{color.surface2}}\" style=\"padding:14px 10px;background-color:{{color.surface2}};border:2px solid {{color.primary}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.primary}};font-weight:bold;text-transform:uppercase;\">Recommended</div><div style=\"font-size:16px;font-weight:bold;color:{{color.primary}};margin-top:4px;\">$18/mo Member</div></td>\n      <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" style=\"padding:14px 10px;border:1px solid {{color.border}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Plus</div><div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-top:4px;\">$150/yr Patron</div></td>\n    </tr></table>\n  </td></tr>"
+}

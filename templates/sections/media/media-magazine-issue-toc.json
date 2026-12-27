@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "media-magazine-issue-toc",
+    "kind": "section",
+    "category": "media",
+    "title": "Quarterly print & digital issue table of contents",
+    "description": "Editorial magazine card previewing cover photography and four feature essays.",
+    "tags": [
+      "media",
+      "media",
+      "thumbnail",
+      "table-safe"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:8px;overflow:hidden;\">\n          <tr><td><a href=\"https://example.com/media-magazine-issue-toc\" target=\"_blank\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=560&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Quarterly print & digital issue table of contents\" width=\"536\" style=\"display:block;width:100%;max-width:536px;\" /></a></td></tr>\n          <tr><td style=\"padding:16px 20px;\">\n            <span style=\"display:inline-block;padding:3px 9px;background-color:{{color.primary}};color:{{color.onPrimary}};font-size:10px;font-weight:bold;border-radius:4px;\">ISSUE 19 · SUMMER</span>\n            <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:8px 0 4px 0;\">Quarterly print & digital issue table of contents</div>\n            <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:12px;\">Essays on Calm Tech, Urban Timber & Roasteries</div>\n            <a href=\"https://example.com/media-magazine-issue-toc\" style=\"font-size:13px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Open Media &rarr;</a>\n          </td></tr>\n        </table>\n      </td></tr>"
+}

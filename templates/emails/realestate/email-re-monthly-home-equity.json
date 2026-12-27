@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-re-monthly-home-equity",
+    "kind": "email",
+    "category": "realestate",
+    "title": "Your Monthly Neighborhood Sales & Equity Snapshot",
+    "subject": "May Homeowner Report: Est. Value $1,085,000 (+4.8% YoY in 98117)",
+    "preheader": "3 homes within 4 blocks sold last month in 9 median days.",
+    "description": "Equity Digest: 3 homes within 4 blocks sold last month in 9 median days.",
+    "tags": [
+      "realestate",
+      "equity-digest",
+      "table-email"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-realestate-brokerage"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Equity Digest</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Your Monthly Neighborhood Sales & Equity Snapshot</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Thinking about solar or ADU ROI before next year? Reply for a zero-pressure CMA.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Est. Equity</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">~$492,000 Net Equity</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">ZIP 98117 Median</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">$1,040,000 · 7 Median DOM</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-re-monthly-home-equity\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">See 3 Nearby Sold Comps</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-re-monthly-home-equity\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">See 3 Nearby Sold Comps</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "realestate-home-equity-valuation"
+    },
+    {
+      "$section": "realestate-neighborhood-market-pulse"
+    },
+    {
+      "$section": "footer-realestate-fair-housing"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-policy-update-summary",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Plain-English Terms & Privacy update table",
+    "description": "Transparent legal summary pairing What Changed with Why It Matters in two table columns.",
+    "tags": [
+      "editorial",
+      "legal",
+      "privacy",
+      "terms"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n      <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">Summary of June 15 Terms Updates</div>\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};\">\n        <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\"><td width=\"40%\" style=\"padding:8px 12px;font-size:12px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Section</td><td width=\"60%\" style=\"padding:8px 12px;font-size:12px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Plain-English Change</td></tr>\n        <tr><td style=\"padding:10px 12px;font-size:12px;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Data Retention</td><td style=\"padding:10px 12px;font-size:12px;color:{{color.muted}};border-bottom:1px solid {{color.border}};\">Deleted workspaces purge backups within 14 days (down from 30).</td></tr>\n        <tr><td style=\"padding:10px 12px;font-size:12px;color:{{color.text}};\">AI Subprocessors</td><td style=\"padding:10px 12px;font-size:12px;color:{{color.muted}};\">Zero training on customer prompts is now contractually guaranteed on all tiers.</td></tr>\n      </table>\n    </td></tr>"
+}

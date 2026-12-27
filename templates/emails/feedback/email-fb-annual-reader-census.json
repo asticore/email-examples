@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-fb-annual-reader-census",
+    "kind": "email",
+    "category": "feedback",
+    "title": "Tell Us What You Build, What You Read & What Feels Overhyped",
+    "subject": "Annual Reader Census (2 Mins): Help Shape Our 2027 Coverage & Topics",
+    "preheader": "3 randomly drawn respondents win a $150 bookshop gift card.",
+    "description": "Reader Census: 3 randomly drawn respondents win a $150 bookshop gift card.",
+    "tags": [
+      "feedback",
+      "reader-census",
+      "lifecycle"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-author-avatar-byline"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Reader Census</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Tell Us What You Build, What You Read & What Feels Overhyped</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">We publish the full anonymized industry compensation & stack results next Friday.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Completion Time</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">1m 50s (8 Multiple Choice)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Results Shared</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Published Free Next Friday</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-fb-annual-reader-census\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Take 2-Min Reader Census</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-fb-annual-reader-census\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Take 2-Min Reader Census</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "media-infographic-table-digest"
+    },
+    {
+      "$section": "footer-plain-letter-minimal"
+    }
+  ]
+}

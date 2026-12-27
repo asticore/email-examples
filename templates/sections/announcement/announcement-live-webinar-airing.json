@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-live-webinar-airing",
+    "kind": "section",
+    "category": "announcement",
+    "title": "Live stream starting-in-15m alert bar",
+    "description": "Real-time broadcast strip with LIVE badge and instant join link.",
+    "tags": [
+      "announcement",
+      "live",
+      "webinar",
+      "stream"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:12px 32px;border-bottom:1px solid {{color.border}};background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.text}};\"><span style=\"background-color:{{color.accent}};color:{{color.onPrimary}};padding:2px 7px;border-radius:3px;font-weight:bold;font-size:10px;\">LIVE IN 15M</span>&nbsp; Q4 Architecture Keynote with Sarah Lin</td>\n        <td align=\"right\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;\"><a href=\"https://example.com/live\" style=\"color:{{color.primary}};font-weight:bold;text-decoration:none;\">Join Room &rarr;</a></td>\n      </tr></table>\n    </td></tr>"
+}

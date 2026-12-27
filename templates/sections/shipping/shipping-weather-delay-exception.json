@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-weather-delay-exception",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Carrier weather exception & revised ETA",
+    "description": "Proactive logistics delay notice updating estimated delivery after regional storm routing.",
+    "tags": [
+      "shipping",
+      "logistics",
+      "tracking",
+      "delivery"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.secondary}};border-radius:5px;\"><tr>\n      <td style=\"padding:16px 18px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};letter-spacing:0.8px;\">ROUTING DELAY · DENVER HUB</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0;\">Carrier weather exception & revised ETA</div>\n        <div style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.primary}};margin-bottom:6px;\">Ref: <strong>FDX-77410299481</strong></div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">Updated ETA: Thursday, May 23 (delayed 24h)</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

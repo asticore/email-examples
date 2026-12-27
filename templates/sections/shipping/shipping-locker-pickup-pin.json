@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-locker-pickup-pin",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Parcel locker 6-digit pickup PIN box",
+    "description": "Self-service locker delivery card displaying bay location, 6-digit keypad code, and 72h hold.",
+    "tags": [
+      "shipping",
+      "logistics",
+      "tracking",
+      "delivery"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.secondary}};border-radius:5px;\"><tr>\n      <td style=\"padding:16px 18px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};letter-spacing:0.8px;\">READY AT LOCKER · BAY #14</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0;\">Parcel locker 6-digit pickup PIN box</div>\n        <div style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.primary}};margin-bottom:6px;\">Ref: <strong>PIN: 849-201</strong></div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">Whole Foods Lobby · Hold expires Sunday 9 PM</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

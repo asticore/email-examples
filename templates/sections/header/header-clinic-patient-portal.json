@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-clinic-patient-portal",
+    "kind": "section",
+    "category": "header",
+    "title": "Healthcare clinic & patient portal header",
+    "description": "Medical department header with clinic name, care-line phone number, and portal link.",
+    "tags": [
+      "header",
+      "healthcare",
+      "clinic",
+      "portal"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;border-bottom:1px solid {{color.border}};background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-stack\"><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:18px;font-weight:bold;color:{{color.primary}};\">&#10010; Harborview Health</div><div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:{{color.muted}};\">Outpatient Care &amp; Diagnostics</div></td>\n        <td class=\"em-stack\" align=\"right\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.muted}};\">24/7 Nurse Line: <strong style=\"color:{{color.text}};\">(800) 555-0194</strong></td>\n      </tr></table>\n    </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "survey-app-store-review-gate",
+    "kind": "section",
+    "category": "survey",
+    "title": "Two-step happy-user App Store review prompt",
+    "description": "Delight check routing 5-star fans to App Store review and critics to founder inbox.",
+    "tags": [
+      "survey",
+      "feedback",
+      "poll",
+      "one-click"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:4px;\">Two-step happy-user App Store review prompt</div>\n    <div style=\"font-size:12px;color:{{color.muted}};margin-bottom:12px;\">Delight check routing 5-star fans to App Store review and critics to founder inbox. (1 click &mdash; records instantly)</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-app-store-review-gate?v=1\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">Loving v4!</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-app-store-review-gate?v=2\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">Found a bug</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-app-store-review-gate?v=3\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">Request feature</a></td></tr></table>\n  </td></tr>"
+}

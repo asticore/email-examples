@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-referral-credit-pending",
+    "kind": "section",
+    "category": "announcement",
+    "title": "Pending referral credit balance bar",
+    "description": "Personalized top notice showing available store credit ready to apply.",
+    "tags": [
+      "announcement",
+      "referral",
+      "credit",
+      "balance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:11px 32px;background-color:{{color.surface2}};border-bottom:1px solid {{color.border}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.text}};\">You have <strong style=\"color:{{color.primary}};\">$25.00 referral credit</strong> expiring in 9 days.</td>\n        <td align=\"right\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;\"><a href=\"https://example.com/redeem\" style=\"color:{{color.primary}};font-weight:bold;\">Apply now &rarr;</a></td>\n      </tr></table>\n    </td></tr>"
+}

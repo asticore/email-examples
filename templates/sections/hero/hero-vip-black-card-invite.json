@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-vip-black-card-invite",
+    "kind": "section",
+    "category": "hero",
+    "title": "Dark luxury private invitation hero",
+    "description": "High-contrast dark surface hero inviting top-tier members to a private release or dinner.",
+    "tags": [
+      "hero",
+      "vip",
+      "dark",
+      "invitation"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.text}}\" style=\"padding:42px 36px;background-color:{{color.text}};color:{{color.surface}};\">\n      <div style=\"font-family:Georgia,Times,serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:{{color.accent}};\">By Personal Invitation</div>\n      <h1 style=\"margin:14px 0 12px 0;font-family:Georgia,Times,serif;font-size:30px;line-height:38px;color:{{color.surface}};\">The Private Collector Preview</h1>\n      <p style=\"margin:0 0 24px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:{{color.border}};\">Join 40 fellow patrons in New York on October 14 for an evening tasting and private viewing.</p>\n      <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/rsvp\" style=\"height:42px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.accent}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Confirm Your RSVP</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/rsvp\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.accent}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Confirm Your RSVP</a>\n<!--<![endif]-->\n    </td></tr>"
+}

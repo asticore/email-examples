@@ -18,7 +18,20 @@
     { "id": "team", "label": "Author & Signature" },
     { "id": "cta", "label": "CTA" },
     { "id": "social", "label": "Social & Apps" },
-    { "id": "footer", "label": "Footer" }
+    { "id": "footer", "label": "Footer" },
+    { "id": "onboarding", "label": "Onboarding & Checklist" },
+    { "id": "travel", "label": "Travel & Boarding Pass" },
+    { "id": "fintech", "label": "Fintech & Statements" },
+    { "id": "healthcare", "label": "Healthcare & Clinic" },
+    { "id": "education", "label": "Courses & LMS" },
+    { "id": "community", "label": "Community & Forum" },
+    { "id": "careers", "label": "Careers & Recruiting" },
+    { "id": "realestate", "label": "Real Estate & Property" },
+    { "id": "booking", "label": "Appointments & Booking" },
+    { "id": "changelog", "label": "Changelog & Status" },
+    { "id": "nonprofit", "label": "Nonprofit & Giving" },
+    { "id": "media", "label": "Video, Podcast & Gallery" },
+    { "id": "divider", "label": "Dividers & Chapter Bars" }
   ],
   "emails": [
     { "id": "welcome", "label": "Welcome & Onboarding" },
@@ -29,6 +42,19 @@
     { "id": "ecommerce", "label": "Ecommerce Lifecycle" },
     { "id": "promotional", "label": "Promotional & Sales" },
     { "id": "event", "label": "Events & Webinars" },
-    { "id": "feedback", "label": "Surveys & Win-Back" }
+    { "id": "feedback", "label": "Surveys & Win-Back" },
+    { "id": "fintech", "label": "Banking & Fintech" },
+    { "id": "travel", "label": "Travel & Hospitality" },
+    { "id": "healthcare", "label": "Healthcare & Telehealth" },
+    { "id": "education", "label": "Education & Courses" },
+    { "id": "community", "label": "Community & Social" },
+    { "id": "careers", "label": "Recruiting & HR" },
+    { "id": "realestate", "label": "Real Estate & Rentals" },
+    { "id": "booking", "label": "Bookings & Reservations" },
+    { "id": "changelog", "label": "Releases & Incidents" },
+    { "id": "nonprofit", "label": "Donations & Nonprofit" },
+    { "id": "b2b", "label": "B2B, Quotes & Contracts" },
+    { "id": "marketplace", "label": "Marketplace & Sellers" },
+    { "id": "membership", "label": "Memberships & Subscriptions" }
   ]
 }

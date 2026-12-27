@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-urgent-notice-stripe",
+    "kind": "section",
+    "category": "divider",
+    "title": "Accent warning stripe section separator",
+    "description": "High-visibility border bar marking mandatory compliance or billing steps.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.accent}}\" style=\"padding:10px 32px;background-color:{{color.accent}};font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.4px;color:{{color.onPrimary}};text-transform:uppercase;\">ACTION REQUIRED BEFORE MAY 31</td></tr>"
+}

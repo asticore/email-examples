@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "social-regional-support-desks",
+    "kind": "section",
+    "category": "social",
+    "title": "Global 24/7 regional support contact pills",
+    "description": "Customer care channel strip offering Live Chat, Americas, EMEA, and APAC desks.",
+    "tags": [
+      "social",
+      "links",
+      "badges",
+      "channels"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};border-top:1px solid {{color.border}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-regional-support-desks\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">24/7 Live Chat</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-regional-support-desks\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">US +1-800-555</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-regional-support-desks\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">UK +44-20-7946</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-regional-support-desks\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">AU +61-2-8000</a></td></tr></table>\n  </td></tr>"
+}

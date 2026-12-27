@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-realestate-featured-home",
+    "kind": "section",
+    "category": "hero",
+    "title": "Featured property listing spotlight hero",
+    "description": "Real estate hero with exterior home photo, listing price banner, and bed/bath/sqft strip.",
+    "tags": [
+      "hero",
+      "realestate",
+      "listing",
+      "home"
+    ]
+  },
+  "html": "<tr><td bgcolor=\"{{color.surface}}\" style=\"background-color:{{color.surface}};\">\n      <img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Featured property\" width=\"600\" style=\"display:block;width:100%;max-width:600px;\" />\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-pad\" style=\"padding:24px 32px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};text-transform:uppercase;\">Just Listed &middot; Capitol Hill</div>\n          <h1 style=\"margin:6px 0 6px 0;font-size:26px;color:{{color.text}};\">$1,245,000 &mdash; 418 E Highland Ave</h1>\n          <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:18px;\">4 Beds &nbsp;&middot;&nbsp; 3.5 Baths &nbsp;&middot;&nbsp; 2,840 Sq Ft &nbsp;&middot;&nbsp; Open Sat 1&ndash;4 PM</div>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/tour\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Book Private Showing</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/tour\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Book Private Showing</a>\n<!--<![endif]-->\n        </td>\n      </tr></table>\n    </td></tr>"
+}

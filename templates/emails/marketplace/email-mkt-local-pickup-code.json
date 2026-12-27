@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-mkt-local-pickup-code",
+    "kind": "email",
+    "category": "marketplace",
+    "title": "Inspect Your Eames Lounge Chair First, Then Share PIN 6194",
+    "subject": "Local Pickup Ready: Give Seller 4-Digit Handoff Code 6194 Only in Person",
+    "preheader": "Never message your pickup PIN before inspecting the item!",
+    "description": "Safe Handoff: Never message your pickup PIN before inspecting the item!",
+    "tags": [
+      "marketplace",
+      "safe-handoff",
+      "vertical"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Safe Handoff</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Inspect Your Eames Lounge Chair First, Then Share PIN 6194</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Sharing PIN 6194 releases escrow funds instantly on the spot — zero cash hassle.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Handoff PIN</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">6194 (Share Only In Person)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Meetup Spot</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Ballard Coffee Works Patio</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-mkt-local-pickup-code\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Safe Pickup Tips</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-mkt-local-pickup-code\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">View Safe Pickup Tips</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "receipt-marketplace-seller-net"
+    },
+    {
+      "$section": "footer-marketplace-buyer-shield"
+    }
+  ]
+}

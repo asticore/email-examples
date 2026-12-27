@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-founder-ps-postscript",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Personal P.S. postscript note box",
+    "description": "High-converting conversational P.S. block at the bottom of a founder or sales email.",
+    "tags": [
+      "editorial",
+      "ps",
+      "postscript",
+      "founder"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px 24px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-top:1px dashed {{color.border}};\"><tr>\n        <td style=\"padding-top:14px;font-family:Georgia,Times,serif;font-size:14px;line-height:22px;color:{{color.text}};\">\n          <strong>P.S.</strong> Stuck choosing which data connector to wire up first? Just hit reply with your stack &mdash; our solutions engineers read every response personally.\n        </td>\n      </tr></table>\n    </td></tr>"
+}

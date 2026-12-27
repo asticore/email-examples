@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-course-tuition-installment",
+    "kind": "section",
+    "category": "receipt",
+    "title": "Cohort tuition installment 2 of 3 receipt",
+    "description": "Education payment ledger tracking paid installment and remaining final balance.",
+    "tags": [
+      "receipt",
+      "invoice",
+      "billing",
+      "ledger"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">Cohort tuition installment 2 of 3 receipt</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Installment 2 of 3 Paid</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$650.00</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Paid to Date</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$1,300.00</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Final Payment (Jul 1)</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$650.00</td></tr>\n      <tr><td style=\"padding-top:12px;font-size:14px;font-weight:bold;color:{{color.text}};\">Total</td><td align=\"right\" style=\"padding-top:12px;font-family:'Courier New',Courier,monospace;font-size:16px;font-weight:bold;color:{{color.primary}};\">$650.00 Paid</td></tr>\n    </table>\n  </td></tr>"
+}

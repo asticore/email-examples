@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "pricing-agency-client-bundles",
+    "kind": "section",
+    "category": "pricing",
+    "title": "Agency multi-client workspace pack",
+    "description": "Bulk workspace pricing designed for studios managing 5 to 25 client sites.",
+    "tags": [
+      "pricing",
+      "plans",
+      "billing",
+      "saas"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:6px;\">Agency multi-client workspace pack</div>\n    <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:14px;\">Bulk workspace pricing designed for studios managing 5 to 25 client sites.</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" style=\"padding:14px 10px;border:1px solid {{color.border}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Tier 1</div><div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-top:4px;\">5 Sites $79</div></td>\n      <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" bgcolor=\"{{color.surface2}}\" style=\"padding:14px 10px;background-color:{{color.surface2}};border:2px solid {{color.primary}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.primary}};font-weight:bold;text-transform:uppercase;\">Recommended</div><div style=\"font-size:16px;font-weight:bold;color:{{color.primary}};margin-top:4px;\">15 Sites $179</div></td>\n      <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" style=\"padding:14px 10px;border:1px solid {{color.border}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Plus</div><div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-top:4px;\">White-Label</div></td>\n    </tr></table>\n  </td></tr>"
+}

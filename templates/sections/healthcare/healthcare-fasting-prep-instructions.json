@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "healthcare-fasting-prep-instructions",
+    "kind": "section",
+    "category": "healthcare",
+    "title": "12-hour fasting bloodwork prep checklist",
+    "description": "Pre-lab clinical instructions clarifying water intake, morning meds, and arrival.",
+    "tags": [
+      "healthcare",
+      "details",
+      "table",
+      "card"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n      <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n        <td style=\"padding:12px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">12-hour fasting bloodwork prep checklist</td>\n        <td align=\"right\" style=\"padding:12px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">PREP REQUIRED</span></td>\n      </tr>\n      <tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Fasting Window</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">No food or caloric drinks after 9:00 PM tonight</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Hydration</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Plain water encouraged before morning draw</td></tr><tr><td width=\"42%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Lab Check-In</td><td width=\"58%\" style=\"padding:8px 12px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Tomorrow 07:45 AM · Walk-in Ticket #B14</td></tr>\n      \n    </table>\n  </td></tr>"
+}

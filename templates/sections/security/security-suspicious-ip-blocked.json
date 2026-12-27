@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "security-suspicious-ip-blocked",
+    "kind": "section",
+    "category": "security",
+    "title": "Automated brute-force login blocked alert",
+    "description": "Proactive defense notice confirming rate-limiter blocked 12 failed attempts.",
+    "tags": [
+      "security",
+      "auth",
+      "audit",
+      "protection"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;\"><tr>\n      <td style=\"padding:18px 20px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:0.8px;\">Security Audit Notice</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0 10px 0;\">Automated brute-force login blocked alert</div>\n        <div style=\"padding:10px 12px;background-color:{{color.surface}};border:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.text}};margin-bottom:10px;\">Blocked IP: 203.0.113.89 (ASN 4134) · 0 Successful Logins</div>\n        <div style=\"font-size:12px;color:{{color.muted}};\">Your current credentials were NOT compromised.</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

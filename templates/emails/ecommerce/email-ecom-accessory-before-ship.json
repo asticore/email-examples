@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-ecom-accessory-before-ship",
+    "kind": "email",
+    "category": "ecommerce",
+    "title": "Piggyback on Today’s Shipment Before Your Box Seals",
+    "subject": "Order #ORD-90650 Packs at 4 PM — Add a Braided Cable for $19 ($0 Ship)?",
+    "preheader": "1 tap adds to your open box with zero extra shipping fee.",
+    "description": "Add to Open Box: 1 tap adds to your open box with zero extra shipping fee.",
+    "tags": [
+      "ecommerce",
+      "add-to-open-box",
+      "lifecycle"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Add to Open Box</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Piggyback on Today’s Shipment Before Your Box Seals</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Uses your saved payment method and ships inside the same parcel.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Add-On Special</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">$19.00 (Reg $26.00)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Box Cutoff</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Today at 16:00 PT</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-ecom-accessory-before-ship\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">1-Tap Add to Box</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-ecom-accessory-before-ship\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">1-Tap Add to Box</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "product-accessory-upsell-compact"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

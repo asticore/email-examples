@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-trial-welcome-checklist",
+    "kind": "section",
+    "category": "hero",
+    "title": "SaaS welcome hero with 3-minute setup pill",
+    "description": "Onboarding welcome hero greeting new workspace owners with quick-start launch action.",
+    "tags": [
+      "hero",
+      "welcome",
+      "onboarding",
+      "saas"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:34px 32px;background-color:{{color.surface}};\">\n      <span style=\"display:inline-block;padding:4px 10px;background-color:{{color.surface2}};color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;border-radius:4px;\">14-DAY PRO TRIAL ACTIVE</span>\n      <h1 style=\"margin:12px 0 10px 0;font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:32px;color:{{color.text}};\">Welcome to Pulseboard &mdash; Let&rsquo;s Ship Your First Dashboard</h1>\n      <p style=\"margin:0 0 20px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:{{color.muted}};\">Connect Postgres, Stripe, or BigQuery in under three minutes with read-only credentials.</p>\n      <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/connect\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Connect Data Source</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/connect\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Connect Data Source</a>\n<!--<![endif]-->\n    </td></tr>"
+}

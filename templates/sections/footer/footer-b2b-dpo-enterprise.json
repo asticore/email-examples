@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-b2b-dpo-enterprise",
+    "kind": "section",
+    "category": "footer",
+    "title": "Enterprise GDPR DPO & SLA legal footer",
+    "description": "Corporate compliance footer listing Data Protection Officer email, DPA link, and EU representative.",
+    "tags": [
+      "footer",
+      "legal",
+      "unsubscribe",
+      "compliance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:{{color.muted}};\">\n    <div style=\"font-weight:bold;color:{{color.text}};margin-bottom:4px;\">Enterprise GDPR DPO & SLA legal footer</div>\n    <div>DPO: privacy@vanguardcloud.io · Signed DPA & Subprocessors · Dublin EU Representative</div>\n    <div style=\"margin-top:8px;\"><a href=\"https://example.com/prefs\" style=\"color:{{color.primary}};text-decoration:underline;\">Email Preferences</a> &nbsp;&middot;&nbsp; <a href=\"https://example.com/unsub\" style=\"color:{{color.primary}};text-decoration:underline;\">Unsubscribe</a> &nbsp;&middot;&nbsp; 440 Terry Ave N, Seattle, WA 98109</div>\n  </td></tr>"
+}

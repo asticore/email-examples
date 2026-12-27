@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "survey-store-visit-experience",
+    "kind": "section",
+    "category": "survey",
+    "title": "In-store boutique visit feedback scale",
+    "description": "Omnichannel retail pulse sent 2 hours after POS receipt.",
+    "tags": [
+      "survey",
+      "feedback",
+      "poll",
+      "one-click"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:4px;\">In-store boutique visit feedback scale</div>\n    <div style=\"font-size:12px;color:{{color.muted}};margin-bottom:12px;\">Omnichannel retail pulse sent 2 hours after POS receipt. (1 click &mdash; records instantly)</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-store-visit-experience?v=1\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">1 · Missed mark</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-store-visit-experience?v=2\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">3 · Solid visit</a></td><td class=\"em-stack\" style=\"padding:4px;\"><a href=\"https://example.com/poll/survey-store-visit-experience?v=3\" style=\"display:block;padding:9px 12px;border:1px solid {{color.primary}};background-color:{{color.surface2}};border-radius:5px;font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;text-decoration:none;\">5 · Exceptional</a></td></tr></table>\n  </td></tr>"
+}

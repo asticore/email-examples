@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-serif-diamond-ornament",
+    "kind": "section",
+    "category": "divider",
+    "title": "Classic serif three-diamond editorial break",
+    "description": "Literary essay transition using centered HTML diamond entities.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:18px 32px;background-color:{{color.surface}};font-family:Georgia,Times,serif;font-size:13px;color:{{color.muted}};letter-spacing:1px;\"><div style=\"border-top:1px solid {{color.border}};padding-top:12px;\">&diams; &nbsp; &diams; &nbsp; &diams;</div></td></tr>"
+}

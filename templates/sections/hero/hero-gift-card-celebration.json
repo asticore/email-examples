@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-gift-card-celebration",
+    "kind": "section",
+    "category": "hero",
+    "title": "Digital gift card received hero banner",
+    "description": "Festive recipient hero displaying gift dollar value, sender name, and instant redeem button.",
+    "tags": [
+      "hero",
+      "gift-card",
+      "voucher",
+      "ecommerce"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:36px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.primary}}\" style=\"background-color:{{color.primary}};border-radius:10px;\"><tr>\n        <td align=\"center\" style=\"padding:30px 24px;color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:12px;text-transform:uppercase;letter-spacing:1.5px;\">Digital Gift Card From Jordan Lee</div>\n          <div style=\"font-size:44px;font-weight:bold;line-height:52px;margin:10px 0;\">$100.00</div>\n          <div style=\"font-size:14px;margin-bottom:20px;\">&ldquo;Happy birthday! Treat yourself to something great.&rdquo;</div>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/gift\" style=\"height:42px;v-text-anchor:middle;width:190px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.surface}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Redeem Gift Card</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/gift\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.surface}};color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Redeem Gift Card</a>\n<!--<![endif]-->\n        </td>\n      </tr></table>\n    </td></tr>"
+}

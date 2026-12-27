@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "event-multi-track-breakout",
+    "kind": "section",
+    "category": "event",
+    "title": "Track A vs Track B afternoon breakout chooser",
+    "description": "Two-column conference track selector comparing Systems Lab and Product Strategy rooms.",
+    "tags": [
+      "event",
+      "schedule",
+      "webinar",
+      "calendar"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\"><tr>\n      <td style=\"padding:18px 20px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;\">14:00 Breakout: Systems Lab (Rm 204) vs Product (Hall B)</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:6px 0 4px 0;\">Track A vs Track B afternoon breakout chooser</div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">Two-column conference track selector comparing Systems Lab and Product Strategy rooms.</div>\n        <div style=\"margin-top:10px;\"><a href=\"https://example.com/event/event-multi-track-breakout\" style=\"font-size:13px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Open Event Details &rarr;</a></div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

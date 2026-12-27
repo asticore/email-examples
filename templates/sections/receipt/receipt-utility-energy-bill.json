@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "receipt-utility-energy-bill",
+    "kind": "section",
+    "category": "receipt",
+    "title": "Monthly electric & solar credit statement",
+    "description": "Utility billing table showing kWh usage, off-peak rate, and rooftop solar export credit.",
+    "tags": [
+      "receipt",
+      "invoice",
+      "billing",
+      "ledger"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">Monthly electric & solar credit statement</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n      <tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Grid Usage (412 kWh)</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$98.88</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Rooftop Solar Export</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">-$31.40</td></tr><tr><td style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-size:13px;color:{{color.text}};\">Fixed Grid Connection</td><td align=\"right\" style=\"padding:8px 0;border-bottom:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:13px;color:{{color.text}};\">$12.00</td></tr>\n      <tr><td style=\"padding-top:12px;font-size:14px;font-weight:bold;color:{{color.text}};\">Total</td><td align=\"right\" style=\"padding-top:12px;font-family:'Courier New',Courier,monospace;font-size:16px;font-weight:bold;color:{{color.primary}};\">$79.48 Due</td></tr>\n    </table>\n  </td></tr>"
+}

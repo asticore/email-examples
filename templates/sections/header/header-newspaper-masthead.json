@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-newspaper-masthead",
+    "kind": "section",
+    "category": "header",
+    "title": "Editorial double-rule newspaper masthead",
+    "description": "Classic broadsheet serif masthead with volume, date, and reading-time metadata subbar.",
+    "tags": [
+      "header",
+      "newspaper",
+      "editorial",
+      "serif"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px 14px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n        <tr><td align=\"center\" style=\"font-family:Georgia,Times,serif;font-size:28px;font-weight:bold;color:{{color.text}};letter-spacing:1.2px;padding-bottom:10px;\">THE MORNING LEDGER</td></tr>\n        <tr><td style=\"border-top:2px solid {{color.text}};border-bottom:1px solid {{color.border}};padding:6px 0;\">\n          <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n            <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Vol. IX &middot; No. 214</td>\n            <td align=\"center\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:{{color.text}};font-weight:bold;\">Thursday Dispatch</td>\n            <td align=\"right\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;color:{{color.muted}};\">5 min read</td>\n          </tr></table>\n        </td></tr>\n      </table>\n    </td></tr>"
+}

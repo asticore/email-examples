@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-split-packages-table",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Split shipment Package 1 & 2 status table",
+    "description": "Multi-parcel fulfillment block showing separate tracking numbers and arrival dates.",
+    "tags": [
+      "shipping",
+      "logistics",
+      "tracking",
+      "delivery"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.secondary}};border-radius:5px;\"><tr>\n      <td style=\"padding:16px 18px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};letter-spacing:0.8px;\">PKG 1 OF 2: OUT FOR DELIVERY</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0;\">Split shipment Package 1 & 2 status table</div>\n        <div style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.primary}};margin-bottom:6px;\">Ref: <strong>1Z999AA10123456784</strong></div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">Arrives Today by 7 PM · Pkg 2 ships Friday</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

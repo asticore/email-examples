@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-event-breakout-track-pick",
+    "kind": "email",
+    "category": "event",
+    "title": "Lock In Your Afternoon Workshop & Roundtable Seats",
+    "subject": "Choose Your Afternoon Breakout Rooms for Summit 2026",
+    "preheader": " Systems Lab is 85% full — reserve your room badge early.",
+    "description": "Track Selection:  Systems Lab is 85% full — reserve your room badge early.",
+    "tags": [
+      "event",
+      "track-selection",
+      "table-email"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Track Selection</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Lock In Your Afternoon Workshop & Roundtable Seats</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">You can swap tracks anytime in the badge web app up to 15 minutes before start.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">14:00 Slot</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">Systems Lab vs Product Strategy</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">15:30 Slot</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Eval Clinic vs FinOps</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-event-breakout-track-pick\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Reserve Breakout Rooms</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-event-breakout-track-pick\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Reserve Breakout Rooms</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "event-multi-track-breakout"
+    },
+    {
+      "$section": "event-venue-transit-directions"
+    },
+    {
+      "$section": "footer-preference-cadence-bar"
+    }
+  ]
+}

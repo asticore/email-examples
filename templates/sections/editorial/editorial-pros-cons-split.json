@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-pros-cons-split",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Two-column Pros vs Tradeoffs table",
+    "description": "Balanced analytical comparison block listing strengths on the left and caveats on the right.",
+    "tags": [
+      "editorial",
+      "comparison",
+      "pros-cons",
+      "analysis"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-stack\" width=\"260\" valign=\"top\" bgcolor=\"{{color.surface2}}\" style=\"padding:16px;background-color:{{color.surface2}};border-top:3px solid {{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:{{color.text}};\">\n          <strong style=\"color:{{color.primary}};\">Where It Shines</strong><br />+ Zero config TLS &amp; custom domains<br />+ Predictable flat-rate egress<br />+ Instant preview branches\n        </td>\n        <td class=\"em-stack-gap\" width=\"16\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"260\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:16px;background-color:{{color.bg}};border-top:3px solid {{color.accent}};font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:{{color.text}};\">\n          <strong style=\"color:{{color.accent}};\">Tradeoffs to Know</strong><br />&ndash; Max 30s synchronous execution<br />&ndash; Regional cron still in beta<br />&ndash; No raw UDP socket access\n        </td>\n      </tr></table>\n    </td></tr>"
+}

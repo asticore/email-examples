@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-faq-header-strip",
+    "kind": "section",
+    "category": "divider",
+    "title": "Frequently Asked Questions subheader bar",
+    "description": "Dedicated transition bar introducing bottom-of-email objection handling.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:10px 32px;background-color:{{color.surface2}};border-top:1px solid {{color.border}};border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.2px;color:{{color.primary}};\">FREQUENTLY ASKED QUESTIONS</td></tr>"
+}

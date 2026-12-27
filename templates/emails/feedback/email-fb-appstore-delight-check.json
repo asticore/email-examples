@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-fb-appstore-delight-check",
+    "kind": "email",
+    "category": "feedback",
+    "title": "If v4 Saved You Time This Week, a Quick Star Rating Helps Hugely",
+    "subject": "Loving Mobile v4’s 300ms Offline Launch? Mind Leaving a 10-Sec Rating?",
+    "preheader": "Independent teams live and die by honest App Store reviews.",
+    "description": "Quick Favor: Independent teams live and die by honest App Store reviews.",
+    "tags": [
+      "feedback",
+      "quick-favor",
+      "lifecycle"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-author-avatar-byline"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Quick Favor</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">If v4 Saved You Time This Week, a Quick Star Rating Helps Hugely</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Spotted a bug instead? Hit the middle button to message our iOS/Android lead directly.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">App Rating</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">4.9 ★ (1,820 Reviews)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Time Needed</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">10 Seconds in App Store</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-fb-appstore-delight-check\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Rate on App Store / Play</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-fb-appstore-delight-check\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Rate on App Store / Play</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "survey-app-store-review-gate"
+    },
+    {
+      "$section": "changelog-mobile-v4-whats-new"
+    },
+    {
+      "$section": "footer-plain-letter-minimal"
+    }
+  ]
+}

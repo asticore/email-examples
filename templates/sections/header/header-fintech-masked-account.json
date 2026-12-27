@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "header-fintech-masked-account",
+    "kind": "section",
+    "category": "header",
+    "title": "Banking header with masked account badge",
+    "description": "Security-trust banking header showing masked account identifier to verify authentic sender.",
+    "tags": [
+      "header",
+      "fintech",
+      "banking",
+      "security"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;border-bottom:2px solid {{color.primary}};background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td style=\"font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:bold;color:{{color.primary}};\">MERIDIAN BANK</td>\n        <td align=\"right\" style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.muted}};\">Acct Ending <strong style=\"color:{{color.text}};\">&bull;&bull;&bull;&bull; 4821</strong></td>\n      </tr></table>\n    </td></tr>"
+}

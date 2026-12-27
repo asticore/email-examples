@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-back-in-stock-flash",
+    "kind": "section",
+    "category": "announcement",
+    "title": "High-demand restock inventory ticker",
+    "description": "Inventory alert strip indicating remaining unit count on a restocked bestseller.",
+    "tags": [
+      "announcement",
+      "restock",
+      "inventory",
+      "ecommerce"
+    ]
+  },
+  "html": "<tr><td align=\"center\" bgcolor=\"{{color.accent}}\" style=\"padding:10px 20px;background-color:{{color.accent}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.onPrimary}};\">\n      RESTOCK ALERT: Only 38 units left in Batch #09 &mdash; <a href=\"https://example.com/restock\" style=\"color:{{color.onPrimary}};text-decoration:underline;\">Reserve yours</a>\n    </td></tr>"
+}

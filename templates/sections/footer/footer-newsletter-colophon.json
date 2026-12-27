@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-newsletter-colophon",
+    "kind": "section",
+    "category": "footer",
+    "title": "Creator newsletter colophon & sponsorship footer",
+    "description": "Editorial sign-off noting subscriber email, archive link, and sponsor inquiry address.",
+    "tags": [
+      "footer",
+      "legal",
+      "unsubscribe",
+      "compliance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:{{color.muted}};\">\n    <div style=\"font-weight:bold;color:{{color.text}};margin-bottom:4px;\">Creator newsletter colophon & sponsorship footer</div>\n    <div>You are subscribed as reader@example.com · Read Archive · Sponsor This Newsletter · 1-Click Unsubscribe</div>\n    <div style=\"margin-top:8px;\"><a href=\"https://example.com/prefs\" style=\"color:{{color.primary}};text-decoration:underline;\">Email Preferences</a> &nbsp;&middot;&nbsp; <a href=\"https://example.com/unsub\" style=\"color:{{color.primary}};text-decoration:underline;\">Unsubscribe</a> &nbsp;&middot;&nbsp; 440 Terry Ave N, Seattle, WA 98109</div>\n  </td></tr>"
+}

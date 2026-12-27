@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "footer-travel-booking-desk",
+    "kind": "section",
+    "category": "footer",
+    "title": "24/7 global travel desk & PNR reference footer",
+    "description": "Airline/hotel transactional footer with toll-free international desk numbers and carriage terms.",
+    "tags": [
+      "footer",
+      "legal",
+      "unsubscribe",
+      "compliance"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.bg}}\" style=\"padding:22px 32px;background-color:{{color.bg}};border-top:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:18px;color:{{color.muted}};\">\n    <div style=\"font-weight:bold;color:{{color.text}};margin-bottom:4px;\">24/7 global travel desk & PNR reference footer</div>\n    <div>24/7 Travel Desk: +1 (800) 555-0199 · Conditions of Carriage · Manage Booking</div>\n    <div style=\"margin-top:8px;\"><a href=\"https://example.com/prefs\" style=\"color:{{color.primary}};text-decoration:underline;\">Email Preferences</a> &nbsp;&middot;&nbsp; <a href=\"https://example.com/unsub\" style=\"color:{{color.primary}};text-decoration:underline;\">Unsubscribe</a> &nbsp;&middot;&nbsp; 440 Terry Ave N, Seattle, WA 98109</div>\n  </td></tr>"
+}

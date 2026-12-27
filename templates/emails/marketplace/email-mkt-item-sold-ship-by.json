@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-mkt-item-sold-ship-by",
+    "kind": "email",
+    "category": "marketplace",
+    "title": "Buyer Paid Into Escrow — Print Your Prepaid Label Below",
+    "subject": "Cha-Ching! Your Listing Sold for $320.00 — Ship by Thursday",
+    "preheader": "Prepaid UPS shipping label ready ($284.82 net payout).",
+    "description": "Listing Sold!: Prepaid UPS shipping label ready ($284.82 net payout).",
+    "tags": [
+      "marketplace",
+      "listing-sold-",
+      "table-email"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Listing Sold!</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Buyer Paid Into Escrow — Print Your Prepaid Label Below</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Payout releases automatically 24 hours after carrier confirms delivery.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Buyer</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">Liam T. (48 Positive Ratings)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Your Net Payout</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">$284.82 After 8% Fee</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-mkt-item-sold-ship-by\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Download Shipping Label</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-mkt-item-sold-ship-by\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Download Shipping Label</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "receipt-marketplace-seller-net"
+    },
+    {
+      "$section": "onboarding-seller-kyc-verification"
+    },
+    {
+      "$section": "footer-marketplace-buyer-shield"
+    }
+  ]
+}

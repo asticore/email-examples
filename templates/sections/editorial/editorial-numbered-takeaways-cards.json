@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-numbered-takeaways-cards",
+    "kind": "section",
+    "category": "editorial",
+    "title": "3 stacked numbered insight cards",
+    "description": "Editorial takeaway rows featuring oversized primary numerals beside concise explanations.",
+    "tags": [
+      "editorial",
+      "numbered",
+      "insights",
+      "editorial"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\">\n        <tr><td width=\"38\" valign=\"top\" style=\"font-size:22px;font-weight:bold;color:{{color.primary}};padding-bottom:12px;\">01</td><td valign=\"top\" style=\"font-size:13px;line-height:20px;color:{{color.text}};padding-bottom:12px;\"><strong>Audit activation within 24 hours:</strong> Users who invite one peer on Day 1 retain at 3.4x by Month 6.</td></tr>\n        <tr><td width=\"38\" valign=\"top\" style=\"font-size:22px;font-weight:bold;color:{{color.primary}};padding-bottom:12px;\">02</td><td valign=\"top\" style=\"font-size:13px;line-height:20px;color:{{color.text}};padding-bottom:12px;\"><strong>Trim form fields ruthlessly:</strong> Dropping phone number from trial signup lifted completion 19%.</td></tr>\n        <tr><td width=\"38\" valign=\"top\" style=\"font-size:22px;font-weight:bold;color:{{color.primary}};\">03</td><td valign=\"top\" style=\"font-size:13px;line-height:20px;color:{{color.text}};\"><strong>Send plain-text check-ins:</strong> Short human replies out-convert heavy HTML drips on high-ACV accounts.</td></tr>\n      </table>\n    </td></tr>"
+}

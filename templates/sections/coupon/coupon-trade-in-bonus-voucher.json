@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "coupon-trade-in-bonus-voucher",
+    "kind": "section",
+    "category": "coupon",
+    "title": "Extra $50 trade-in bonus promotional code",
+    "description": "Bonus credit voucher stacking on top of standard hardware trade-in value.",
+    "tags": [
+      "coupon",
+      "voucher",
+      "discount",
+      "offer"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:2px dashed {{color.primary}};border-radius:8px;\"><tr>\n      <td class=\"em-stack\" style=\"padding:18px 20px;font-family:Arial,Helvetica,sans-serif;\">\n        <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Extra $50 trade-in bonus promotional code</div>\n        <div style=\"font-size:12px;color:{{color.muted}};margin-top:4px;\">+$50 Bonus on Eligible Trade-Ins</div>\n      </td>\n      <td class=\"em-stack\" align=\"right\" valign=\"middle\" style=\"padding:18px 20px;\">\n        <span style=\"display:inline-block;padding:8px 14px;background-color:{{color.surface}};border:1px solid {{color.primary}};font-family:'Courier New',Courier,monospace;font-size:14px;font-weight:bold;color:{{color.primary}};letter-spacing:1px;\">TRADEBONUS50</span>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

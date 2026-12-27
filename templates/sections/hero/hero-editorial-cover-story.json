@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-editorial-cover-story",
+    "kind": "section",
+    "category": "hero",
+    "title": "Magazine cover story hero with lead photo",
+    "description": "Editorial newsletter lead combining full-width 600px photography, category kicker, serif title, and byline.",
+    "tags": [
+      "hero",
+      "editorial",
+      "magazine",
+      "story"
+    ]
+  },
+  "html": "<tr><td bgcolor=\"{{color.surface}}\" style=\"background-color:{{color.surface}};\">\n      <img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Cover story\" width=\"600\" style=\"display:block;width:100%;max-width:600px;height:auto;\" />\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-pad\" style=\"padding:26px 32px;\">\n          <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Cover Essay &middot; 8 Min Read</div>\n          <h1 style=\"margin:8px 0 12px 0;font-family:Georgia,Times,serif;font-size:28px;line-height:35px;color:{{color.text}};\">Why Calm Software Is Winning the Enterprise Again</h1>\n          <p style=\"margin:0 0 18px 0;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:23px;color:{{color.muted}};\">Inside the quiet rebellion against notification fatigue, bloated dashboards, and brittle workflows.</p>\n          <a href=\"https://example.com/essay\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:14px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Read the full essay &rarr;</a>\n        </td>\n      </tr></table>\n    </td></tr>"
+}

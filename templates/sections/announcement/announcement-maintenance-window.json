@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-maintenance-window",
+    "kind": "section",
+    "category": "announcement",
+    "title": "Scheduled maintenance UTC window notice",
+    "description": "Operational banner highlighting a planned zero-downtime maintenance window with status link.",
+    "tags": [
+      "announcement",
+      "maintenance",
+      "ops",
+      "status"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:12px 32px;background-color:{{color.surface2}};border-bottom:2px solid {{color.secondary}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-stack\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.text}};\"><strong style=\"color:{{color.secondary}};\">SCHEDULED MAINTENANCE:</strong> Sunday 02:00&ndash;03:30 UTC (US-East cluster)</td>\n        <td class=\"em-stack\" align=\"right\" style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;\"><a href=\"https://example.com/status\" style=\"color:{{color.primary}};font-weight:bold;text-decoration:underline;\">Status Page &rarr;</a></td>\n      </tr></table>\n    </td></tr>"
+}

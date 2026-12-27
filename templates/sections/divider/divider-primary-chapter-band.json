@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-primary-chapter-band",
+    "kind": "section",
+    "category": "divider",
+    "title": "Full-width primary color chapter header bar",
+    "description": "Bold visual chapter separator turning long digests into scannable modules.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.primary}}\" style=\"padding:10px 32px;background-color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.4px;color:{{color.onPrimary}};text-transform:uppercase;\">CHAPTER II · PRODUCT RELEASES</td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "social-youtube-tutorials-strip",
+    "kind": "section",
+    "category": "social",
+    "title": "Latest video tutorials quick-link strip",
+    "description": "Educational video channel links pointing to 3-minute setup guides.",
+    "tags": [
+      "social",
+      "links",
+      "badges",
+      "channels"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};border-top:1px solid {{color.border}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-youtube-tutorials-strip\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">3-Min Quickstart</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-youtube-tutorials-strip\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Webhook Deep Dive</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-youtube-tutorials-strip\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Migration Walkthrough</a></td></tr></table>\n  </td></tr>"
+}

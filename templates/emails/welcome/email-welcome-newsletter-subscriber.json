@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-welcome-newsletter-subscriber",
+    "kind": "email",
+    "category": "welcome",
+    "title": "Glad You Are Here — Zero Fluff, Twice a Week",
+    "subject": "Welcome to The Morning Ledger — Start With Our Top 3 Essays",
+    "preheader": "Delivered every Tuesday & Friday at 6:30 AM local time.",
+    "description": "New Subscriber: Delivered every Tuesday & Friday at 6:30 AM local time.",
+    "tags": [
+      "welcome",
+      "new-subscriber",
+      "table-email"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-split-cta-button"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">New Subscriber</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Glad You Are Here — Zero Fluff, Twice a Week</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Add dispatch@morningledger.co to your contacts so issues never land in Promotions.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Cadence</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">Tue & Fri · 5 Min Read</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Archive Access</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">214 Past Issues Unlocked</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-welcome-newsletter-subscriber\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Read Starter Anthology</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-welcome-newsletter-subscriber\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Read Starter Anthology</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "editorial-curated-links-domains"
+    },
+    {
+      "$section": "team-editorial-author-bio"
+    },
+    {
+      "$section": "footer-three-col-sitemap"
+    }
+  ]
+}

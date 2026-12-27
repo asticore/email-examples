@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "pricing-cloud-instance-sizes",
+    "kind": "section",
+    "category": "pricing",
+    "title": "Managed database instance size table",
+    "description": "Technical pricing rows comparing RAM, vCPU, IOPS, and monthly rate across 3 tiers.",
+    "tags": [
+      "pricing",
+      "plans",
+      "billing",
+      "saas"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-bottom:6px;\">Managed database instance size table</div>\n    <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:14px;\">Technical pricing rows comparing RAM, vCPU, IOPS, and monthly rate across 3 tiers.</div>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" style=\"padding:14px 10px;border:1px solid {{color.border}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Tier 1</div><div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-top:4px;\">4GB / 2vCPU $35</div></td>\n      <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" bgcolor=\"{{color.surface2}}\" style=\"padding:14px 10px;background-color:{{color.surface2}};border:2px solid {{color.primary}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.primary}};font-weight:bold;text-transform:uppercase;\">Recommended</div><div style=\"font-size:16px;font-weight:bold;color:{{color.primary}};margin-top:4px;\">16GB / 4vCPU $120</div></td>\n      <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n      <td class=\"em-stack\" width=\"32%\" align=\"center\" style=\"padding:14px 10px;border:1px solid {{color.border}};border-radius:6px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Plus</div><div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin-top:4px;\">64GB HA $440</div></td>\n    </tr></table>\n  </td></tr>"
+}

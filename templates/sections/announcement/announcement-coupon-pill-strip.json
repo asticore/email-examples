@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-coupon-pill-strip",
+    "kind": "section",
+    "category": "announcement",
+    "title": "Inline promo code pill announcement strip",
+    "description": "Top bar embedding a dashed monospace coupon code pill next to savings copy.",
+    "tags": [
+      "announcement",
+      "coupon",
+      "code",
+      "promo"
+    ]
+  },
+  "html": "<tr><td align=\"center\" bgcolor=\"{{color.surface2}}\" style=\"padding:11px 20px;background-color:{{color.surface2}};border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:13px;color:{{color.text}};\">\n      Take extra <strong>15% off</strong> sitewide with code <span style=\"display:inline-block;padding:2px 8px;border:1px dashed {{color.primary}};background-color:{{color.surface}};font-family:'Courier New',Courier,monospace;font-weight:bold;color:{{color.primary}};\">EXTRA15</span> at checkout\n    </td></tr>"
+}

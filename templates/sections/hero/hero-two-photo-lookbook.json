@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-two-photo-lookbook",
+    "kind": "section",
+    "category": "hero",
+    "title": "Side-by-side dual lookbook photo hero",
+    "description": "Fashion & home hero pairing two equal-width lifestyle images above a centered collection headline.",
+    "tags": [
+      "hero",
+      "lookbook",
+      "mosaic",
+      "fashion"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:28px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td class=\"em-stack\" width=\"260\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=520&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Look 01\" width=\"260\" style=\"display:block;width:260px;border-radius:6px;\" /></td>\n        <td class=\"em-stack-gap\" width=\"16\">&nbsp;</td>\n        <td class=\"em-stack\" width=\"260\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=520&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Look 02\" width=\"260\" style=\"display:block;width:260px;border-radius:6px;\" /></td>\n      </tr></table>\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td align=\"center\" style=\"padding-top:22px;font-family:Georgia,Times,serif;\">\n          <h1 style=\"margin:0 0 10px 0;font-size:27px;color:{{color.text}};\">The Linen &amp; Ceramic Edit</h1>\n          <p style=\"margin:0 0 18px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:{{color.muted}};\">Small-batch tactile pieces crafted in Braga and Kyoto.</p>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/linen\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Explore Collection</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/linen\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Explore Collection</a>\n<!--<![endif]-->\n        </td>\n      </tr></table>\n    </td></tr>"
+}

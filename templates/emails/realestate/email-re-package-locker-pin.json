@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-re-package-locker-pin",
+    "kind": "email",
+    "category": "realestate",
+    "title": "Your Parcel Is Secure in Lower-Lobby Smart Locker #B09",
+    "subject": "Package Logged at Concierge: Locker #B09 (PIN 774120#)",
+    "preheader": "Oversized FedEx box delivered at 14:18 — mailroom open 24/7.",
+    "description": "Concierge Desk: Oversized FedEx box delivered at 14:18 — mailroom open 24/7.",
+    "tags": [
+      "realestate",
+      "concierge-desk",
+      "lifecycle"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-realestate-brokerage"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Concierge Desk</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Your Parcel Is Secure in Lower-Lobby Smart Locker #B09</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Please retrieve within 48 hours so oversized bays stay free for neighbors.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Locker Bay</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">Bay #B09 (Oversized Row)</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Keypad PIN</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">774120# or Resident Fob</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-re-package-locker-pin\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Open Mailroom QR</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-re-package-locker-pin\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Open Mailroom QR</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "realestate-package-concierge-room"
+    },
+    {
+      "$section": "footer-realestate-fair-housing"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "event-vip-table-seat-card",
+    "kind": "section",
+    "category": "event",
+    "title": "Gala dinner table & seat assignment pass",
+    "description": "Assigned seating badge showing Ballroom Table #08, dietary note, and coat-check QR.",
+    "tags": [
+      "event",
+      "schedule",
+      "webinar",
+      "calendar"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\"><tr>\n      <td style=\"padding:18px 20px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;\">Table 08 · Seat B · Vegetarian Tasting Menu Confirmed</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:6px 0 4px 0;\">Gala dinner table & seat assignment pass</div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">Assigned seating badge showing Ballroom Table #08, dietary note, and coat-check QR.</div>\n        <div style=\"margin-top:10px;\"><a href=\"https://example.com/event/event-vip-table-seat-card\" style=\"font-size:13px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Open Event Details &rarr;</a></div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

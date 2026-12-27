@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "team-concierge-hospitality-desk",
+    "kind": "section",
+    "category": "team",
+    "title": "Hotel chief concierge pre-arrival card",
+    "description": "Luxury guest welcome block offering airport transfer and dining reservations.",
+    "tags": [
+      "team",
+      "signature",
+      "author",
+      "contact"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-top:1px solid {{color.border}};padding-top:16px;\"><tr>\n      <td width=\"56\" valign=\"middle\" style=\"padding-top:14px;\"><img src=\"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=180&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Mateo Silva\" width=\"46\" height=\"46\" style=\"display:block;border-radius:23px;width:46px;height:46px;\" /></td>\n      <td valign=\"middle\" style=\"padding-top:14px;\">\n        <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Mateo Silva</div>\n        <div style=\"font-size:12px;color:{{color.muted}};margin:2px 0 6px 0;\">Head Concierge · Lisbon Townhouse</div>\n        <a href=\"https://example.com/contact/team-concierge-hospitality-desk\" style=\"font-size:12px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Arrange Airport Transfer &rarr;</a>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

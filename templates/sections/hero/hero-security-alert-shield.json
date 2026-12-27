@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-security-alert-shield",
+    "kind": "section",
+    "category": "hero",
+    "title": "High-priority security action hero block",
+    "description": "Clear security alert hero with bordered warning badge, incident summary, and review button.",
+    "tags": [
+      "hero",
+      "security",
+      "alert",
+      "account"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:32px;background-color:{{color.surface}};border-bottom:1px solid {{color.border}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border-left:5px solid {{color.accent}};\"><tr>\n        <td style=\"padding:22px 24px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.accent}};text-transform:uppercase;letter-spacing:1px;\">Security Verification Required</div>\n          <h1 style=\"margin:8px 0 10px 0;font-size:23px;line-height:29px;color:{{color.text}};\">New Administrator Sign-In From Frankfurt, DE</h1>\n          <p style=\"margin:0 0 18px 0;font-size:14px;line-height:21px;color:{{color.muted}};\">We detected a login from an unrecognized macOS Chrome browser on May 18 at 14:22 UTC.</p>\n          <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/security\" style=\"height:42px;v-text-anchor:middle;width:216px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Review Account Activity</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/security\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Review Account Activity</a>\n<!--<![endif]-->\n        </td>\n      </tr></table>\n    </td></tr>"
+}

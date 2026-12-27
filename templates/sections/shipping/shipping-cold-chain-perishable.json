@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "shipping-cold-chain-perishable",
+    "kind": "section",
+    "category": "shipping",
+    "title": "Insulated cold-pack perishable dispatch card",
+    "description": "Temperature-controlled food/pharmacy shipment alert advising prompt unboxing.",
+    "tags": [
+      "shipping",
+      "logistics",
+      "tracking",
+      "delivery"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.secondary}};border-radius:5px;\"><tr>\n      <td style=\"padding:16px 18px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};letter-spacing:0.8px;\">COLD-CHAIN EXPRESS · 36°F PACKED</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0;\">Insulated cold-pack perishable dispatch card</div>\n        <div style=\"font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.primary}};margin-bottom:6px;\">Ref: <strong>ONTRAC-441092</strong></div>\n        <div style=\"font-size:13px;color:{{color.muted}};\">48h dry-ice liner · Refrigerate upon arrival today</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

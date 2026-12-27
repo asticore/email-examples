@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "hero-course-cohort-open",
+    "kind": "section",
+    "category": "hero",
+    "title": "Online cohort enrollment open hero",
+    "description": "Education hero highlighting cohort start date, remaining seats pill, and syllabus button.",
+    "tags": [
+      "hero",
+      "education",
+      "cohort",
+      "course"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface2}}\" style=\"padding:34px 32px;background-color:{{color.surface2}};\">\n      <span style=\"display:inline-block;padding:4px 10px;background-color:{{color.surface}};border:1px solid {{color.primary}};color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;border-radius:12px;\">Cohort 12 &middot; 9 Seats Remaining</span>\n      <h1 style=\"margin:12px 0 10px 0;font-family:Georgia,Times,serif;font-size:28px;line-height:34px;color:{{color.text}};\">Applied AI Systems Engineering (6-Week Live Intensive)</h1>\n      <p style=\"margin:0 0 20px 0;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:22px;color:{{color.muted}};\">Weekly live studio critiques, production evals lab, and lifetime alumni Slack access. Starts June 8.</p>\n      <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n        <td><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/enroll\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Enroll in Cohort 12</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/enroll\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Enroll in Cohort 12</a>\n<!--<![endif]--></td>\n        <td width=\"12\">&nbsp;</td>\n        <td><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/syllabus\" style=\"height:40px;v-text-anchor:middle;width:186px;\" arcsize=\"14%\" strokecolor=\"{{color.primary}}\" fillcolor=\"{{color.surface}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Syllabus</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/syllabus\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.surface}};color:{{color.primary}};border:2px solid {{color.primary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:6px;padding:0 18px;-webkit-text-size-adjust:none;\">View Syllabus</a>\n<!--<![endif]--></td>\n      </tr></table>\n    </td></tr>"
+}

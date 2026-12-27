@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-vip-tier-unlocked",
+    "kind": "section",
+    "category": "announcement",
+    "title": "VIP gold tier status unlocked strip",
+    "description": "Accent-bordered announcement celebrating loyalty tier elevation with points multiplier pill.",
+    "tags": [
+      "announcement",
+      "vip",
+      "loyalty",
+      "tier"
+    ]
+  },
+  "html": "<tr><td align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:11px 24px;background-color:{{color.surface}};border-bottom:1px solid {{color.border}};\">\n      <span style=\"display:inline-block;padding:3px 9px;background-color:{{color.accent}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;border-radius:10px;text-transform:uppercase;\">VIP Gold</span>\n      <span style=\"font-family:Arial,Helvetica,sans-serif;font-size:13px;color:{{color.text}};\">&nbsp; Double points active on every order through month-end &middot; <a href=\"https://example.com/perks\" style=\"color:{{color.primary}};font-weight:bold;\">View perks</a></span>\n    </td></tr>"
+}

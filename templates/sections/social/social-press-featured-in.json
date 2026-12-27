@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "social-press-featured-in",
+    "kind": "section",
+    "category": "social",
+    "title": "As Featured In publication wordmark row",
+    "description": "Editorial credibility strip citing coverage in four major outlets.",
+    "tags": [
+      "social",
+      "links",
+      "badges",
+      "channels"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};border-top:1px solid {{color.border}};\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-press-featured-in\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">TechCrunch</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-press-featured-in\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Wired</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-press-featured-in\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Financial Times</a></td><td class=\"em-stack\" align=\"center\" style=\"padding:4px;\"><a href=\"https://example.com/social-press-featured-in\" style=\"display:block;padding:7px 10px;border:1px solid {{color.border}};background-color:{{color.surface2}};border-radius:4px;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;color:{{color.text}};text-decoration:none;\">Monocle</a></td></tr></table>\n  </td></tr>"
+}

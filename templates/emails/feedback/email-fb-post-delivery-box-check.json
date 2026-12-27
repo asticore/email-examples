@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "slug": "email-fb-post-delivery-box-check",
+    "kind": "email",
+    "category": "feedback",
+    "title": "Quick Packaging & Carrier Check on Today’s Delivery",
+    "subject": "Did Order #ORD-90412 Arrive in Pristine Shape Today?",
+    "preheader": "Tap once below — damaged boxes get instant prepaid replacements.",
+    "description": "Delivery Quality: Tap once below — damaged boxes get instant prepaid replacements.",
+    "tags": [
+      "feedback",
+      "delivery-quality",
+      "table-email"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-author-avatar-byline"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Delivery Quality</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Quick Packaging & Carrier Check on Today’s Delivery</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">We audit carrier damage rates weekly by ZIP code to switch bad routes.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Delivered By</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">UPS Ground · 13:48 Local</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Replacement SLA</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Ships Same Day if Damaged</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-fb-post-delivery-box-check\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Report Issue With Photo</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-fb-post-delivery-box-check\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Report Issue With Photo</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "survey-delivery-condition-check"
+    },
+    {
+      "$section": "cta-leave-review-earn-points"
+    },
+    {
+      "$section": "footer-plain-letter-minimal"
+    }
+  ]
+}

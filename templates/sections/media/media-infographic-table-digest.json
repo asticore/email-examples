@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "media-infographic-table-digest",
+    "kind": "section",
+    "category": "media",
+    "title": "Email-safe table infographic of survey findings",
+    "description": "Translates complex chart findings into crisp accessible HTML table bars.",
+    "tags": [
+      "media",
+      "media",
+      "thumbnail",
+      "table-safe"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n        <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:8px;overflow:hidden;\">\n          <tr><td><a href=\"https://example.com/media-infographic-table-digest\" target=\"_blank\"><img class=\"em-fluid\" src=\"https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=560&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Email-safe table infographic of survey findings\" width=\"536\" style=\"display:block;width:100%;max-width:536px;\" /></a></td></tr>\n          <tr><td style=\"padding:16px 20px;\">\n            <span style=\"display:inline-block;padding:3px 9px;background-color:{{color.primary}};color:{{color.onPrimary}};font-size:10px;font-weight:bold;border-radius:4px;\">SURVEY · N=1,840 TEAMS</span>\n            <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:8px 0 4px 0;\">Email-safe table infographic of survey findings</div>\n            <div style=\"font-size:13px;color:{{color.muted}};margin-bottom:12px;\">74% Ship Daily · 61% Hybrid Cloud · 89% Typed SQL</div>\n            <a href=\"https://example.com/media-infographic-table-digest\" style=\"font-size:13px;font-weight:bold;color:{{color.primary}};text-decoration:underline;\">Open Media &rarr;</a>\n          </td></tr>\n        </table>\n      </td></tr>"
+}

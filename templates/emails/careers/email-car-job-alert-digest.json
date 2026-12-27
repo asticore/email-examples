@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "slug": "email-car-job-alert-digest",
+    "kind": "email",
+    "category": "careers",
+    "title": "Three New High-Autonomy Roles Matching Your Saved Criteria",
+    "subject": "3 New Staff & Principal Backend Roles ($210k–$275k Published Bands)",
+    "preheader": "100% remote-friendly teams with transparent compensation.",
+    "description": "Role Alert: 100% remote-friendly teams with transparent compensation.",
+    "tags": [
+      "careers",
+      "role-alert",
+      "table-email"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:26px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:1px;\">Role Alert</div>\n    <h2 style=\"margin:8px 0 10px 0;font-size:22px;line-height:29px;color:{{color.text}};\">Three New High-Autonomy Roles Matching Your Saved Criteria</h2>\n    <p style=\"margin:0 0 16px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Every listing below publishes salary bands, on-call rotation load, and manager bio.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:18px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;border-right:1px solid {{color.border}};\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Salary Floor</div><div style=\"font-size:14px;font-weight:bold;color:{{color.text}};margin-top:3px;\">$205k+ Base + Equity</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:12px 16px;\"><div style=\"font-size:11px;color:{{color.muted}};text-transform:uppercase;\">Location</div><div style=\"font-size:14px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">Remote US / Canada / EU</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/e/email-car-job-alert-digest\" style=\"height:42px;v-text-anchor:middle;width:204px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Explore All 3 Roles</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/e/email-car-job-alert-digest\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:42px;text-align:center;text-decoration:none;border-radius:6px;padding:0 22px;-webkit-text-size-adjust:none;\">Explore All 3 Roles</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "careers-job-alert-three-matches"
+    },
+    {
+      "$section": "footer-three-col-sitemap"
+    }
+  ]
+}

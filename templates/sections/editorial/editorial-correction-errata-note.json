@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-correction-errata-note",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Transparent editorial correction callout",
+    "description": "Journalistic correction box clarifying an updated figure from a prior newsletter edition.",
+    "tags": [
+      "editorial",
+      "correction",
+      "errata",
+      "journalism"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};background-color:{{color.bg}};\"><tr>\n        <td style=\"padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:{{color.muted}};\"><strong style=\"color:{{color.text}};\">Correction (Issue #47):</strong> Tuesday&rsquo;s chart listed European battery capacity in MWh rather than GWh. The archived web edition has been updated.</td>\n      </tr></table>\n    </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "announcement-store-pickup-express",
+    "kind": "section",
+    "category": "announcement",
+    "title": "2-hour local store pickup promo bar",
+    "description": "Omnichannel retail ribbon promoting free 2-hour curbside pickup at local stores.",
+    "tags": [
+      "announcement",
+      "pickup",
+      "retail",
+      "local"
+    ]
+  },
+  "html": "<tr><td align=\"center\" bgcolor=\"{{color.surface2}}\" style=\"padding:10px 22px;background-color:{{color.surface2}};border-bottom:1px solid {{color.border}};font-family:Arial,Helvetica,sans-serif;font-size:12px;color:{{color.text}};\">\n      <strong>Need it today?</strong> Order online &amp; pick up free in 2 hours at <strong>Downtown Flagship</strong> &middot; <a href=\"https://example.com/stores\" style=\"color:{{color.primary}};font-weight:bold;\">Change store</a>\n    </td></tr>"
+}

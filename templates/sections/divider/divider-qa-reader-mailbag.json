@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-qa-reader-mailbag",
+    "kind": "section",
+    "category": "divider",
+    "title": "Reader Mailbag & Q&A section banner",
+    "description": "Creator newsletter transition introducing weekly subscriber questions.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:18px 32px 8px 32px;background-color:{{color.surface}};\"><div style=\"border-left:4px solid {{color.primary}};padding-left:12px;font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:bold;color:{{color.text}};\">READER MAILBAG · ASK ANYTHING</div></td></tr>"
+}

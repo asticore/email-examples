@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "security-gdpr-export-ready",
+    "kind": "section",
+    "category": "security",
+    "title": "Account data export ZIP ready (24h expiry)",
+    "description": "Signed download notice for a requested full workspace JSON/CSV archive.",
+    "tags": [
+      "security",
+      "auth",
+      "audit",
+      "protection"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;\"><tr>\n      <td style=\"padding:18px 20px;\">\n        <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:0.8px;\">Security Audit Notice</div>\n        <div style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0 10px 0;\">Account data export ZIP ready (24h expiry)</div>\n        <div style=\"padding:10px 12px;background-color:{{color.surface}};border:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:12px;color:{{color.text}};margin-bottom:10px;\">Archive: workspace-export-2026-05.zip (184 MB · Encrypted)</div>\n        <div style=\"font-size:12px;color:{{color.muted}};\">Download link expires automatically in 24 hours.</div>\n      </td>\n    </tr></table>\n  </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-webhook-payload-box",
+    "kind": "section",
+    "category": "editorial",
+    "title": "JSON webhook payload documentation block",
+    "description": "Monospace technical table showing sample event payload fields for developer emails.",
+    "tags": [
+      "editorial",
+      "json",
+      "webhook",
+      "developer"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n      <div style=\"font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;color:{{color.muted}};margin-bottom:8px;\">Sample Event Payload &middot; <code>invoice.settled</code></div>\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"background-color:{{color.bg}};border:1px solid {{color.border}};border-radius:4px;\"><tr>\n        <td style=\"padding:14px;font-family:'Courier New',Courier,monospace;font-size:12px;line-height:18px;color:{{color.text}};\">{<br />&nbsp;&nbsp;&quot;event&quot;: &quot;invoice.settled&quot;,<br />&nbsp;&nbsp;&quot;amount_cents&quot;: 49000,<br />&nbsp;&nbsp;&quot;currency&quot;: &quot;USD&quot;<br />}</td>\n      </tr></table>\n    </td></tr>"
+}

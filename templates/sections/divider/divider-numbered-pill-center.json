@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-numbered-pill-center",
+    "kind": "section",
+    "category": "divider",
+    "title": "Centered section number pill between rules",
+    "description": "Balanced 3-cell table divider placing a bordered chapter pill in the center.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:18px 32px;background-color:{{color.surface}};\"><span style=\"display:inline-block;padding:4px 12px;background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:12px;font-family:Arial,Helvetica,sans-serif;font-size:10px;font-weight:bold;letter-spacing:1px;color:{{color.primary}};\">SECTION 02</span></td></tr>"
+}

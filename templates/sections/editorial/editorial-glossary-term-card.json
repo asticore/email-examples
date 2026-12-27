@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "editorial-glossary-term-card",
+    "kind": "section",
+    "category": "editorial",
+    "title": "Concept of the week definition card",
+    "description": "Educational dictionary-style block with phonetic cue, plain-English meaning, and example.",
+    "tags": [
+      "editorial",
+      "glossary",
+      "definition",
+      "education"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.secondary}};\"><tr>\n        <td style=\"padding:18px 20px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};text-transform:uppercase;\">Concept of the Week</div>\n          <div style=\"font-family:Georgia,Times,serif;font-size:20px;font-weight:bold;color:{{color.text}};margin:4px 0;\">Idempotency Key <span style=\"font-size:13px;font-weight:normal;color:{{color.muted}};\">/ noun /</span></div>\n          <p style=\"margin:6px 0 0 0;font-size:13px;line-height:20px;color:{{color.text}};\">A unique client-generated token ensuring a retried payment or API mutation executes at most once, preventing duplicate charges.</p>\n        </td>\n      </tr></table>\n    </td></tr>"
+}

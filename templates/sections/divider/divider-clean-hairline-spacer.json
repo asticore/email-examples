@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "divider-clean-hairline-spacer",
+    "kind": "section",
+    "category": "divider",
+    "title": "Generous 32px whitespace with subtle hairline",
+    "description": "Pure architectural breathing room keeping multi-block emails airy.",
+    "tags": [
+      "divider",
+      "divider",
+      "separator",
+      "chapter"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:16px 32px;background-color:{{color.surface}};\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td style=\"border-top:1px solid {{color.border}};font-size:1px;line-height:1px;\">&nbsp;</td></tr></table></td></tr>"
+}
