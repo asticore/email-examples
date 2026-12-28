@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-roof-tearoff-weather-hold",
+    "kind": "email",
+    "category": "trades",
+    "title": "Weather Delay Safety Notice: Pausing Roof Tear-Off 24h",
+    "subject": "Weather Delay Safety Notice: Pausing Roof Tear-Off 24h",
+    "preheader": "Proactive rain-protection communication keeping attic 100% dry.",
+    "description": "DRY & TARPED ✓: Proactive rain-protection communication keeping attic 100% dry.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-roof-tearoff-weather-hold"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-boi-fincen-update-reminder",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Corporate Governance Update: Officer Address Change Logged",
+    "subject": "Corporate Governance Update: Officer Address Change Logged",
+    "preheader": "Minutes & state Statement of Information updated cleanly.",
+    "description": "FILED WITH STATE: Minutes & state Statement of Information updated cleanly.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-boi-fincen-update-reminder"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

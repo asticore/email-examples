@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-eofy-june30-tax",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "June 30 EOFY Tax-Deductible Hardware & Pro Upgrade",
+    "subject": "June 30 EOFY Tax-Deductible Hardware & Pro Upgrade",
+    "preheader": "Instant GST/tax invoice for Australian & UK FY-end buyers.",
+    "description": "EOFY JUNE 30: Instant GST/tax invoice for Australian & UK FY-end buyers.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-eofy-june30-tax"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

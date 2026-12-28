@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-lash-brow-6week-touchup",
+    "kind": "email",
+    "category": "wellness",
+    "title": "6-Week Brow Lamination Refresh Window Open Next Tuesday",
+    "subject": "6-Week Brow Lamination Refresh Window Open Next Tuesday",
+    "preheader": "Gentle keratin conditioning maintenance card.",
+    "description": "6-WK REFRESH: Gentle keratin conditioning maintenance card.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-lash-brow-6week-touchup"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

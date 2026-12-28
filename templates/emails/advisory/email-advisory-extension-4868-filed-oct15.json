@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-extension-4868-filed-oct15",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Confirmed: IRS Form 4868 Automatic Extension Filed (New Due Oct 15)",
+    "subject": "Confirmed: IRS Form 4868 Automatic Extension Filed (New Due Oct 15)",
+    "preheader": "Zero late-filing penalty — waiting cleanly on delayed K-1 forms.",
+    "description": "EXTENDED OCT 15: Zero late-filing penalty — waiting cleanly on delayed K-1 forms.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-extension-4868-filed-oct15"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

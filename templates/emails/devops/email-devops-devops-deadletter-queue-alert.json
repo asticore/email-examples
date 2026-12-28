@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-deadletter-queue-alert",
+    "kind": "email",
+    "category": "devops",
+    "title": "[SQS DLQ] 18 Failed Payment Webhooks Landed in `billing-dlq`",
+    "subject": "[SQS DLQ] 18 Failed Payment Webhooks Landed in `billing-dlq`",
+    "preheader": "Malformed currency code `null` rejected cleanly for manual replay.",
+    "description": "18 IN DLQ: Malformed currency code `null` rejected cleanly for manual replay.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-deadletter-queue-alert"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

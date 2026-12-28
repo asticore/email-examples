@@ -49,7 +49,14 @@
     { "id": "sports", "label": "Sports, Races & Stadium Passes" },
     { "id": "pets", "label": "Veterinary, Pets & Home Care" },
     { "id": "widgets", "label": "Pure-HTML Calendars & Widgets" },
-    { "id": "rtl", "label": "RTL (Arabic/Hebrew) & CJK" }
+    { "id": "rtl", "label": "RTL (Arabic/Hebrew) & CJK" },
+    { "id": "advanced", "label": "VML Bg, Gmail Actions & Accordions" },
+    { "id": "seasonal", "label": "Seasonal & 12-Month Calendar" },
+    { "id": "trades", "label": "Trades, Contractors & Quotes" },
+    { "id": "advisory", "label": "CPA, Tax & Legal Advisory" },
+    { "id": "wellness", "label": "Beauty, Skincare & Wellness" },
+    { "id": "hospitality", "label": "Resorts, Dining & Room Keys" },
+    { "id": "devops", "label": "DevOps, CI/CD & Infra Alerts" }
   ],
   "emails": [
     { "id": "welcome", "label": "Welcome & Onboarding" },
@@ -93,7 +100,13 @@
     { "id": "invitations", "label": "Weddings, Galas & Personal Invites" },
     { "id": "sports", "label": "Fitness, Marathons & Season Passes" },
     { "id": "pets", "label": "Vet Care, Pets & Home Services" },
-    { "id": "rtl", "label": "International RTL & CJK Emails" }
+    { "id": "rtl", "label": "International RTL & CJK Emails" },
+    { "id": "seasonal", "label": "Seasonal & Holiday Campaigns" },
+    { "id": "trades", "label": "Contractors, Trades & Quotes" },
+    { "id": "advisory", "label": "CPA, Tax & Advisory" },
+    { "id": "wellness", "label": "Beauty, Skincare & Wellness" },
+    { "id": "hospitality", "label": "Resorts, Dining & Hospitality" },
+    { "id": "devops", "label": "DevOps, CI/CD & Infra Alerts" }
   ],
   "sequences": [
     { "id": "onboarding-flow", "label": "SaaS & App Onboarding Flows" },

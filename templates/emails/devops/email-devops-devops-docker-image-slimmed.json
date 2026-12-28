@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-docker-image-slimmed",
+    "kind": "email",
+    "category": "devops",
+    "title": "[Build Win] Multi-Stage Alpine Build Cut Container Image 840 MB → 42 MB",
+    "subject": "[Build Win] Multi-Stage Alpine Build Cut Container Image 840 MB → 42 MB",
+    "preheader": "Weekly CI efficiency win slashing K8s node cold-pull from 28s to 2.1s.",
+    "description": "-95% IMAGE SIZE: Weekly CI efficiency win slashing K8s node cold-pull from 28s to 2.1s.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-docker-image-slimmed"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

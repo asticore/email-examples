@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-banquet-av-tech-check",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Conference Ballroom AV Check Confirmed (Dual 4K + 3 Lav Mics)",
+    "subject": "Conference Ballroom AV Check Confirmed (Dual 4K + 3 Lav Mics)",
+    "preheader": "Hospitality event-ops confirmation ahead of 08:30 keynote.",
+    "description": "AV TESTED ✓: Hospitality event-ops confirmation ahead of 08:30 keynote.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-banquet-av-tech-check"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

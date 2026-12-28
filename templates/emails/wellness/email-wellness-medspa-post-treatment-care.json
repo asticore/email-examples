@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-medspa-post-treatment-care",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Post-Facial 48h Aftercare: Skip Retinoids & Hot Yoga Tonight",
+    "subject": "Post-Facial 48h Aftercare: Skip Retinoids & Hot Yoga Tonight",
+    "preheader": "Compassionate esthetician follow-up ensuring calm, glowing recovery.",
+    "description": "48H AFTERCARE: Compassionate esthetician follow-up ensuring calm, glowing recovery.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-medspa-post-treatment-care"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-r-and-d-tax-credit-study",
+    "kind": "email",
+    "category": "advisory",
+    "title": "R&D Tax Credit Study Completed: $84,200 Payroll Offset!",
+    "subject": "R&D Tax Credit Study Completed: $84,200 Payroll Offset!",
+    "preheader": "Engineering time-tracking audit qualifying payroll tax offset.",
+    "description": "$84,200 CREDIT: Engineering time-tracking audit qualifying payroll tax offset.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-r-and-d-tax-credit-study"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

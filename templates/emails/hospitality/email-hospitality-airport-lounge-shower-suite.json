@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-airport-lounge-shower-suite",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Shower Suite #02 Ready at Gate G — Fresh Towels & Aesop Inside",
+    "subject": "Shower Suite #02 Ready at Gate G — Fresh Towels & Aesop Inside",
+    "preheader": "Long-haul layover hospitality ping freeing tired travelers.",
+    "description": "READY NOW · 30M: Long-haul layover hospitality ping freeing tired travelers.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-airport-lounge-shower-suite"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

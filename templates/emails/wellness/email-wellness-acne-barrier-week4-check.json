@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-acne-barrier-week4-check",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Week 4 Check-In: Purging Should Calm Down This Week — Hang Tight!",
+    "subject": "Week 4 Check-In: Purging Should Calm Down This Week — Hang Tight!",
+    "preheader": "Dermatology prescription follow-up reassuring patients at Week 4.",
+    "description": "WEEK 04 CHECK: Dermatology prescription follow-up reassuring patients at Week 4.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-acne-barrier-week4-check"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

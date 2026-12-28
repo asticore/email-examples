@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-electrical-panel-200a-done",
+    "kind": "email",
+    "category": "trades",
+    "title": "200A Main Panel Upgrade Energized & Labeled (#EL-8812)",
+    "subject": "200A Main Panel Upgrade Energized & Labeled (#EL-8812)",
+    "preheader": "Finished breaker directory PDF + EV charger readiness confirmation.",
+    "description": "200A LIVE ✓: Finished breaker directory PDF + EV charger readiness confirmation.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-electrical-panel-200a-done"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

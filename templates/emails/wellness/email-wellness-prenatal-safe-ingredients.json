@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-prenatal-safe-ingredients",
+    "kind": "email",
+    "category": "wellness",
+    "title": "100% Pregnancy & Nursing Safe Routine Verified by Dermatologist",
+    "subject": "100% Pregnancy & Nursing Safe Routine Verified by Dermatologist",
+    "preheader": "Clean formula audit confirming zero retinoids, hydroquinone, or essential oils.",
+    "description": "OB/DERM SAFE ✓: Clean formula audit confirming zero retinoids, hydroquinone, or essential oils.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-prenatal-safe-ingredients"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

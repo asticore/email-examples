@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "adv-css-accordion-faq-1",
+    "kind": "section",
+    "category": "advanced",
+    "title": "Pure-CSS interactive FAQ accordion (Apple Mail/iOS)",
+    "description": "Checkbox-driven progressive accordion collapsing neatly on Apple Mail/iOS and degrading gracefully as open rows in Outlook.",
+    "tags": [
+      "advanced",
+      "accordion",
+      "pure-css",
+      "interactive"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n  <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">Pure-CSS interactive FAQ accordion (Apple Mail/iOS)</div>\n  \n  <div style=\"border:1px solid {{color.border}};border-radius:5px;margin-bottom:8px;\">\n    <input type=\"checkbox\" id=\"adv-css-accordion-faq-1-c0\" class=\"em-acc-chk\" checked=\"checked\" />\n    <label for=\"adv-css-accordion-faq-1-c0\" style=\"display:block;padding:10px 14px;background-color:{{color.surface2}};font-size:13px;font-weight:bold;color:{{color.primary}};cursor:pointer;\">+ Can I export all data anytime?</label>\n    <div class=\"em-acc-body\" style=\"padding:10px 14px;font-size:13px;line-height:19px;color:{{color.text}};border-top:1px solid {{color.border}};\">Yes — full JSON, CSV, and Parquet exports stay unlocked on every plan including Free.</div>\n  </div>\n  <div style=\"border:1px solid {{color.border}};border-radius:5px;margin-bottom:8px;\">\n    <input type=\"checkbox\" id=\"adv-css-accordion-faq-1-c1\" class=\"em-acc-chk\" checked=\"checked\" />\n    <label for=\"adv-css-accordion-faq-1-c1\" style=\"display:block;padding:10px 14px;background-color:{{color.surface2}};font-size:13px;font-weight:bold;color:{{color.primary}};cursor:pointer;\">+ Do annual plans prorate added seats?</label>\n    <div class=\"em-acc-body\" style=\"padding:10px 14px;font-size:13px;line-height:19px;color:{{color.text}};border-top:1px solid {{color.border}};\">Yes — seats added mid-cycle prorate automatically down to the exact day.</div>\n  </div>\n</td></tr>"
+}

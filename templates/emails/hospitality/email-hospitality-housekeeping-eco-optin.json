@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-housekeeping-eco-optin",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Skip Mid-Stay Linen Refresh → Earn $15 Breakfast Bar Credit Daily!",
+    "subject": "Skip Mid-Stay Linen Refresh → Earn $15 Breakfast Bar Credit Daily!",
+    "preheader": "Eco-hospitality opt-in rewarding guests who reuse towels across 3+ nights.",
+    "description": "+$15 / DAY CREDIT: Eco-hospitality opt-in rewarding guests who reuse towels across 3+ nights.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-housekeeping-eco-optin"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

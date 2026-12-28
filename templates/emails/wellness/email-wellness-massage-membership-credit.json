@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-massage-membership-credit",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Monthly Massage Credit Ready! Book Your 75-Min Session Before Jun 30",
+    "subject": "Monthly Massage Credit Ready! Book Your 75-Min Session Before Jun 30",
+    "preheader": "Unused credits roll over 6 months — giftable to a partner too!",
+    "description": "1 CREDIT READY: Unused credits roll over 6 months — giftable to a partner too!",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-massage-membership-credit"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

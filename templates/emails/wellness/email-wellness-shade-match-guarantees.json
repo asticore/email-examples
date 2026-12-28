@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-shade-match-guarantees",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Your Shade Match: Neutral Sand (#04) — Free Swap Guarantee!",
+    "subject": "Your Shade Match: Neutral Sand (#04) — Free Swap Guarantee!",
+    "preheader": "100% free shade exchange if daylight wrist test feels half-tone off.",
+    "description": "SHADE #04: 100% free shade exchange if daylight wrist test feels half-tone off.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-shade-match-guarantees"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

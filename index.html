@@ -185,7 +185,7 @@
         <div class="tip-box stack" style="gap:.35rem">
           <strong class="text-sm">4. Mandatory DNS &amp; Sender Setup</strong>
           <ul class="text-xs text-muted" style="margin:0; padding-left:1.1rem; line-height:1.65">
-            <li><strong>SPF + 2048-bit DKIM + DMARC:</strong> Required by Gmail &amp; Yahoo; align your <code>From:</code> domain with your custom DKIM &amp; <code>Return-Path</code> bounce domain.</li>
+            <li><strong>SPF + 2048-bit DKIM + DMARC + BIMI:</strong> Required by Gmail &amp; Yahoo; enforce <code>p=quarantine</code>/<code>reject</code> and add <strong>BIMI + VMC</strong> so your verified brand logo &amp; blue checkmark appear next to <code>From:</code>.</li>
             <li><strong>One-Click Unsubscribe Header:</strong> Include RFC 8058 <code>List-Unsubscribe-Post: List-Unsubscribe=One-Click</code> on all marketing/digest mail.</li>
             <li><strong>Keep Spam Complaints &lt; 0.1%:</strong> Under 1 complaint per 1,000 emails in Google Postmaster Tools (never exceed <code>0.3%</code>).</li>
             <li><strong>Warm New IPs/Domains Slowly:</strong> Ramp volume over 2–4 weeks starting with active recent openers.</li>
@@ -749,11 +749,16 @@
       const badges = [
         '<span class="badge tone-primary">0 HTML5 tags</span>',
         '<span class="badge">Table · 600px</span>',
-        '<span class="badge badge-outline">Plain-Text MIME</span>'
+        '<span class="badge badge-outline">Plain-Text MIME</span>',
+        '<span class="badge badge-outline">Dark-Mode Meta</span>'
       ];
+      if (item.gmailMicrodata) badges.push('<span class="badge badge-outline">Gmail Actions</span>');
       if (item.dir === 'rtl') badges.push('<span class="badge badge-outline">dir="rtl"</span>');
       if (item.outlookVml) badges.push('<span class="badge badge-outline">Outlook VML</span>');
       if (item.responsiveStack) badges.push('<span class="badge badge-outline">Mobile stacking</span>');
+      if (Array.isArray(item.variables) && item.variables.length) {
+        badges.push(`<span class="badge badge-outline">${item.variables.length} Merge Tags</span>`);
+      }
       els.modalBadges.innerHTML = badges.join('');
 
       if (Array.isArray(item.sections) && item.sections.length) {

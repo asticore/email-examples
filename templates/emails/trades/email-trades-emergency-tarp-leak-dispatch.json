@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-emergency-tarp-leak-dispatch",
+    "kind": "email",
+    "category": "trades",
+    "title": "Emergency Roof Leak Crew Dispatched (Arriving Within 90m)",
+    "subject": "Emergency Roof Leak Crew Dispatched (Arriving Within 90m)",
+    "preheader": "Storm-damage rapid response card with emergency hotline.",
+    "description": "90-MIN DISPATCH: Storm-damage rapid response card with emergency hotline.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-emergency-tarp-leak-dispatch"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

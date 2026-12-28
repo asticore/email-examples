@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-late-checkout-2pm-granted",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Good News: Complimentary 2:00 PM Late Checkout Approved for #408!",
+    "subject": "Good News: Complimentary 2:00 PM Late Checkout Approved for #408!",
+    "preheader": "Member perk confirmation letting guests enjoy a slow Sunday morning.",
+    "description": "CHECKOUT 14:00: Member perk confirmation letting guests enjoy a slow Sunday morning.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-late-checkout-2pm-granted"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

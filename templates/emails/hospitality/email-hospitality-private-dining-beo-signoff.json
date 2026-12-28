@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-private-dining-beo-signoff",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Private Dining Banquet Event Order (#BEO-402 · 28 Guests)",
+    "subject": "Private Dining Banquet Event Order (#BEO-402 · 28 Guests)",
+    "preheader": "Final headcount, AV mic check, and single-check settlement summary.",
+    "description": "FINAL BEO: Final headcount, AV mic check, and single-check settlement summary.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-private-dining-beo-signoff"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

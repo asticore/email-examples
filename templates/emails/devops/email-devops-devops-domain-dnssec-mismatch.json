@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-domain-dnssec-mismatch",
+    "kind": "email",
+    "category": "devops",
+    "title": "[DNS Health] DS Record Mismatch Spotted on `staging.northstar.io`",
+    "subject": "[DNS Health] DS Record Mismatch Spotted on `staging.northstar.io`",
+    "preheader": "Preventative DNS monitor catching broken DNSSEC key rotation.",
+    "description": "DNSSEC WARN: Preventative DNS monitor catching broken DNSSEC key rotation.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-domain-dnssec-mismatch"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-giving-tuesday-2x",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "GivingTuesday: 100% Matched Donations All 24 Hours",
+    "subject": "GivingTuesday: 100% Matched Donations All 24 Hours",
+    "preheader": "Every $25 gift becomes $50 for rural school water taps.",
+    "description": "GIVING TUESDAY: Every $25 gift becomes $50 for rural school water taps.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-giving-tuesday-2x"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-supplement-30day-reorder",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Day 25 Magnesium Glycinate Check: Auto-Ship Processes Friday",
+    "subject": "Day 25 Magnesium Glycinate Check: Auto-Ship Processes Friday",
+    "preheader": "Zero artificial fillers — third-party heavy-metal COA linked inside.",
+    "description": "COA TESTED ✓: Zero artificial fillers — third-party heavy-metal COA linked inside.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-supplement-30day-reorder"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

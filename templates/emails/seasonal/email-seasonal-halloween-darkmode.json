@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-halloween-darkmode",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "Zero-Spook Dark-Mode Theme Pack & Night Owl Sale",
+    "subject": "Zero-Spook Dark-Mode Theme Pack & Night Owl Sale",
+    "preheader": "Playful October dark-UI showcase — no cheesy skull clipart.",
+    "description": "OCTOBER EDITION: Playful October dark-UI showcase — no cheesy skull clipart.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-halloween-darkmode"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

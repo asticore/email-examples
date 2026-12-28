@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-db-connection-pool-95",
+    "kind": "email",
+    "category": "devops",
+    "title": "[PgBouncer] Active Client Connections Hit 95% (380 / 400 Max)",
+    "subject": "[PgBouncer] Active Client Connections Hit 95% (380 / 400 Max)",
+    "preheader": "Idle-in-transaction queries holding 64 slots > 10 minutes.",
+    "description": "POOL 95% FULL: Idle-in-transaction queries holding 64 slots > 10 minutes.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-db-connection-pool-95"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

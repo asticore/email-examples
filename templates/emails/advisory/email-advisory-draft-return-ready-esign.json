@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-draft-return-ready-esign",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Draft 2025 Tax Return Ready — Review & Sign Form 8879",
+    "subject": "Draft 2025 Tax Return Ready — Review & Sign Form 8879",
+    "preheader": "Clear summary comparing refund/owed amount and 15-min CPA call link.",
+    "description": "READY TO E-FILE: Clear summary comparing refund/owed amount and 15-min CPA call link.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-draft-return-ready-esign"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

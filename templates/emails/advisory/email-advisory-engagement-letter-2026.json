@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-engagement-letter-2026",
+    "kind": "email",
+    "category": "advisory",
+    "title": "2026 Annual Tax & Advisory Engagement Letter (eSign)",
+    "subject": "2026 Annual Tax & Advisory Engagement Letter (eSign)",
+    "preheader": "Clear fixed-fee scope covering S-Corp 1120-S, 1040 & quarterly calls.",
+    "description": "FIXED-FEE SCOPE: Clear fixed-fee scope covering S-Corp 1120-S, 1040 & quarterly calls.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-engagement-letter-2026"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

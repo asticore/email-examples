@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-pilates-private-assessment",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Your 1-on-1 Posture & Mobility Assessment Summary",
+    "subject": "Your 1-on-1 Posture & Mobility Assessment Summary",
+    "preheader": "Personal trainer takeaway sheet sharing 3 daily thoracic openers.",
+    "description": "CUSTOM PLAN: Personal trainer takeaway sheet sharing 3 daily thoracic openers.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-pilates-private-assessment"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

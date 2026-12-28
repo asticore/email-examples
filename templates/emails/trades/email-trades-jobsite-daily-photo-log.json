@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-jobsite-daily-photo-log",
+    "kind": "email",
+    "category": "trades",
+    "title": "Day 4 Jobsite Progress Log: Rough-In Passed City Inspect!",
+    "subject": "Day 4 Jobsite Progress Log: Rough-In Passed City Inspect!",
+    "preheader": "Daily builder photo recap keeping remodeling clients informed remotely.",
+    "description": "INSPECT PASSED ✓: Daily builder photo recap keeping remodeling clients informed remotely.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-jobsite-daily-photo-log"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

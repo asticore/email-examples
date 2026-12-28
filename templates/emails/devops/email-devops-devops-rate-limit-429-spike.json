@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-rate-limit-429-spike",
+    "kind": "email",
+    "category": "devops",
+    "title": "[API Gateway] Tenant `org_acme` Hit 429 Rate Limit 12,400× This Hour",
+    "subject": "[API Gateway] Tenant `org_acme` Hit 429 Rate Limit 12,400× This Hour",
+    "preheader": "Integration loop guard protected cluster — notify tenant dev lead?",
+    "description": "LOOP GUARD ✓: Integration loop guard protected cluster — notify tenant dev lead?",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-rate-limit-429-spike"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-mothers-day-shipping",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "Mother’s Day Guaranteed Express Arrival Cutoff",
+    "subject": "Mother’s Day Guaranteed Express Arrival Cutoff",
+    "preheader": "Order by May 6 at 2 PM ET for Saturday morning delivery.",
+    "description": "MAY 10 CUTOFF: Order by May 6 at 2 PM ET for Saturday morning delivery.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-mothers-day-shipping"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

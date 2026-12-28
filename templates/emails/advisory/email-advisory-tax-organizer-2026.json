@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-tax-organizer-2026",
+    "kind": "email",
+    "category": "advisory",
+    "title": "2026 Tax Organizer Open — Upload W-2s & 1099s Securely",
+    "subject": "2026 Tax Organizer Open — Upload W-2s & 1099s Securely",
+    "preheader": "Encrypted CPA portal checklist replacing risky email PDF attachments.",
+    "description": "TAX SEASON 2026: Encrypted CPA portal checklist replacing risky email PDF attachments.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-tax-organizer-2026"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

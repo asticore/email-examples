@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-ci-build-failed-diff",
+    "kind": "email",
+    "category": "devops",
+    "title": "[CI Failed] `main` Commit 9a4f81c — 2 Integration Tests Failed",
+    "subject": "[CI Failed] `main` Commit 9a4f81c — 2 Integration Tests Failed",
+    "preheader": "Fast diff table showing exact failing test and 1-click log jump.",
+    "description": "BUILD #4910 FAIL: Fast diff table showing exact failing test and 1-click log jump.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-ci-build-failed-diff"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

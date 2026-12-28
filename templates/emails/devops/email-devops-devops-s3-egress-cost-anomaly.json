@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-s3-egress-cost-anomaly",
+    "kind": "email",
+    "category": "devops",
+    "title": "[FinOps Anomaly] S3 Egress Jumped +340% Today ($412 vs $95 Daily Avg)",
+    "subject": "[FinOps Anomaly] S3 Egress Jumped +340% Today ($412 vs $95 Daily Avg)",
+    "preheader": "Early billing guardrail catching public asset hotlinking.",
+    "description": "+340% EGRESS: Early billing guardrail catching public asset hotlinking.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-s3-egress-cost-anomaly"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

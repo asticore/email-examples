@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-earth-day-impact",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "Earth Day 2026 Repair-First & Carbon Ledger",
+    "subject": "Earth Day 2026 Repair-First & Carbon Ledger",
+    "preheader": "3,400 garments repaired free instead of landfilled.",
+    "description": "APRIL 22 REPORT: 3,400 garments repaired free instead of landfilled.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-earth-day-impact"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

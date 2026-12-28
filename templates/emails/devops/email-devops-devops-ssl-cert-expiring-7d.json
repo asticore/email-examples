@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-ssl-cert-expiring-7d",
+    "kind": "email",
+    "category": "devops",
+    "title": "[ALERT] TLS Certificate for api.northstar.io Expires in 7 Days!",
+    "subject": "[ALERT] TLS Certificate for api.northstar.io Expires in 7 Days!",
+    "preheader": "Automated ACME renewal failed DNS-01 check — fix TXT record now.",
+    "description": "EXPIRES IN 7D: Automated ACME renewal failed DNS-01 check — fix TXT record now.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-ssl-cert-expiring-7d"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

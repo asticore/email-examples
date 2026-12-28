@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-cron-missed-heartbeat",
+    "kind": "email",
+    "category": "devops",
+    "title": "[Dead-Man’s Switch] Nightly Billing Cron Missed 02:00 UTC Ping",
+    "subject": "[Dead-Man’s Switch] Nightly Billing Cron Missed 02:00 UTC Ping",
+    "preheader": "Heartbeat monitor alerted 15 mins after expected job completion.",
+    "description": "MISSED 02:00 UTC: Heartbeat monitor alerted 15 mins after expected job completion.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-cron-missed-heartbeat"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

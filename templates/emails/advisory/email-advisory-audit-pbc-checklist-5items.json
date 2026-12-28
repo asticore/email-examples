@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-audit-pbc-checklist-5items",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Financial Audit Prep: 5 PBC Items Remaining in Data Room",
+    "subject": "Financial Audit Prep: 5 PBC Items Remaining in Data Room",
+    "preheader": "Clean audit-committee tracker keeping external CPA fieldwork on schedule.",
+    "description": "5 ITEMS LEFT: Clean audit-committee tracker keeping external CPA fieldwork on schedule.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-audit-pbc-checklist-5items"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

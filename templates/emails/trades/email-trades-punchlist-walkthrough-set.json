@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-punchlist-walkthrough-set",
+    "kind": "email",
+    "category": "trades",
+    "title": "Final Punchlist Walkthrough Scheduled (Fri 10:00 AM)",
+    "subject": "Final Punchlist Walkthrough Scheduled (Fri 10:00 AM)",
+    "preheader": "Pre-completion checklist inviting homeowner blue-tape review.",
+    "description": "WALKTHROUGH: Pre-completion checklist inviting homeowner blue-tape review.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-punchlist-walkthrough-set"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

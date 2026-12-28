@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-aromatherapy-sleep-ritual",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Evening Wind-Down: 10-Minute Magnesium & Cedarwood Ritual",
+    "subject": "Evening Wind-Down: 10-Minute Magnesium & Cedarwood Ritual",
+    "preheader": "Wellness journal essay + bath soak pairing for deeper REM recovery.",
+    "description": "SLEEP RITUAL: Wellness journal essay + bath soak pairing for deeper REM recovery.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-aromatherapy-sleep-ritual"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

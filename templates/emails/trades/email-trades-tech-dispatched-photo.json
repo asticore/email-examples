@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-tech-dispatched-photo",
+    "kind": "email",
+    "category": "trades",
+    "title": "Plumber Marcus V. En Route — ETA 24 Mins (Lic #WA-9941)",
+    "subject": "Plumber Marcus V. En Route — ETA 24 Mins (Lic #WA-9941)",
+    "preheader": "Doorstep trust card sharing licensed technician photo and van #.",
+    "description": "ETA 24 MINS: Doorstep trust card sharing licensed technician photo and van #.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-tech-dispatched-photo"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

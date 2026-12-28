@@ -1425,6 +1425,292 @@
       "htmlFile": "items/logistics-wholesale-credit-line-bar.html"
     },
     {
+      "slug": "wellness-prenatal-safe-ingredients",
+      "kind": "section",
+      "title": "100% Pregnancy & Nursing Safe Routine Verified by Dermatologist",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-prenatal-safe-ingredients.json",
+      "htmlFile": "items/wellness-prenatal-safe-ingredients.html"
+    },
+    {
+      "slug": "wellness-lash-brow-6week-touchup",
+      "kind": "section",
+      "title": "6-Week Brow Lamination Refresh Window Open Next Tuesday",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-lash-brow-6week-touchup.json",
+      "htmlFile": "items/wellness-lash-brow-6week-touchup.html"
+    },
+    {
+      "slug": "wellness-retreat-packing-list-7d",
+      "kind": "section",
+      "title": "7 Days Until Ojai Wellness Retreat: Linen Layers & Zero Laptops!",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-retreat-packing-list-7d.json",
+      "htmlFile": "items/wellness-retreat-packing-list-7d.html"
+    },
+    {
+      "slug": "wellness-cryo-contrast-recovery",
+      "kind": "section",
+      "title": "Booked: 3-Min Whole-Body Cryo + Normatec Compression Boots",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-cryo-contrast-recovery.json",
+      "htmlFile": "items/wellness-cryo-contrast-recovery.html"
+    },
+    {
+      "slug": "wellness-supplement-30day-reorder",
+      "kind": "section",
+      "title": "Day 25 Magnesium Glycinate Check: Auto-Ship Processes Friday",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-supplement-30day-reorder.json",
+      "htmlFile": "items/wellness-supplement-30day-reorder.html"
+    },
+    {
+      "slug": "wellness-aromatherapy-sleep-ritual",
+      "kind": "section",
+      "title": "Evening Wind-Down: 10-Minute Magnesium & Cedarwood Ritual",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-aromatherapy-sleep-ritual.json",
+      "htmlFile": "items/wellness-aromatherapy-sleep-ritual.html"
+    },
+    {
+      "slug": "wellness-hair-gloss-color-maintain",
+      "kind": "section",
+      "title": "Keep Copper Gloss Vibrant for 8 Weeks (3 Wash Habits)",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-hair-gloss-color-maintain.json",
+      "htmlFile": "items/wellness-hair-gloss-color-maintain.html"
+    },
+    {
+      "slug": "wellness-massage-membership-credit",
+      "kind": "section",
+      "title": "Monthly Massage Credit Ready! Book Your 75-Min Session Before Jun 30",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-massage-membership-credit.json",
+      "htmlFile": "items/wellness-massage-membership-credit.html"
+    },
+    {
+      "slug": "wellness-medspa-post-treatment-care",
+      "kind": "section",
+      "title": "Post-Facial 48h Aftercare: Skip Retinoids & Hot Yoga Tonight",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-medspa-post-treatment-care.json",
+      "htmlFile": "items/wellness-medspa-post-treatment-care.html"
+    },
+    {
+      "slug": "wellness-infrared-sauna-hydration",
+      "kind": "section",
+      "title": "Pre-Session Note: Hydrate 16oz Electrolytes Ahead of 4 PM Sauna",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-infrared-sauna-hydration.json",
+      "htmlFile": "items/wellness-infrared-sauna-hydration.html"
+    },
+    {
+      "slug": "wellness-clean-beauty-empty-recycle",
+      "kind": "section",
+      "title": "Send Back 5 Empty Glass Jars → Earn a Free Lip Balm ($22 Value)!",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-clean-beauty-empty-recycle.json",
+      "htmlFile": "items/wellness-clean-beauty-empty-recycle.html"
+    },
+    {
+      "slug": "wellness-esthetician-seasonal-swap",
+      "kind": "section",
+      "title": "Summer Swap: Trade Heavy Winter Balm for Lightweight Gel-Cream",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-esthetician-seasonal-swap.json",
+      "htmlFile": "items/wellness-esthetician-seasonal-swap.html"
+    },
+    {
+      "slug": "wellness-breathwork-sunday-live",
+      "kind": "section",
+      "title": "Sunday 9 AM Live Guided Breathwork + Sound Bath (Free Member Link)",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-breathwork-sunday-live.json",
+      "htmlFile": "items/wellness-breathwork-sunday-live.html"
+    },
+    {
+      "slug": "wellness-refill-glass-pouch-save",
+      "kind": "section",
+      "title": "Time to Refill Your Glass Serum Bottle? Save 20% + Zero Plastic",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-refill-glass-pouch-save.json",
+      "htmlFile": "items/wellness-refill-glass-pouch-save.html"
+    },
+    {
+      "slug": "wellness-spf-summer-uv-reminder",
+      "kind": "section",
+      "title": "UV Index Hits 8 Today — Time for Fresh Mineral SPF 40?",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-spf-summer-uv-reminder.json",
+      "htmlFile": "items/wellness-spf-summer-uv-reminder.html"
+    },
+    {
+      "slug": "wellness-acne-barrier-week4-check",
+      "kind": "section",
+      "title": "Week 4 Check-In: Purging Should Calm Down This Week — Hang Tight!",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-acne-barrier-week4-check.json",
+      "htmlFile": "items/wellness-acne-barrier-week4-check.html"
+    },
+    {
+      "slug": "wellness-pilates-private-assessment",
+      "kind": "section",
+      "title": "Your 1-on-1 Posture & Mobility Assessment Summary",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-pilates-private-assessment.json",
+      "htmlFile": "items/wellness-pilates-private-assessment.html"
+    },
+    {
+      "slug": "wellness-eyewear-pd-frame-trial",
+      "kind": "section",
+      "title": "Your 5 Home Try-On Frames Shipped! Try All 5 Free for 7 Days",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-eyewear-pd-frame-trial.json",
+      "htmlFile": "items/wellness-eyewear-pd-frame-trial.html"
+    },
+    {
+      "slug": "wellness-skin-quiz-routine-results",
+      "kind": "section",
+      "title": "Your Custom AM / PM Barrier-Repair Routine Results",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-skin-quiz-routine-results.json",
+      "htmlFile": "items/wellness-skin-quiz-routine-results.html"
+    },
+    {
+      "slug": "wellness-perfume-discovery-voucher",
+      "kind": "section",
+      "title": "Your Discovery Set Included a $35 Credit Toward Any 50ml Bottle!",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-perfume-discovery-voucher.json",
+      "htmlFile": "items/wellness-perfume-discovery-voucher.html"
+    },
+    {
+      "slug": "wellness-shade-match-guarantees",
+      "kind": "section",
+      "title": "Your Shade Match: Neutral Sand (#04) — Free Swap Guarantee!",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-shade-match-guarantees.json",
+      "htmlFile": "items/wellness-shade-match-guarantees.html"
+    },
+    {
+      "slug": "wellness-mens-grooming-shave-kit",
+      "kind": "section",
+      "title": "Zero Razor-Burn Routine: Warm Towel + Single-Blade Safety Razor",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "wellness",
+        "vertical"
+      ],
+      "file": "items/wellness-mens-grooming-shave-kit.json",
+      "htmlFile": "items/wellness-mens-grooming-shave-kit.html"
+    },
+    {
       "slug": "careers-equity-vesting-cliff-note",
       "kind": "section",
       "title": " quarterly RSU / option vesting confirmation",
@@ -3191,6 +3477,292 @@
       "htmlFile": "items/education-weekly-syllabus-modules.html"
     },
     {
+      "slug": "advisory-engagement-letter-2026",
+      "kind": "section",
+      "title": "2026 Annual Tax & Advisory Engagement Letter (eSign)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-engagement-letter-2026.json",
+      "htmlFile": "items/advisory-engagement-letter-2026.html"
+    },
+    {
+      "slug": "advisory-backdoor-roth-conversion-guide",
+      "kind": "section",
+      "title": "2026 Backdoor Roth IRA Checklist (Watch Pro-Rata Rule!)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-backdoor-roth-conversion-guide.json",
+      "htmlFile": "items/advisory-backdoor-roth-conversion-guide.html"
+    },
+    {
+      "slug": "advisory-tax-organizer-2026",
+      "kind": "section",
+      "title": "2026 Tax Organizer Open — Upload W-2s & 1099s Securely",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-tax-organizer-2026.json",
+      "htmlFile": "items/advisory-tax-organizer-2026.html"
+    },
+    {
+      "slug": "advisory-estate-trust-funding-check",
+      "kind": "section",
+      "title": "Annual Revocable Trust Check: Are New Accounts Titled in Trust?",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-estate-trust-funding-check.json",
+      "htmlFile": "items/advisory-estate-trust-funding-check.html"
+    },
+    {
+      "slug": "advisory-scorp-reasonable-comp",
+      "kind": "section",
+      "title": "Annual S-Corp Officer Compensation & Payroll Review",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-scorp-reasonable-comp.json",
+      "htmlFile": "items/advisory-scorp-reasonable-comp.html"
+    },
+    {
+      "slug": "advisory-monthly-pnl-books-closed",
+      "kind": "section",
+      "title": "April Books Closed! Net Profit +$28,400 (P&L & Cashflow Inside)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-monthly-pnl-books-closed.json",
+      "htmlFile": "items/advisory-monthly-pnl-books-closed.html"
+    },
+    {
+      "slug": "advisory-extension-4868-filed-oct15",
+      "kind": "section",
+      "title": "Confirmed: IRS Form 4868 Automatic Extension Filed (New Due Oct 15)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-extension-4868-filed-oct15.json",
+      "htmlFile": "items/advisory-extension-4868-filed-oct15.html"
+    },
+    {
+      "slug": "advisory-boi-fincen-update-reminder",
+      "kind": "section",
+      "title": "Corporate Governance Update: Officer Address Change Logged",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-boi-fincen-update-reminder.json",
+      "htmlFile": "items/advisory-boi-fincen-update-reminder.html"
+    },
+    {
+      "slug": "advisory-draft-return-ready-esign",
+      "kind": "section",
+      "title": "Draft 2025 Tax Return Ready — Review & Sign Form 8879",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-draft-return-ready-esign.json",
+      "htmlFile": "items/advisory-draft-return-ready-esign.html"
+    },
+    {
+      "slug": "advisory-audit-pbc-checklist-5items",
+      "kind": "section",
+      "title": "Financial Audit Prep: 5 PBC Items Remaining in Data Room",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-audit-pbc-checklist-5items.json",
+      "htmlFile": "items/advisory-audit-pbc-checklist-5items.html"
+    },
+    {
+      "slug": "advisory-fbar-foreign-bank-threshold",
+      "kind": "section",
+      "title": "Foreign Account Check: Aggregate > $10k Requires FinCEN 114 (FBAR)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-fbar-foreign-bank-threshold.json",
+      "htmlFile": "items/advisory-fbar-foreign-bank-threshold.html"
+    },
+    {
+      "slug": "advisory-retainer-trust-ledger",
+      "kind": "section",
+      "title": "Monthly IOLTA Client Trust Retainer Statement ($3,840 Bal)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-retainer-trust-ledger.json",
+      "htmlFile": "items/advisory-retainer-trust-ledger.html"
+    },
+    {
+      "slug": "advisory-sales-tax-nexus-threshold",
+      "kind": "section",
+      "title": "Multi-State Sales Tax Watch: Texas Crossed $480k ($500k Nexus)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-sales-tax-nexus-threshold.json",
+      "htmlFile": "items/advisory-sales-tax-nexus-threshold.html"
+    },
+    {
+      "slug": "advisory-quarterly-1040es-due",
+      "kind": "section",
+      "title": "Q2 Estimated Tax Payment Due June 15 ($4,200 Federal)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-quarterly-1040es-due.json",
+      "htmlFile": "items/advisory-quarterly-1040es-due.html"
+    },
+    {
+      "slug": "advisory-r-and-d-tax-credit-study",
+      "kind": "section",
+      "title": "R&D Tax Credit Study Completed: $84,200 Payroll Offset!",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-r-and-d-tax-credit-study.json",
+      "htmlFile": "items/advisory-r-and-d-tax-credit-study.html"
+    },
+    {
+      "slug": "advisory-delaware-franchise-tax-due",
+      "kind": "section",
+      "title": "Reminder: Delaware Franchise Tax Due March 1 (Use Assumed Par!)",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-delaware-franchise-tax-due.json",
+      "htmlFile": "items/advisory-delaware-franchise-tax-due.html"
+    },
+    {
+      "slug": "advisory-qsbs-1202-attestation",
+      "kind": "section",
+      "title": "Section 1202 QSBS Eligibility Memo Archived for Your Equity",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-qsbs-1202-attestation.json",
+      "htmlFile": "items/advisory-qsbs-1202-attestation.html"
+    },
+    {
+      "slug": "advisory-client-portal-2fa-reminder",
+      "kind": "section",
+      "title": "Security Reminder: Use Encrypted CPA Portal Instead of Email Attachments",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-client-portal-2fa-reminder.json",
+      "htmlFile": "items/advisory-client-portal-2fa-reminder.html"
+    },
+    {
+      "slug": "advisory-83b-election-30day-clock",
+      "kind": "section",
+      "title": "URGENT 30-DAY CLOCK: Mail Signed 83(b) Election by Certified Mail!",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-83b-election-30day-clock.json",
+      "htmlFile": "items/advisory-83b-election-30day-clock.html"
+    },
+    {
+      "slug": "advisory-trademark-office-action",
+      "kind": "section",
+      "title": "USPTO Trademark Update: Registration #7,412,908 Published!",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-trademark-office-action.json",
+      "htmlFile": "items/advisory-trademark-office-action.html"
+    },
+    {
+      "slug": "advisory-payroll-w2-ready-jan",
+      "kind": "section",
+      "title": "Year-End Payroll Complete: Employee W-2s & 1099-NECs Filed!",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-payroll-w2-ready-jan.json",
+      "htmlFile": "items/advisory-payroll-w2-ready-jan.html"
+    },
+    {
+      "slug": "advisory-charity-daf-bunching-calc",
+      "kind": "section",
+      "title": "Year-End Tax Strategy: Bunch 3 Years of Giving Into a DAF",
+      "category": "CPA, Tax & Legal Advisory",
+      "tags": [
+        "advisory",
+        "advisory",
+        "vertical"
+      ],
+      "file": "items/advisory-charity-daf-bunching-calc.json",
+      "htmlFile": "items/advisory-charity-daf-bunching-calc.html"
+    },
+    {
       "slug": "cta-chrome-extension-install",
       "kind": "section",
       "title": "1-click Chrome & Arc browser extension CTA",
@@ -3440,6 +4012,292 @@
       ],
       "file": "items/cta-referral-give25-get25.json",
       "htmlFile": "items/cta-referral-give25-get25.html"
+    },
+    {
+      "slug": "devops-devops-ssl-cert-expiring-7d",
+      "kind": "section",
+      "title": "[ALERT] TLS Certificate for api.northstar.io Expires in 7 Days!",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-ssl-cert-expiring-7d.json",
+      "htmlFile": "items/devops-devops-ssl-cert-expiring-7d.html"
+    },
+    {
+      "slug": "devops-devops-rate-limit-429-spike",
+      "kind": "section",
+      "title": "[API Gateway] Tenant `org_acme` Hit 429 Rate Limit 12,400× This Hour",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-rate-limit-429-spike.json",
+      "htmlFile": "items/devops-devops-rate-limit-429-spike.html"
+    },
+    {
+      "slug": "devops-devops-npm-cve-dependabot",
+      "kind": "section",
+      "title": "[AppSec] Critical Prototype Pollution CVE Fixed in `fast-xml` v4.4.1",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-npm-cve-dependabot.json",
+      "htmlFile": "items/devops-devops-npm-cve-dependabot.html"
+    },
+    {
+      "slug": "devops-devops-docker-image-slimmed",
+      "kind": "section",
+      "title": "[Build Win] Multi-Stage Alpine Build Cut Container Image 840 MB → 42 MB",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-docker-image-slimmed.json",
+      "htmlFile": "items/devops-devops-docker-image-slimmed.html"
+    },
+    {
+      "slug": "devops-devops-redis-eviction-warning",
+      "kind": "section",
+      "title": "[Cache Warn] Redis Cluster Memory Hit 88% — `allkeys-lru` Evicting Keys",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-redis-eviction-warning.json",
+      "htmlFile": "items/devops-devops-redis-eviction-warning.html"
+    },
+    {
+      "slug": "devops-devops-canary-deploy-promoted",
+      "kind": "section",
+      "title": "[Canary 100%] Release v3.8.4 Promoted After 0 Error-Budget Burn",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-canary-deploy-promoted.json",
+      "htmlFile": "items/devops-devops-canary-deploy-promoted.html"
+    },
+    {
+      "slug": "devops-devops-ci-build-failed-diff",
+      "kind": "section",
+      "title": "[CI Failed] `main` Commit 9a4f81c — 2 Integration Tests Failed",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-ci-build-failed-diff.json",
+      "htmlFile": "items/devops-devops-ci-build-failed-diff.html"
+    },
+    {
+      "slug": "devops-devops-webhook-circuit-open",
+      "kind": "section",
+      "title": "[Circuit Open] Endpoint `hooks.partner.io` Tripped 50% Error Guard",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-webhook-circuit-open.json",
+      "htmlFile": "items/devops-devops-webhook-circuit-open.html"
+    },
+    {
+      "slug": "devops-devops-github-secret-leaked",
+      "kind": "section",
+      "title": "[CRITICAL] AWS Access Key Detected in Commit `a1b2c3d` — Revoke Now!",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-github-secret-leaked.json",
+      "htmlFile": "items/devops-devops-github-secret-leaked.html"
+    },
+    {
+      "slug": "devops-devops-cron-missed-heartbeat",
+      "kind": "section",
+      "title": "[Dead-Man’s Switch] Nightly Billing Cron Missed 02:00 UTC Ping",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-cron-missed-heartbeat.json",
+      "htmlFile": "items/devops-devops-cron-missed-heartbeat.html"
+    },
+    {
+      "slug": "devops-devops-domain-dnssec-mismatch",
+      "kind": "section",
+      "title": "[DNS Health] DS Record Mismatch Spotted on `staging.northstar.io`",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-domain-dnssec-mismatch.json",
+      "htmlFile": "items/devops-devops-domain-dnssec-mismatch.html"
+    },
+    {
+      "slug": "devops-devops-backup-restore-drill-ok",
+      "kind": "section",
+      "title": "[DR Drill Passed] Restored 1.4 TB Production Snapshot & Verified Checksums",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-backup-restore-drill-ok.json",
+      "htmlFile": "items/devops-devops-backup-restore-drill-ok.html"
+    },
+    {
+      "slug": "devops-devops-ddos-mitigated-edge",
+      "kind": "section",
+      "title": "[Edge Shield] Absorbed 1.4M req/s L7 Flood With 0ms Origin Impact",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-ddos-mitigated-edge.json",
+      "htmlFile": "items/devops-devops-ddos-mitigated-edge.html"
+    },
+    {
+      "slug": "devops-devops-s3-egress-cost-anomaly",
+      "kind": "section",
+      "title": "[FinOps Anomaly] S3 Egress Jumped +340% Today ($412 vs $95 Daily Avg)",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-s3-egress-cost-anomaly.json",
+      "htmlFile": "items/devops-devops-s3-egress-cost-anomaly.html"
+    },
+    {
+      "slug": "devops-devops-terraform-drift-detected",
+      "kind": "section",
+      "title": "[IaC Drift] Production Security Group Modified Outside Terraform!",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-terraform-drift-detected.json",
+      "htmlFile": "items/devops-devops-terraform-drift-detected.html"
+    },
+    {
+      "slug": "devops-devops-k8s-oomkill-pod",
+      "kind": "section",
+      "title": "[K8s Prod] Pod `worker-pdf-7d9f` OOMKilled 4× in Last Hour (Exit 137)",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-k8s-oomkill-pod.json",
+      "htmlFile": "items/devops-devops-k8s-oomkill-pod.html"
+    },
+    {
+      "slug": "devops-devops-db-connection-pool-95",
+      "kind": "section",
+      "title": "[PgBouncer] Active Client Connections Hit 95% (380 / 400 Max)",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-db-connection-pool-95.json",
+      "htmlFile": "items/devops-devops-db-connection-pool-95.html"
+    },
+    {
+      "slug": "devops-devops-pg-replication-lag",
+      "kind": "section",
+      "title": "[Replica Lag] EU-West Read Replica Lagging 14.2 Seconds Behind Primary",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-pg-replication-lag.json",
+      "htmlFile": "items/devops-devops-pg-replication-lag.html"
+    },
+    {
+      "slug": "devops-devops-deadletter-queue-alert",
+      "kind": "section",
+      "title": "[SQS DLQ] 18 Failed Payment Webhooks Landed in `billing-dlq`",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-deadletter-queue-alert.json",
+      "htmlFile": "items/devops-devops-deadletter-queue-alert.html"
+    },
+    {
+      "slug": "devops-devops-postmortem-action-due",
+      "kind": "section",
+      "title": "[SRE Hygiene] 2 Action Items From #INC-204 Due This Friday",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-postmortem-action-due.json",
+      "htmlFile": "items/devops-devops-postmortem-action-due.html"
+    },
+    {
+      "slug": "devops-devops-synthetic-probe-ap-south",
+      "kind": "section",
+      "title": "[Synthetic Check] Mumbai Probe Timed Out Twice (Other 17 Regions Green)",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-synthetic-probe-ap-south.json",
+      "htmlFile": "items/devops-devops-synthetic-probe-ap-south.html"
+    },
+    {
+      "slug": "devops-devops-disk-90pct-pg-primary",
+      "kind": "section",
+      "title": "[WARN] Postgres Primary `/var/lib/postgresql` Reached 90% (1.8 / 2.0 TB)",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "devops",
+        "vertical"
+      ],
+      "file": "items/devops-devops-disk-90pct-pg-primary.json",
+      "htmlFile": "items/devops-devops-disk-90pct-pg-primary.html"
     },
     {
       "slug": "divider-also-in-this-issue",
@@ -10826,6 +11684,292 @@
       "htmlFile": "items/referral-unclaimed-credit-reminder.html"
     },
     {
+      "slug": "hospitality-ski-chalet-boot-warmers",
+      "kind": "section",
+      "title": "Chalet Ready! Heated Boot Dryers On & Lift Passes on Kitchen Island",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-ski-chalet-boot-warmers.json",
+      "htmlFile": "items/hospitality-ski-chalet-boot-warmers.html"
+    },
+    {
+      "slug": "hospitality-valet-request-car-10m",
+      "kind": "section",
+      "title": "Checking Out Soon? Tap 10 Mins Ahead & We’ll Pull Your SUV Up!",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-valet-request-car-10m.json",
+      "htmlFile": "items/hospitality-valet-request-car-10m.html"
+    },
+    {
+      "slug": "hospitality-glamping-stargazing-guide",
+      "kind": "section",
+      "title": "Clear Skies Tonight! Telescope & Wool Blankets Set on North Meadow",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-glamping-stargazing-guide.json",
+      "htmlFile": "items/hospitality-glamping-stargazing-guide.html"
+    },
+    {
+      "slug": "hospitality-banquet-av-tech-check",
+      "kind": "section",
+      "title": "Conference Ballroom AV Check Confirmed (Dual 4K + 3 Lav Mics)",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-banquet-av-tech-check.json",
+      "htmlFile": "items/hospitality-banquet-av-tech-check.html"
+    },
+    {
+      "slug": "hospitality-lost-and-found-charger",
+      "kind": "section",
+      "title": "Did You Leave an Apple USB-C MagSafe Charger in Suite #408?",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-lost-and-found-charger.json",
+      "htmlFile": "items/hospitality-lost-and-found-charger.html"
+    },
+    {
+      "slug": "hospitality-corporate-retreat-rooming-list",
+      "kind": "section",
+      "title": "Final Retreat Rooming List & Dietary Matrix Confirmed (38 Guests)",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-corporate-retreat-rooming-list.json",
+      "htmlFile": "items/hospitality-corporate-retreat-rooming-list.html"
+    },
+    {
+      "slug": "hospitality-late-checkout-2pm-granted",
+      "kind": "section",
+      "title": "Good News: Complimentary 2:00 PM Late Checkout Approved for #408!",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-late-checkout-2pm-granted.json",
+      "htmlFile": "items/hospitality-late-checkout-2pm-granted.html"
+    },
+    {
+      "slug": "hospitality-chef-table-cancelled-alert",
+      "kind": "section",
+      "title": "Last-Minute Cancellation: 2 Counter Seats Opened Tonight at 8:00 PM!",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-chef-table-cancelled-alert.json",
+      "htmlFile": "items/hospitality-chef-table-cancelled-alert.html"
+    },
+    {
+      "slug": "hospitality-spa-cabana-reserved",
+      "kind": "section",
+      "title": "Poolside Cabana #04 Reserved Tomorrow (10 AM–5 PM · Chilled Fruit)",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-spa-cabana-reserved.json",
+      "htmlFile": "items/hospitality-spa-cabana-reserved.html"
+    },
+    {
+      "slug": "hospitality-ryokan-kaiseki-arrival",
+      "kind": "section",
+      "title": "Pre-Arrival Note: Private Cedar Onsen Reserved at 17:00 & Dinner 18:30",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-ryokan-kaiseki-arrival.json",
+      "htmlFile": "items/hospitality-ryokan-kaiseki-arrival.html"
+    },
+    {
+      "slug": "hospitality-private-dining-beo-signoff",
+      "kind": "section",
+      "title": "Private Dining Banquet Event Order (#BEO-402 · 28 Guests)",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-private-dining-beo-signoff.json",
+      "htmlFile": "items/hospitality-private-dining-beo-signoff.html"
+    },
+    {
+      "slug": "hospitality-dining-allergy-passport-saved",
+      "kind": "section",
+      "title": "Saved Your Peanut & Shellfish Profile Across All 4 Resort Kitchens",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-dining-allergy-passport-saved.json",
+      "htmlFile": "items/hospitality-dining-allergy-passport-saved.html"
+    },
+    {
+      "slug": "hospitality-airport-lounge-shower-suite",
+      "kind": "section",
+      "title": "Shower Suite #02 Ready at Gate G — Fresh Towels & Aesop Inside",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-airport-lounge-shower-suite.json",
+      "htmlFile": "items/hospitality-airport-lounge-shower-suite.html"
+    },
+    {
+      "slug": "hospitality-housekeeping-eco-optin",
+      "kind": "section",
+      "title": "Skip Mid-Stay Linen Refresh → Earn $15 Breakfast Bar Credit Daily!",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-housekeeping-eco-optin.json",
+      "htmlFile": "items/hospitality-housekeeping-eco-optin.html"
+    },
+    {
+      "slug": "hospitality-post-stay-thankyou-recipe",
+      "kind": "section",
+      "title": "Thank You for Staying! Here Is Chef Marco’s Hazelnut Tart Recipe",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-post-stay-thankyou-recipe.json",
+      "htmlFile": "items/hospitality-post-stay-thankyou-recipe.html"
+    },
+    {
+      "slug": "hospitality-resort-daily-activity-sheet",
+      "kind": "section",
+      "title": "Today at Coastline Lodge: Sunrise Kayak, Tidepool Walk & Firepit",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-resort-daily-activity-sheet.json",
+      "htmlFile": "items/hospitality-resort-daily-activity-sheet.html"
+    },
+    {
+      "slug": "hospitality-tasting-menu-wine-preview",
+      "kind": "section",
+      "title": "Tomorrow Night’s 7-Course Spring Tasting Menu & Cellar Pairing",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-tasting-menu-wine-preview.json",
+      "htmlFile": "items/hospitality-tasting-menu-wine-preview.html"
+    },
+    {
+      "slug": "hospitality-cruise-shore-excursion-dock",
+      "kind": "section",
+      "title": "Tomorrow’s Fjord Kayak Excursion: Meet Pier Ramp B at 08:45 AM",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-cruise-shore-excursion-dock.json",
+      "htmlFile": "items/hospitality-cruise-shore-excursion-dock.html"
+    },
+    {
+      "slug": "hospitality-group-wedding-roomblock",
+      "kind": "section",
+      "title": "Wedding Room Block Update: 14 of 20 Rooms Booked (Cutoff Sep 1)",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-group-wedding-roomblock.json",
+      "htmlFile": "items/hospitality-group-wedding-roomblock.html"
+    },
+    {
+      "slug": "hospitality-loyalty-free-night-award",
+      "kind": "section",
+      "title": "You Earned a Free Weekend Night Certificate (Valid Any Property!)",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-loyalty-free-night-award.json",
+      "htmlFile": "items/hospitality-loyalty-free-night-award.html"
+    },
+    {
+      "slug": "hospitality-sommelier-wine-shipment",
+      "kind": "section",
+      "title": "Your Napa Tasting Flight + 3 Signed Bottles Shipped Temperature-Safe!",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-sommelier-wine-shipment.json",
+      "htmlFile": "items/hospitality-sommelier-wine-shipment.html"
+    },
+    {
+      "slug": "hospitality-resort-digital-room-key",
+      "kind": "section",
+      "title": "Your Suite #408 Is Ready Early! Tap to Unlock via Digital Key",
+      "category": "Resorts, Dining & Room Keys",
+      "tags": [
+        "hospitality",
+        "hospitality",
+        "vertical"
+      ],
+      "file": "items/hospitality-resort-digital-room-key.json",
+      "htmlFile": "items/hospitality-resort-digital-room-key.html"
+    },
+    {
       "slug": "rtl-arabic-otp-security-code",
       "kind": "section",
       "title": "Arabic RTL 6-digit verification code card",
@@ -11132,6 +12276,292 @@
       ],
       "file": "items/rtl-korean-security-new-device.json",
       "htmlFile": "items/rtl-korean-security-new-device.html"
+    },
+    {
+      "slug": "seasonal-autumn-equinox",
+      "kind": "section",
+      "title": "Autumn Equinox Field Coat & Waxed Canvas Drop",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-autumn-equinox.json",
+      "htmlFile": "items/seasonal-autumn-equinox.html"
+    },
+    {
+      "slug": "seasonal-back-to-school",
+      "kind": "section",
+      "title": "Back-to-Campus Student Pack (-25% .edu Verified)",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-back-to-school.json",
+      "htmlFile": "items/seasonal-back-to-school.html"
+    },
+    {
+      "slug": "seasonal-boxing-day-archive",
+      "kind": "section",
+      "title": "Boxing Day Archive Cleanout: Past-Season Samples -45%",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-boxing-day-archive.json",
+      "htmlFile": "items/seasonal-boxing-day-archive.html"
+    },
+    {
+      "slug": "seasonal-cyber-monday-saas",
+      "kind": "section",
+      "title": "Cyber Monday Software Pass: 2 Months Free + $100 Credits",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-cyber-monday-saas.json",
+      "htmlFile": "items/seasonal-cyber-monday-saas.html"
+    },
+    {
+      "slug": "seasonal-earth-day-impact",
+      "kind": "section",
+      "title": "Earth Day 2026 Repair-First & Carbon Ledger",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-earth-day-impact.json",
+      "htmlFile": "items/seasonal-earth-day-impact.html"
+    },
+    {
+      "slug": "seasonal-fathers-day-workshop",
+      "kind": "section",
+      "title": "Father’s Day Workshop: Cast-Iron, Leather & Espresso",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-fathers-day-workshop.json",
+      "htmlFile": "items/seasonal-fathers-day-workshop.html"
+    },
+    {
+      "slug": "seasonal-december-shipping-last",
+      "kind": "section",
+      "title": "Final Day for Guaranteed Dec 24 Express Delivery!",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-december-shipping-last.json",
+      "htmlFile": "items/seasonal-december-shipping-last.html"
+    },
+    {
+      "slug": "seasonal-nye-year-close",
+      "kind": "section",
+      "title": "Final Hours for 2026 Tax Receipts & Year-End Credits",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-nye-year-close.json",
+      "htmlFile": "items/seasonal-nye-year-close.html"
+    },
+    {
+      "slug": "seasonal-giving-tuesday-2x",
+      "kind": "section",
+      "title": "GivingTuesday: 100% Matched Donations All 24 Hours",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-giving-tuesday-2x.json",
+      "htmlFile": "items/seasonal-giving-tuesday-2x.html"
+    },
+    {
+      "slug": "seasonal-womens-day",
+      "kind": "section",
+      "title": "International Women Founders & Builders Spotlight",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-womens-day.json",
+      "htmlFile": "items/seasonal-womens-day.html"
+    },
+    {
+      "slug": "seasonal-eofy-june30-tax",
+      "kind": "section",
+      "title": "June 30 EOFY Tax-Deductible Hardware & Pro Upgrade",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-eofy-june30-tax.json",
+      "htmlFile": "items/seasonal-eofy-june30-tax.html"
+    },
+    {
+      "slug": "seasonal-memorial-weekend",
+      "kind": "section",
+      "title": "Long-Weekend Studio Sale: Flat 20% Off Travel Packs",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-memorial-weekend.json",
+      "htmlFile": "items/seasonal-memorial-weekend.html"
+    },
+    {
+      "slug": "seasonal-lunar-new-year",
+      "kind": "section",
+      "title": "Lunar New Year Crimson & Gold Limited Capsule",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-lunar-new-year.json",
+      "htmlFile": "items/seasonal-lunar-new-year.html"
+    },
+    {
+      "slug": "seasonal-mothers-day-shipping",
+      "kind": "section",
+      "title": "Mother’s Day Guaranteed Express Arrival Cutoff",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-mothers-day-shipping.json",
+      "htmlFile": "items/seasonal-mothers-day-shipping.html"
+    },
+    {
+      "slug": "seasonal-newyear-goals",
+      "kind": "section",
+      "title": "New Year Fresh Start Workspace & Habit Kit",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-newyear-goals.json",
+      "htmlFile": "items/seasonal-newyear-goals.html"
+    },
+    {
+      "slug": "seasonal-black-friday-calm",
+      "kind": "section",
+      "title": "One Honest Black Friday Offer: 25% Off + Free Repair",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-black-friday-calm.json",
+      "htmlFile": "items/seasonal-black-friday-calm.html"
+    },
+    {
+      "slug": "seasonal-veterans-community",
+      "kind": "section",
+      "title": "Service Member & First Responder 25% Appreciation",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-veterans-community.json",
+      "htmlFile": "items/seasonal-veterans-community.html"
+    },
+    {
+      "slug": "seasonal-small-biz-saturday",
+      "kind": "section",
+      "title": "Small Business Saturday: Meet Our 4 Family Mills",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-small-biz-saturday.json",
+      "htmlFile": "items/seasonal-small-biz-saturday.html"
+    },
+    {
+      "slug": "seasonal-summer-solstice",
+      "kind": "section",
+      "title": "Summer Solstice Lightweight Merino & Linen Edit",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-summer-solstice.json",
+      "htmlFile": "items/seasonal-summer-solstice.html"
+    },
+    {
+      "slug": "seasonal-valentines-thoughtful",
+      "kind": "section",
+      "title": "Thoughtful Objects & Handwritten Note Guarantee",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-valentines-thoughtful.json",
+      "htmlFile": "items/seasonal-valentines-thoughtful.html"
+    },
+    {
+      "slug": "seasonal-early-bf-vip",
+      "kind": "section",
+      "title": "VIP Early Access: Our Once-a-Year 25% Sale Opens Early",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-early-bf-vip.json",
+      "htmlFile": "items/seasonal-early-bf-vip.html"
+    },
+    {
+      "slug": "seasonal-halloween-darkmode",
+      "kind": "section",
+      "title": "Zero-Spook Dark-Mode Theme Pack & Night Owl Sale",
+      "category": "Seasonal & 12-Month Calendar",
+      "tags": [
+        "seasonal",
+        "seasonal",
+        "vertical"
+      ],
+      "file": "items/seasonal-halloween-darkmode.json",
+      "htmlFile": "items/seasonal-halloween-darkmode.html"
     },
     {
       "slug": "security-account-deletion-scheduled",
@@ -13282,6 +14712,292 @@
       "htmlFile": "items/testimonial-star-review-card.html"
     },
     {
+      "slug": "trades-warranty-1year-callback",
+      "kind": "section",
+      "title": "11-Month Builder Warranty Check-In (Before 1-Yr Expires!)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-warranty-1year-callback.json",
+      "htmlFile": "items/trades-warranty-1year-callback.html"
+    },
+    {
+      "slug": "trades-electrical-panel-200a-done",
+      "kind": "section",
+      "title": "200A Main Panel Upgrade Energized & Labeled (#EL-8812)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-electrical-panel-200a-done.json",
+      "htmlFile": "items/trades-electrical-panel-200a-done.html"
+    },
+    {
+      "slug": "trades-quote-good-better-best",
+      "kind": "section",
+      "title": "3-Tier Good / Better / Best Heat-Pump Quote",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-quote-good-better-best.json",
+      "htmlFile": "items/trades-quote-good-better-best.html"
+    },
+    {
+      "slug": "trades-deposit-50pct-schedule",
+      "kind": "section",
+      "title": "50% Material Deposit Paid — Crew Start Date Locked (Jun 08)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-deposit-50pct-schedule.json",
+      "htmlFile": "items/trades-deposit-50pct-schedule.html"
+    },
+    {
+      "slug": "trades-cabinet-millwork-shopdraw",
+      "kind": "section",
+      "title": "Approve Custom White-Oak Kitchen Shop Drawings (48h)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-cabinet-millwork-shopdraw.json",
+      "htmlFile": "items/trades-cabinet-millwork-shopdraw.html"
+    },
+    {
+      "slug": "trades-appliance-hookup-spec-sheet",
+      "kind": "section",
+      "title": "Builder Spec Check: Confirm 240V Range vs Gas Stub Location",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-appliance-hookup-spec-sheet.json",
+      "htmlFile": "items/trades-appliance-hookup-spec-sheet.html"
+    },
+    {
+      "slug": "trades-change-order-approved",
+      "kind": "section",
+      "title": "Change Order #CO-03 Approved (+$1,450 Cedar Upgrade)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-change-order-approved.json",
+      "htmlFile": "items/trades-change-order-approved.html"
+    },
+    {
+      "slug": "trades-foundation-pour-cured",
+      "kind": "section",
+      "title": "Concrete Slab Poured & Cured cleanly (4,000 PSI Mix)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-foundation-pour-cured.json",
+      "htmlFile": "items/trades-foundation-pour-cured.html"
+    },
+    {
+      "slug": "trades-jobsite-daily-photo-log",
+      "kind": "section",
+      "title": "Day 4 Jobsite Progress Log: Rough-In Passed City Inspect!",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-jobsite-daily-photo-log.json",
+      "htmlFile": "items/trades-jobsite-daily-photo-log.html"
+    },
+    {
+      "slug": "trades-emergency-tarp-leak-dispatch",
+      "kind": "section",
+      "title": "Emergency Roof Leak Crew Dispatched (Arriving Within 90m)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-emergency-tarp-leak-dispatch.json",
+      "htmlFile": "items/trades-emergency-tarp-leak-dispatch.html"
+    },
+    {
+      "slug": "trades-punchlist-walkthrough-set",
+      "kind": "section",
+      "title": "Final Punchlist Walkthrough Scheduled (Fri 10:00 AM)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-punchlist-walkthrough-set.json",
+      "htmlFile": "items/trades-punchlist-walkthrough-set.html"
+    },
+    {
+      "slug": "trades-seasonal-winterize-spigots",
+      "kind": "section",
+      "title": "Freeze Alert: Book 20-Min Sprinkler Blowout & Hose-Bib Caps",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-seasonal-winterize-spigots.json",
+      "htmlFile": "items/trades-seasonal-winterize-spigots.html"
+    },
+    {
+      "slug": "trades-subcontractor-schedule-week",
+      "kind": "section",
+      "title": "Next Week’s On-Site Trade Schedule (Drywall & Tile)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-subcontractor-schedule-week.json",
+      "htmlFile": "items/trades-subcontractor-schedule-week.html"
+    },
+    {
+      "slug": "trades-tech-dispatched-photo",
+      "kind": "section",
+      "title": "Plumber Marcus V. En Route — ETA 24 Mins (Lic #WA-9941)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-tech-dispatched-photo.json",
+      "htmlFile": "items/trades-tech-dispatched-photo.html"
+    },
+    {
+      "slug": "trades-flooring-acclimation-temp",
+      "kind": "section",
+      "title": "Reminder: Keep House 65°F–72°F While White Oak Acclimates",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-flooring-acclimation-temp.json",
+      "htmlFile": "items/trades-flooring-acclimation-temp.html"
+    },
+    {
+      "slug": "trades-drain-camera-scope-link",
+      "kind": "section",
+      "title": "Sewer Scope Video & Locate Map Ready (HD Link Inside)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-drain-camera-scope-link.json",
+      "htmlFile": "items/trades-drain-camera-scope-link.html"
+    },
+    {
+      "slug": "trades-solar-array-commissioned",
+      "kind": "section",
+      "title": "Solar + Battery Commissioned: Producing Clean kW Now!",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-solar-array-commissioned.json",
+      "htmlFile": "items/trades-solar-array-commissioned.html"
+    },
+    {
+      "slug": "trades-hvac-spring-ac-tuneup",
+      "kind": "section",
+      "title": "Spring AC & Heat-Pump Coil Clean Special ($119 Flat)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-hvac-spring-ac-tuneup.json",
+      "htmlFile": "items/trades-hvac-spring-ac-tuneup.html"
+    },
+    {
+      "slug": "trades-permit-drawings-stamped",
+      "kind": "section",
+      "title": "Structural Engineer Stamped Drawings Uploaded for City",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-permit-drawings-stamped.json",
+      "htmlFile": "items/trades-permit-drawings-stamped.html"
+    },
+    {
+      "slug": "trades-review-neighborhood-referral",
+      "kind": "section",
+      "title": "Thank You for Trusting Our Crew — Share With Neighbors ($150)",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-review-neighborhood-referral.json",
+      "htmlFile": "items/trades-review-neighborhood-referral.html"
+    },
+    {
+      "slug": "trades-unconditional-lien-waiver",
+      "kind": "section",
+      "title": "Unconditional Lien Waiver & Final Paid-in-Full Receipt",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-unconditional-lien-waiver.json",
+      "htmlFile": "items/trades-unconditional-lien-waiver.html"
+    },
+    {
+      "slug": "trades-roof-tearoff-weather-hold",
+      "kind": "section",
+      "title": "Weather Delay Safety Notice: Pausing Roof Tear-Off 24h",
+      "category": "Trades, Contractors & Quotes",
+      "tags": [
+        "trades",
+        "trades",
+        "vertical"
+      ],
+      "file": "items/trades-roof-tearoff-weather-hold.json",
+      "htmlFile": "items/trades-roof-tearoff-weather-hold.html"
+    },
+    {
       "slug": "travel-checkin-24h-open",
       "kind": "section",
       "title": "24-hour online check-in open alert",
@@ -14508,6 +16224,362 @@
       "htmlFile": "items/media-livestream-youtube-remind.html"
     },
     {
+      "slug": "adv-three-vendor-matrix",
+      "kind": "section",
+      "title": "3-vendor feature comparison checkmark matrix",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-three-vendor-matrix.json",
+      "htmlFile": "items/adv-three-vendor-matrix.html"
+    },
+    {
+      "slug": "adv-product-pin-callouts",
+      "kind": "section",
+      "title": "Annotated 4-point hardware product callout table",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-product-pin-callouts.json",
+      "htmlFile": "items/adv-product-pin-callouts.html"
+    },
+    {
+      "slug": "adv-before-after-table-split",
+      "kind": "section",
+      "title": "Before vs After architectural comparison split",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-before-after-table-split.json",
+      "htmlFile": "items/adv-before-after-table-split.html"
+    },
+    {
+      "slug": "adv-bimi-verified-sender-card",
+      "kind": "section",
+      "title": "BIMI & VMC verified inbox sender explainer block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-bimi-verified-sender-card.json",
+      "htmlFile": "items/adv-bimi-verified-sender-card.html"
+    },
+    {
+      "slug": "adv-merge-legal-footer",
+      "kind": "section",
+      "title": "CMS Merge-Tag CAN-SPAM footer ({{unsubscribe_url}})",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "merge-tags",
+        "cms-variables",
+        "dynamic"
+      ],
+      "file": "items/adv-merge-legal-footer.json",
+      "htmlFile": "items/adv-merge-legal-footer.html"
+    },
+    {
+      "slug": "adv-merge-cart-recovery",
+      "kind": "section",
+      "title": "CMS Merge-Tag cart recovery ({{cart.itemCount}})",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "merge-tags",
+        "cms-variables",
+        "dynamic"
+      ],
+      "file": "items/adv-merge-cart-recovery.json",
+      "htmlFile": "items/adv-merge-cart-recovery.html"
+    },
+    {
+      "slug": "adv-merge-order-receipt",
+      "kind": "section",
+      "title": "CMS Merge-Tag order receipt ({{order.number}})",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "merge-tags",
+        "cms-variables",
+        "dynamic"
+      ],
+      "file": "items/adv-merge-order-receipt.json",
+      "htmlFile": "items/adv-merge-order-receipt.html"
+    },
+    {
+      "slug": "adv-merge-security-otp",
+      "kind": "section",
+      "title": "CMS Merge-Tag OTP code ({{auth.otpCode}})",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "merge-tags",
+        "cms-variables",
+        "dynamic"
+      ],
+      "file": "items/adv-merge-security-otp.json",
+      "htmlFile": "items/adv-merge-security-otp.html"
+    },
+    {
+      "slug": "adv-merge-trial-countdown",
+      "kind": "section",
+      "title": "CMS Merge-Tag trial expiry ({{trial.daysLeft}})",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "merge-tags",
+        "cms-variables",
+        "dynamic"
+      ],
+      "file": "items/adv-merge-trial-countdown.json",
+      "htmlFile": "items/adv-merge-trial-countdown.html"
+    },
+    {
+      "slug": "adv-merge-welcome-user",
+      "kind": "section",
+      "title": "CMS Merge-Tag welcome block ({{user.firstName}})",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "merge-tags",
+        "cms-variables",
+        "dynamic"
+      ],
+      "file": "items/adv-merge-welcome-user.json",
+      "htmlFile": "items/adv-merge-welcome-user.html"
+    },
+    {
+      "slug": "adv-dark-mode-dual-logo-hint",
+      "kind": "section",
+      "title": "Dark-mode safe surface2 contrast badge strip",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-dark-mode-dual-logo-hint.json",
+      "htmlFile": "items/adv-dark-mode-dual-logo-hint.html"
+    },
+    {
+      "slug": "adv-gmail-action-event",
+      "kind": "section",
+      "title": "Gmail EventReservation RSVP quick-action block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "gmail-actions",
+        "schema-org",
+        "microdata"
+      ],
+      "file": "items/adv-gmail-action-event.json",
+      "htmlFile": "items/adv-gmail-action-event.html"
+    },
+    {
+      "slug": "adv-gmail-action-flight",
+      "kind": "section",
+      "title": "Gmail FlightReservation check-in quick-action block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "gmail-actions",
+        "schema-org",
+        "microdata"
+      ],
+      "file": "items/adv-gmail-action-flight.json",
+      "htmlFile": "items/adv-gmail-action-flight.html"
+    },
+    {
+      "slug": "adv-gmail-action-order",
+      "kind": "section",
+      "title": "Gmail Order confirmation summary microdata block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "gmail-actions",
+        "schema-org",
+        "microdata"
+      ],
+      "file": "items/adv-gmail-action-order.json",
+      "htmlFile": "items/adv-gmail-action-order.html"
+    },
+    {
+      "slug": "adv-gmail-action-parcel",
+      "kind": "section",
+      "title": "Gmail ParcelDelivery quick-action microdata block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "gmail-actions",
+        "schema-org",
+        "microdata"
+      ],
+      "file": "items/adv-gmail-action-parcel.json",
+      "htmlFile": "items/adv-gmail-action-parcel.html"
+    },
+    {
+      "slug": "adv-plain-text-mime-preview-note",
+      "kind": "section",
+      "title": "Multipart/alternative plain-text parity notice",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-plain-text-mime-preview-note.json",
+      "htmlFile": "items/adv-plain-text-mime-preview-note.html"
+    },
+    {
+      "slug": "adv-vml-bg-hero-atelier",
+      "kind": "section",
+      "title": "Outlook VML background-image boutique atelier hero",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "vml-background",
+        "outlook",
+        "hero"
+      ],
+      "file": "items/adv-vml-bg-hero-atelier.json",
+      "htmlFile": "items/adv-vml-bg-hero-atelier.html"
+    },
+    {
+      "slug": "adv-vml-bg-hero-event",
+      "kind": "section",
+      "title": "Outlook VML background-image conference keynote hero",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "vml-background",
+        "outlook",
+        "hero"
+      ],
+      "file": "items/adv-vml-bg-hero-event.json",
+      "htmlFile": "items/adv-vml-bg-hero-event.html"
+    },
+    {
+      "slug": "adv-vml-bg-hero-launch",
+      "kind": "section",
+      "title": "Outlook VML background-image product launch hero",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "vml-background",
+        "outlook",
+        "hero"
+      ],
+      "file": "items/adv-vml-bg-hero-launch.json",
+      "htmlFile": "items/adv-vml-bg-hero-launch.html"
+    },
+    {
+      "slug": "adv-vml-bg-hero-saas",
+      "kind": "section",
+      "title": "Outlook VML background-image SaaS release hero",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "vml-background",
+        "outlook",
+        "hero"
+      ],
+      "file": "items/adv-vml-bg-hero-saas.json",
+      "htmlFile": "items/adv-vml-bg-hero-saas.html"
+    },
+    {
+      "slug": "adv-css-accordion-faq-3",
+      "kind": "section",
+      "title": "Pure-CSS collapsible security & SOC 2 Q&A block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "accordion",
+        "pure-css",
+        "interactive"
+      ],
+      "file": "items/adv-css-accordion-faq-3.json",
+      "htmlFile": "items/adv-css-accordion-faq-3.html"
+    },
+    {
+      "slug": "adv-css-accordion-faq-4",
+      "kind": "section",
+      "title": "Pure-CSS expandable pricing & billing terms drawer",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "accordion",
+        "pure-css",
+        "interactive"
+      ],
+      "file": "items/adv-css-accordion-faq-4.json",
+      "htmlFile": "items/adv-css-accordion-faq-4.html"
+    },
+    {
+      "slug": "adv-css-accordion-faq-2",
+      "kind": "section",
+      "title": "Pure-CSS expandable shipping & customs FAQ table",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "accordion",
+        "pure-css",
+        "interactive"
+      ],
+      "file": "items/adv-css-accordion-faq-2.json",
+      "htmlFile": "items/adv-css-accordion-faq-2.html"
+    },
+    {
+      "slug": "adv-css-accordion-faq-1",
+      "kind": "section",
+      "title": "Pure-CSS interactive FAQ accordion (Apple Mail/iOS)",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "accordion",
+        "pure-css",
+        "interactive"
+      ],
+      "file": "items/adv-css-accordion-faq-1.json",
+      "htmlFile": "items/adv-css-accordion-faq-1.html"
+    },
+    {
+      "slug": "adv-qr-pay-invoice-block",
+      "kind": "section",
+      "title": "QR-to-Pay B2B invoice settlement block",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-qr-pay-invoice-block.json",
+      "htmlFile": "items/adv-qr-pay-invoice-block.html"
+    },
+    {
+      "slug": "adv-amp-fallback-static-form",
+      "kind": "section",
+      "title": "Static HTML fallback for interactive feedback card",
+      "category": "VML Bg, Gmail Actions & Accordions",
+      "tags": [
+        "advanced",
+        "technical",
+        "email-engineering"
+      ],
+      "file": "items/adv-amp-fallback-static-form.json",
+      "htmlFile": "items/adv-amp-fallback-static-form.html"
+    },
+    {
       "slug": "invitations-family-reunion-cabins",
       "kind": "section",
       "title": "2026 Lake Chelan Family Reunion — Cabin & Potluck Roster",
@@ -15649,6 +17721,306 @@
       "htmlFile": "items/email-fin-fx-target-order-filled.html"
     },
     {
+      "slug": "email-wellness-prenatal-safe-ingredients",
+      "kind": "email",
+      "title": "100% Pregnancy & Nursing Safe Routine Verified by Dermatologist",
+      "subject": "100% Pregnancy & Nursing Safe Routine Verified by Dermatologist",
+      "preheader": "Clean formula audit confirming zero retinoids, hydroquinone, or essential oils.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-prenatal-safe-ingredients.json",
+      "htmlFile": "items/email-wellness-prenatal-safe-ingredients.html"
+    },
+    {
+      "slug": "email-wellness-lash-brow-6week-touchup",
+      "kind": "email",
+      "title": "6-Week Brow Lamination Refresh Window Open Next Tuesday",
+      "subject": "6-Week Brow Lamination Refresh Window Open Next Tuesday",
+      "preheader": "Gentle keratin conditioning maintenance card.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-lash-brow-6week-touchup.json",
+      "htmlFile": "items/email-wellness-lash-brow-6week-touchup.html"
+    },
+    {
+      "slug": "email-wellness-cryo-contrast-recovery",
+      "kind": "email",
+      "title": "Booked: 3-Min Whole-Body Cryo + Normatec Compression Boots",
+      "subject": "Booked: 3-Min Whole-Body Cryo + Normatec Compression Boots",
+      "preheader": "Wear dry socks & shorts — robes and slippers provided.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-cryo-contrast-recovery.json",
+      "htmlFile": "items/email-wellness-cryo-contrast-recovery.html"
+    },
+    {
+      "slug": "email-wellness-supplement-30day-reorder",
+      "kind": "email",
+      "title": "Day 25 Magnesium Glycinate Check: Auto-Ship Processes Friday",
+      "subject": "Day 25 Magnesium Glycinate Check: Auto-Ship Processes Friday",
+      "preheader": "Zero artificial fillers — third-party heavy-metal COA linked inside.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-supplement-30day-reorder.json",
+      "htmlFile": "items/email-wellness-supplement-30day-reorder.html"
+    },
+    {
+      "slug": "email-wellness-aromatherapy-sleep-ritual",
+      "kind": "email",
+      "title": "Evening Wind-Down: 10-Minute Magnesium & Cedarwood Ritual",
+      "subject": "Evening Wind-Down: 10-Minute Magnesium & Cedarwood Ritual",
+      "preheader": "Wellness journal essay + bath soak pairing for deeper REM recovery.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-aromatherapy-sleep-ritual.json",
+      "htmlFile": "items/email-wellness-aromatherapy-sleep-ritual.html"
+    },
+    {
+      "slug": "email-wellness-hair-gloss-color-maintain",
+      "kind": "email",
+      "title": "Keep Copper Gloss Vibrant for 8 Weeks (3 Wash Habits)",
+      "subject": "Keep Copper Gloss Vibrant for 8 Weeks (3 Wash Habits)",
+      "preheader": "Post-salon colorist care guide recommending sulfate-free cool rinses.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-hair-gloss-color-maintain.json",
+      "htmlFile": "items/email-wellness-hair-gloss-color-maintain.html"
+    },
+    {
+      "slug": "email-wellness-massage-membership-credit",
+      "kind": "email",
+      "title": "Monthly Massage Credit Ready! Book Your 75-Min Session Before Jun 30",
+      "subject": "Monthly Massage Credit Ready! Book Your 75-Min Session Before Jun 30",
+      "preheader": "Unused credits roll over 6 months — giftable to a partner too!",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-massage-membership-credit.json",
+      "htmlFile": "items/email-wellness-massage-membership-credit.html"
+    },
+    {
+      "slug": "email-wellness-medspa-post-treatment-care",
+      "kind": "email",
+      "title": "Post-Facial 48h Aftercare: Skip Retinoids & Hot Yoga Tonight",
+      "subject": "Post-Facial 48h Aftercare: Skip Retinoids & Hot Yoga Tonight",
+      "preheader": "Compassionate esthetician follow-up ensuring calm, glowing recovery.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-medspa-post-treatment-care.json",
+      "htmlFile": "items/email-wellness-medspa-post-treatment-care.html"
+    },
+    {
+      "slug": "email-wellness-infrared-sauna-hydration",
+      "kind": "email",
+      "title": "Pre-Session Note: Hydrate 16oz Electrolytes Ahead of 4 PM Sauna",
+      "subject": "Pre-Session Note: Hydrate 16oz Electrolytes Ahead of 4 PM Sauna",
+      "preheader": "Wellness studio prep card optimizing sweat and cardiovascular recovery.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-infrared-sauna-hydration.json",
+      "htmlFile": "items/email-wellness-infrared-sauna-hydration.html"
+    },
+    {
+      "slug": "email-wellness-clean-beauty-empty-recycle",
+      "kind": "email",
+      "title": "Send Back 5 Empty Glass Jars → Earn a Free Lip Balm ($22 Value)!",
+      "subject": "Send Back 5 Empty Glass Jars → Earn a Free Lip Balm ($22 Value)!",
+      "preheader": "Closed-loop Terracycle / glass sanitization program.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-clean-beauty-empty-recycle.json",
+      "htmlFile": "items/email-wellness-clean-beauty-empty-recycle.html"
+    },
+    {
+      "slug": "email-wellness-esthetician-seasonal-swap",
+      "kind": "email",
+      "title": "Summer Swap: Trade Heavy Winter Balm for Lightweight Gel-Cream",
+      "subject": "Summer Swap: Trade Heavy Winter Balm for Lightweight Gel-Cream",
+      "preheader": "Seasonal skincare adjustment guide as humidity climbs.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-esthetician-seasonal-swap.json",
+      "htmlFile": "items/email-wellness-esthetician-seasonal-swap.html"
+    },
+    {
+      "slug": "email-wellness-breathwork-sunday-live",
+      "kind": "email",
+      "title": "Sunday 9 AM Live Guided Breathwork + Sound Bath (Free Member Link)",
+      "subject": "Sunday 9 AM Live Guided Breathwork + Sound Bath (Free Member Link)",
+      "preheader": "45-minute calming nervous-system reset from your living room.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-breathwork-sunday-live.json",
+      "htmlFile": "items/email-wellness-breathwork-sunday-live.html"
+    },
+    {
+      "slug": "email-wellness-refill-glass-pouch-save",
+      "kind": "email",
+      "title": "Time to Refill Your Glass Serum Bottle? Save 20% + Zero Plastic",
+      "subject": "Time to Refill Your Glass Serum Bottle? Save 20% + Zero Plastic",
+      "preheader": "Compostable refill pouch replenishment saving 82% packaging weight.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-refill-glass-pouch-save.json",
+      "htmlFile": "items/email-wellness-refill-glass-pouch-save.html"
+    },
+    {
+      "slug": "email-wellness-spf-summer-uv-reminder",
+      "kind": "email",
+      "title": "UV Index Hits 8 Today — Time for Fresh Mineral SPF 40?",
+      "subject": "UV Index Hits 8 Today — Time for Fresh Mineral SPF 40?",
+      "preheader": "Sunscreen filters degrade after 18 months — batch expiration check.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-spf-summer-uv-reminder.json",
+      "htmlFile": "items/email-wellness-spf-summer-uv-reminder.html"
+    },
+    {
+      "slug": "email-wellness-acne-barrier-week4-check",
+      "kind": "email",
+      "title": "Week 4 Check-In: Purging Should Calm Down This Week — Hang Tight!",
+      "subject": "Week 4 Check-In: Purging Should Calm Down This Week — Hang Tight!",
+      "preheader": "Dermatology prescription follow-up reassuring patients at Week 4.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-acne-barrier-week4-check.json",
+      "htmlFile": "items/email-wellness-acne-barrier-week4-check.html"
+    },
+    {
+      "slug": "email-wellness-pilates-private-assessment",
+      "kind": "email",
+      "title": "Your 1-on-1 Posture & Mobility Assessment Summary",
+      "subject": "Your 1-on-1 Posture & Mobility Assessment Summary",
+      "preheader": "Personal trainer takeaway sheet sharing 3 daily thoracic openers.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-pilates-private-assessment.json",
+      "htmlFile": "items/email-wellness-pilates-private-assessment.html"
+    },
+    {
+      "slug": "email-wellness-skin-quiz-routine-results",
+      "kind": "email",
+      "title": "Your Custom AM / PM Barrier-Repair Routine Results",
+      "subject": "Your Custom AM / PM Barrier-Repair Routine Results",
+      "preheader": "Personalized 3-step skincare regimen matched to dry, sensitive skin.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-skin-quiz-routine-results.json",
+      "htmlFile": "items/email-wellness-skin-quiz-routine-results.html"
+    },
+    {
+      "slug": "email-wellness-perfume-discovery-voucher",
+      "kind": "email",
+      "title": "Your Discovery Set Included a $35 Credit Toward Any 50ml Bottle!",
+      "subject": "Your Discovery Set Included a $35 Credit Toward Any 50ml Bottle!",
+      "preheader": "Reminder 14 days after sample-kit delivery to redeem $35 credit.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-perfume-discovery-voucher.json",
+      "htmlFile": "items/email-wellness-perfume-discovery-voucher.html"
+    },
+    {
+      "slug": "email-wellness-shade-match-guarantees",
+      "kind": "email",
+      "title": "Your Shade Match: Neutral Sand (#04) — Free Swap Guarantee!",
+      "subject": "Your Shade Match: Neutral Sand (#04) — Free Swap Guarantee!",
+      "preheader": "100% free shade exchange if daylight wrist test feels half-tone off.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-shade-match-guarantees.json",
+      "htmlFile": "items/email-wellness-shade-match-guarantees.html"
+    },
+    {
+      "slug": "email-wellness-mens-grooming-shave-kit",
+      "kind": "email",
+      "title": "Zero Razor-Burn Routine: Warm Towel + Single-Blade Safety Razor",
+      "subject": "Zero Razor-Burn Routine: Warm Towel + Single-Blade Safety Razor",
+      "preheader": "Starter shave club care guide eliminating ingrown hairs & plastic.",
+      "category": "Beauty, Skincare & Wellness",
+      "tags": [
+        "wellness",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-wellness-mens-grooming-shave-kit.json",
+      "htmlFile": "items/email-wellness-mens-grooming-shave-kit.html"
+    },
+    {
       "slug": "email-bk-waitlist-30min-claim",
       "kind": "email",
       "title": "A Prime Saturday Evening Table Just Freed Up!",
@@ -16321,6 +18693,306 @@
       "htmlFile": "items/email-comm-pr-approved-merge.html"
     },
     {
+      "slug": "email-trades-warranty-1year-callback",
+      "kind": "email",
+      "title": "11-Month Builder Warranty Check-In (Before 1-Yr Expires!)",
+      "subject": "11-Month Builder Warranty Check-In (Before 1-Yr Expires!)",
+      "preheader": "Proactive contractor check fixing nail pops or door settles free.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-warranty-1year-callback.json",
+      "htmlFile": "items/email-trades-warranty-1year-callback.html"
+    },
+    {
+      "slug": "email-trades-electrical-panel-200a-done",
+      "kind": "email",
+      "title": "200A Main Panel Upgrade Energized & Labeled (#EL-8812)",
+      "subject": "200A Main Panel Upgrade Energized & Labeled (#EL-8812)",
+      "preheader": "Finished breaker directory PDF + EV charger readiness confirmation.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-electrical-panel-200a-done.json",
+      "htmlFile": "items/email-trades-electrical-panel-200a-done.html"
+    },
+    {
+      "slug": "email-trades-quote-good-better-best",
+      "kind": "email",
+      "title": "3-Tier Good / Better / Best Heat-Pump Quote",
+      "subject": "3-Tier Good / Better / Best Heat-Pump Quote",
+      "preheader": "Clear homeowner estimate comparing Standard, Inverter & Cold-Climate models.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-quote-good-better-best.json",
+      "htmlFile": "items/email-trades-quote-good-better-best.html"
+    },
+    {
+      "slug": "email-trades-deposit-50pct-schedule",
+      "kind": "email",
+      "title": "50% Material Deposit Paid — Crew Start Date Locked (Jun 08)",
+      "subject": "50% Material Deposit Paid — Crew Start Date Locked (Jun 08)",
+      "preheader": "Project scheduling confirmation reserving custom cabinets & crew.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-deposit-50pct-schedule.json",
+      "htmlFile": "items/email-trades-deposit-50pct-schedule.html"
+    },
+    {
+      "slug": "email-trades-cabinet-millwork-shopdraw",
+      "kind": "email",
+      "title": "Approve Custom White-Oak Kitchen Shop Drawings (48h)",
+      "subject": "Approve Custom White-Oak Kitchen Shop Drawings (48h)",
+      "preheader": "Millwork sign-off before CNC cutting begins.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-cabinet-millwork-shopdraw.json",
+      "htmlFile": "items/email-trades-cabinet-millwork-shopdraw.html"
+    },
+    {
+      "slug": "email-trades-appliance-hookup-spec-sheet",
+      "kind": "email",
+      "title": "Builder Spec Check: Confirm 240V Range vs Gas Stub Location",
+      "subject": "Builder Spec Check: Confirm 240V Range vs Gas Stub Location",
+      "preheader": "Prevents costly late-stage rough-in rework before drywall hangs.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-appliance-hookup-spec-sheet.json",
+      "htmlFile": "items/email-trades-appliance-hookup-spec-sheet.html"
+    },
+    {
+      "slug": "email-trades-change-order-approved",
+      "kind": "email",
+      "title": "Change Order #CO-03 Approved (+$1,450 Cedar Upgrade)",
+      "subject": "Change Order #CO-03 Approved (+$1,450 Cedar Upgrade)",
+      "preheader": "Signed scope-adjustment record protecting both contractor and homeowner.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-change-order-approved.json",
+      "htmlFile": "items/email-trades-change-order-approved.html"
+    },
+    {
+      "slug": "email-trades-foundation-pour-cured",
+      "kind": "email",
+      "title": "Concrete Slab Poured & Cured cleanly (4,000 PSI Mix)",
+      "subject": "Concrete Slab Poured & Cured cleanly (4,000 PSI Mix)",
+      "preheader": "Structural milestone photo update showing clean anchor bolts.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-foundation-pour-cured.json",
+      "htmlFile": "items/email-trades-foundation-pour-cured.html"
+    },
+    {
+      "slug": "email-trades-jobsite-daily-photo-log",
+      "kind": "email",
+      "title": "Day 4 Jobsite Progress Log: Rough-In Passed City Inspect!",
+      "subject": "Day 4 Jobsite Progress Log: Rough-In Passed City Inspect!",
+      "preheader": "Daily builder photo recap keeping remodeling clients informed remotely.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-jobsite-daily-photo-log.json",
+      "htmlFile": "items/email-trades-jobsite-daily-photo-log.html"
+    },
+    {
+      "slug": "email-trades-emergency-tarp-leak-dispatch",
+      "kind": "email",
+      "title": "Emergency Roof Leak Crew Dispatched (Arriving Within 90m)",
+      "subject": "Emergency Roof Leak Crew Dispatched (Arriving Within 90m)",
+      "preheader": "Storm-damage rapid response card with emergency hotline.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-emergency-tarp-leak-dispatch.json",
+      "htmlFile": "items/email-trades-emergency-tarp-leak-dispatch.html"
+    },
+    {
+      "slug": "email-trades-punchlist-walkthrough-set",
+      "kind": "email",
+      "title": "Final Punchlist Walkthrough Scheduled (Fri 10:00 AM)",
+      "subject": "Final Punchlist Walkthrough Scheduled (Fri 10:00 AM)",
+      "preheader": "Pre-completion checklist inviting homeowner blue-tape review.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-punchlist-walkthrough-set.json",
+      "htmlFile": "items/email-trades-punchlist-walkthrough-set.html"
+    },
+    {
+      "slug": "email-trades-subcontractor-schedule-week",
+      "kind": "email",
+      "title": "Next Week’s On-Site Trade Schedule (Drywall & Tile)",
+      "subject": "Next Week’s On-Site Trade Schedule (Drywall & Tile)",
+      "preheader": "Clear Mon–Fri homeowner calendar showing who arrives and when.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-subcontractor-schedule-week.json",
+      "htmlFile": "items/email-trades-subcontractor-schedule-week.html"
+    },
+    {
+      "slug": "email-trades-tech-dispatched-photo",
+      "kind": "email",
+      "title": "Plumber Marcus V. En Route — ETA 24 Mins (Lic #WA-9941)",
+      "subject": "Plumber Marcus V. En Route — ETA 24 Mins (Lic #WA-9941)",
+      "preheader": "Doorstep trust card sharing licensed technician photo and van #.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-tech-dispatched-photo.json",
+      "htmlFile": "items/email-trades-tech-dispatched-photo.html"
+    },
+    {
+      "slug": "email-trades-flooring-acclimation-temp",
+      "kind": "email",
+      "title": "Reminder: Keep House 65°F–72°F While White Oak Acclimates",
+      "subject": "Reminder: Keep House 65°F–72°F While White Oak Acclimates",
+      "preheader": "Hardwood floor pre-install moisture instruction preventing cupping.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-flooring-acclimation-temp.json",
+      "htmlFile": "items/email-trades-flooring-acclimation-temp.html"
+    },
+    {
+      "slug": "email-trades-drain-camera-scope-link",
+      "kind": "email",
+      "title": "Sewer Scope Video & Locate Map Ready (HD Link Inside)",
+      "subject": "Sewer Scope Video & Locate Map Ready (HD Link Inside)",
+      "preheader": "Plumbing diagnostic summary with 1080p cleanout-to-city video.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-drain-camera-scope-link.json",
+      "htmlFile": "items/email-trades-drain-camera-scope-link.html"
+    },
+    {
+      "slug": "email-trades-solar-array-commissioned",
+      "kind": "email",
+      "title": "Solar + Battery Commissioned: Producing Clean kW Now!",
+      "subject": "Solar + Battery Commissioned: Producing Clean kW Now!",
+      "preheader": "Turnkey completion packet with monitoring app login & tax-credit docs.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-solar-array-commissioned.json",
+      "htmlFile": "items/email-trades-solar-array-commissioned.html"
+    },
+    {
+      "slug": "email-trades-hvac-spring-ac-tuneup",
+      "kind": "email",
+      "title": "Spring AC & Heat-Pump Coil Clean Special ($119 Flat)",
+      "subject": "Spring AC & Heat-Pump Coil Clean Special ($119 Flat)",
+      "preheader": "Preventive pre-summer tune-up checking refrigerant subcooling & drain.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-hvac-spring-ac-tuneup.json",
+      "htmlFile": "items/email-trades-hvac-spring-ac-tuneup.html"
+    },
+    {
+      "slug": "email-trades-permit-drawings-stamped",
+      "kind": "email",
+      "title": "Structural Engineer Stamped Drawings Uploaded for City",
+      "subject": "Structural Engineer Stamped Drawings Uploaded for City",
+      "preheader": "Architecture/build milestone notifying client of permit submittal.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-permit-drawings-stamped.json",
+      "htmlFile": "items/email-trades-permit-drawings-stamped.html"
+    },
+    {
+      "slug": "email-trades-unconditional-lien-waiver",
+      "kind": "email",
+      "title": "Unconditional Lien Waiver & Final Paid-in-Full Receipt",
+      "subject": "Unconditional Lien Waiver & Final Paid-in-Full Receipt",
+      "preheader": "Closing legal document confirming zero subcontractor liens on property.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-unconditional-lien-waiver.json",
+      "htmlFile": "items/email-trades-unconditional-lien-waiver.html"
+    },
+    {
+      "slug": "email-trades-roof-tearoff-weather-hold",
+      "kind": "email",
+      "title": "Weather Delay Safety Notice: Pausing Roof Tear-Off 24h",
+      "subject": "Weather Delay Safety Notice: Pausing Roof Tear-Off 24h",
+      "preheader": "Proactive rain-protection communication keeping attic 100% dry.",
+      "category": "Contractors, Trades & Quotes",
+      "tags": [
+        "trades",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-trades-roof-tearoff-weather-hold.json",
+      "htmlFile": "items/email-trades-roof-tearoff-weather-hold.html"
+    },
+    {
       "slug": "email-sig-support-csat-inline",
       "kind": "email",
       "title": "Capture Frictionless 1-Click Feedback Inside Every Agent Reply",
@@ -16571,6 +19243,606 @@
       ],
       "file": "items/email-sig-engineer-pgp-minimal.json",
       "htmlFile": "items/email-sig-engineer-pgp-minimal.html"
+    },
+    {
+      "slug": "email-advisory-engagement-letter-2026",
+      "kind": "email",
+      "title": "2026 Annual Tax & Advisory Engagement Letter (eSign)",
+      "subject": "2026 Annual Tax & Advisory Engagement Letter (eSign)",
+      "preheader": "Clear fixed-fee scope covering S-Corp 1120-S, 1040 & quarterly calls.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-engagement-letter-2026.json",
+      "htmlFile": "items/email-advisory-engagement-letter-2026.html"
+    },
+    {
+      "slug": "email-advisory-backdoor-roth-conversion-guide",
+      "kind": "email",
+      "title": "2026 Backdoor Roth IRA Checklist (Watch Pro-Rata Rule!)",
+      "subject": "2026 Backdoor Roth IRA Checklist (Watch Pro-Rata Rule!)",
+      "preheader": "Step-by-step wealth advisory guide before December 31.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-backdoor-roth-conversion-guide.json",
+      "htmlFile": "items/email-advisory-backdoor-roth-conversion-guide.html"
+    },
+    {
+      "slug": "email-advisory-tax-organizer-2026",
+      "kind": "email",
+      "title": "2026 Tax Organizer Open — Upload W-2s & 1099s Securely",
+      "subject": "2026 Tax Organizer Open — Upload W-2s & 1099s Securely",
+      "preheader": "Encrypted CPA portal checklist replacing risky email PDF attachments.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-tax-organizer-2026.json",
+      "htmlFile": "items/email-advisory-tax-organizer-2026.html"
+    },
+    {
+      "slug": "email-advisory-estate-trust-funding-check",
+      "kind": "email",
+      "title": "Annual Revocable Trust Check: Are New Accounts Titled in Trust?",
+      "subject": "Annual Revocable Trust Check: Are New Accounts Titled in Trust?",
+      "preheader": "Legal estate reminder ensuring new brokerage/home deeds align with trust.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-estate-trust-funding-check.json",
+      "htmlFile": "items/email-advisory-estate-trust-funding-check.html"
+    },
+    {
+      "slug": "email-advisory-scorp-reasonable-comp",
+      "kind": "email",
+      "title": "Annual S-Corp Officer Compensation & Payroll Review",
+      "subject": "Annual S-Corp Officer Compensation & Payroll Review",
+      "preheader": "Tax-planning check ensuring W-2 salary meets IRS reasonable standard.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-scorp-reasonable-comp.json",
+      "htmlFile": "items/email-advisory-scorp-reasonable-comp.html"
+    },
+    {
+      "slug": "email-advisory-monthly-pnl-books-closed",
+      "kind": "email",
+      "title": "April Books Closed! Net Profit +$28,400 (P&L & Cashflow Inside)",
+      "subject": "April Books Closed! Net Profit +$28,400 (P&L & Cashflow Inside)",
+      "preheader": "Fractional CFO monthly close summary highlighting runway and AR aging.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-monthly-pnl-books-closed.json",
+      "htmlFile": "items/email-advisory-monthly-pnl-books-closed.html"
+    },
+    {
+      "slug": "email-advisory-extension-4868-filed-oct15",
+      "kind": "email",
+      "title": "Confirmed: IRS Form 4868 Automatic Extension Filed (New Due Oct 15)",
+      "subject": "Confirmed: IRS Form 4868 Automatic Extension Filed (New Due Oct 15)",
+      "preheader": "Zero late-filing penalty — waiting cleanly on delayed K-1 forms.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-extension-4868-filed-oct15.json",
+      "htmlFile": "items/email-advisory-extension-4868-filed-oct15.html"
+    },
+    {
+      "slug": "email-advisory-boi-fincen-update-reminder",
+      "kind": "email",
+      "title": "Corporate Governance Update: Officer Address Change Logged",
+      "subject": "Corporate Governance Update: Officer Address Change Logged",
+      "preheader": "Minutes & state Statement of Information updated cleanly.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-boi-fincen-update-reminder.json",
+      "htmlFile": "items/email-advisory-boi-fincen-update-reminder.html"
+    },
+    {
+      "slug": "email-advisory-draft-return-ready-esign",
+      "kind": "email",
+      "title": "Draft 2025 Tax Return Ready — Review & Sign Form 8879",
+      "subject": "Draft 2025 Tax Return Ready — Review & Sign Form 8879",
+      "preheader": "Clear summary comparing refund/owed amount and 15-min CPA call link.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-draft-return-ready-esign.json",
+      "htmlFile": "items/email-advisory-draft-return-ready-esign.html"
+    },
+    {
+      "slug": "email-advisory-audit-pbc-checklist-5items",
+      "kind": "email",
+      "title": "Financial Audit Prep: 5 PBC Items Remaining in Data Room",
+      "subject": "Financial Audit Prep: 5 PBC Items Remaining in Data Room",
+      "preheader": "Clean audit-committee tracker keeping external CPA fieldwork on schedule.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-audit-pbc-checklist-5items.json",
+      "htmlFile": "items/email-advisory-audit-pbc-checklist-5items.html"
+    },
+    {
+      "slug": "email-advisory-fbar-foreign-bank-threshold",
+      "kind": "email",
+      "title": "Foreign Account Check: Aggregate > $10k Requires FinCEN 114 (FBAR)",
+      "subject": "Foreign Account Check: Aggregate > $10k Requires FinCEN 114 (FBAR)",
+      "preheader": "Crucial compliance check for expats & global founders holding EU/UK accounts.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-fbar-foreign-bank-threshold.json",
+      "htmlFile": "items/email-advisory-fbar-foreign-bank-threshold.html"
+    },
+    {
+      "slug": "email-advisory-retainer-trust-ledger",
+      "kind": "email",
+      "title": "Monthly IOLTA Client Trust Retainer Statement ($3,840 Bal)",
+      "subject": "Monthly IOLTA Client Trust Retainer Statement ($3,840 Bal)",
+      "preheader": "Transparent legal trust accounting showing hours billed and remaining funds.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-retainer-trust-ledger.json",
+      "htmlFile": "items/email-advisory-retainer-trust-ledger.html"
+    },
+    {
+      "slug": "email-advisory-sales-tax-nexus-threshold",
+      "kind": "email",
+      "title": "Multi-State Sales Tax Watch: Texas Crossed $480k ($500k Nexus)",
+      "subject": "Multi-State Sales Tax Watch: Texas Crossed $480k ($500k Nexus)",
+      "preheader": "Ecommerce tax monitor warning 20k ahead of economic nexus registration.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-sales-tax-nexus-threshold.json",
+      "htmlFile": "items/email-advisory-sales-tax-nexus-threshold.html"
+    },
+    {
+      "slug": "email-advisory-quarterly-1040es-due",
+      "kind": "email",
+      "title": "Q2 Estimated Tax Payment Due June 15 ($4,200 Federal)",
+      "subject": "Q2 Estimated Tax Payment Due June 15 ($4,200 Federal)",
+      "preheader": "Exact IRS Direct Pay instructions preventing underpayment penalties.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-quarterly-1040es-due.json",
+      "htmlFile": "items/email-advisory-quarterly-1040es-due.html"
+    },
+    {
+      "slug": "email-advisory-r-and-d-tax-credit-study",
+      "kind": "email",
+      "title": "R&D Tax Credit Study Completed: $84,200 Payroll Offset!",
+      "subject": "R&D Tax Credit Study Completed: $84,200 Payroll Offset!",
+      "preheader": "Engineering time-tracking audit qualifying payroll tax offset.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-r-and-d-tax-credit-study.json",
+      "htmlFile": "items/email-advisory-r-and-d-tax-credit-study.html"
+    },
+    {
+      "slug": "email-advisory-delaware-franchise-tax-due",
+      "kind": "email",
+      "title": "Reminder: Delaware Franchise Tax Due March 1 (Use Assumed Par!)",
+      "subject": "Reminder: Delaware Franchise Tax Due March 1 (Use Assumed Par!)",
+      "preheader": "Saves startups thousands by switching from Authorized Shares method.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-delaware-franchise-tax-due.json",
+      "htmlFile": "items/email-advisory-delaware-franchise-tax-due.html"
+    },
+    {
+      "slug": "email-advisory-qsbs-1202-attestation",
+      "kind": "email",
+      "title": "Section 1202 QSBS Eligibility Memo Archived for Your Equity",
+      "subject": "Section 1202 QSBS Eligibility Memo Archived for Your Equity",
+      "preheader": "5-year capital-gains exclusion documentation packet for founders/early staff.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-qsbs-1202-attestation.json",
+      "htmlFile": "items/email-advisory-qsbs-1202-attestation.html"
+    },
+    {
+      "slug": "email-advisory-83b-election-30day-clock",
+      "kind": "email",
+      "title": "URGENT 30-DAY CLOCK: Mail Signed 83(b) Election by Certified Mail!",
+      "subject": "URGENT 30-DAY CLOCK: Mail Signed 83(b) Election by Certified Mail!",
+      "preheader": "Strict IRS 30-day statutory deadline after early-exercise stock grant.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-83b-election-30day-clock.json",
+      "htmlFile": "items/email-advisory-83b-election-30day-clock.html"
+    },
+    {
+      "slug": "email-advisory-trademark-office-action",
+      "kind": "email",
+      "title": "USPTO Trademark Update: Registration #7,412,908 Published!",
+      "subject": "USPTO Trademark Update: Registration #7,412,908 Published!",
+      "preheader": "IP counsel milestone noting 30-day opposition window before ® symbol.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-trademark-office-action.json",
+      "htmlFile": "items/email-advisory-trademark-office-action.html"
+    },
+    {
+      "slug": "email-advisory-payroll-w2-ready-jan",
+      "kind": "email",
+      "title": "Year-End Payroll Complete: Employee W-2s & 1099-NECs Filed!",
+      "subject": "Year-End Payroll Complete: Employee W-2s & 1099-NECs Filed!",
+      "preheader": "SSA/IRS e-filing confirmation + employee self-service portal live.",
+      "category": "CPA, Tax & Advisory",
+      "tags": [
+        "advisory",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-advisory-payroll-w2-ready-jan.json",
+      "htmlFile": "items/email-advisory-payroll-w2-ready-jan.html"
+    },
+    {
+      "slug": "email-devops-devops-ssl-cert-expiring-7d",
+      "kind": "email",
+      "title": "[ALERT] TLS Certificate for api.northstar.io Expires in 7 Days!",
+      "subject": "[ALERT] TLS Certificate for api.northstar.io Expires in 7 Days!",
+      "preheader": "Automated ACME renewal failed DNS-01 check — fix TXT record now.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-ssl-cert-expiring-7d.json",
+      "htmlFile": "items/email-devops-devops-ssl-cert-expiring-7d.html"
+    },
+    {
+      "slug": "email-devops-devops-rate-limit-429-spike",
+      "kind": "email",
+      "title": "[API Gateway] Tenant `org_acme` Hit 429 Rate Limit 12,400× This Hour",
+      "subject": "[API Gateway] Tenant `org_acme` Hit 429 Rate Limit 12,400× This Hour",
+      "preheader": "Integration loop guard protected cluster — notify tenant dev lead?",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-rate-limit-429-spike.json",
+      "htmlFile": "items/email-devops-devops-rate-limit-429-spike.html"
+    },
+    {
+      "slug": "email-devops-devops-npm-cve-dependabot",
+      "kind": "email",
+      "title": "[AppSec] Critical Prototype Pollution CVE Fixed in `fast-xml` v4.4.1",
+      "subject": "[AppSec] Critical Prototype Pollution CVE Fixed in `fast-xml` v4.4.1",
+      "preheader": "Auto-opened PR #1499 with green unit tests ready to merge.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-npm-cve-dependabot.json",
+      "htmlFile": "items/email-devops-devops-npm-cve-dependabot.html"
+    },
+    {
+      "slug": "email-devops-devops-docker-image-slimmed",
+      "kind": "email",
+      "title": "[Build Win] Multi-Stage Alpine Build Cut Container Image 840 MB → 42 MB",
+      "subject": "[Build Win] Multi-Stage Alpine Build Cut Container Image 840 MB → 42 MB",
+      "preheader": "Weekly CI efficiency win slashing K8s node cold-pull from 28s to 2.1s.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-docker-image-slimmed.json",
+      "htmlFile": "items/email-devops-devops-docker-image-slimmed.html"
+    },
+    {
+      "slug": "email-devops-devops-redis-eviction-warning",
+      "kind": "email",
+      "title": "[Cache Warn] Redis Cluster Memory Hit 88% — `allkeys-lru` Evicting Keys",
+      "subject": "[Cache Warn] Redis Cluster Memory Hit 88% — `allkeys-lru` Evicting Keys",
+      "preheader": "Hit-ratio dropped from 99.2% to 91.4% over past 2 hours.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-redis-eviction-warning.json",
+      "htmlFile": "items/email-devops-devops-redis-eviction-warning.html"
+    },
+    {
+      "slug": "email-devops-devops-canary-deploy-promoted",
+      "kind": "email",
+      "title": "[Canary 100%] Release v3.8.4 Promoted After 0 Error-Budget Burn",
+      "subject": "[Canary 100%] Release v3.8.4 Promoted After 0 Error-Budget Burn",
+      "preheader": "Automated progressive delivery report across 30m canary window.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-canary-deploy-promoted.json",
+      "htmlFile": "items/email-devops-devops-canary-deploy-promoted.html"
+    },
+    {
+      "slug": "email-devops-devops-ci-build-failed-diff",
+      "kind": "email",
+      "title": "[CI Failed] `main` Commit 9a4f81c — 2 Integration Tests Failed",
+      "subject": "[CI Failed] `main` Commit 9a4f81c — 2 Integration Tests Failed",
+      "preheader": "Fast diff table showing exact failing test and 1-click log jump.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-ci-build-failed-diff.json",
+      "htmlFile": "items/email-devops-devops-ci-build-failed-diff.html"
+    },
+    {
+      "slug": "email-devops-devops-webhook-circuit-open",
+      "kind": "email",
+      "title": "[Circuit Open] Endpoint `hooks.partner.io` Tripped 50% Error Guard",
+      "subject": "[Circuit Open] Endpoint `hooks.partner.io` Tripped 50% Error Guard",
+      "preheader": "Paused retries after 400 consecutive 503s — events queued safely 72h.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-webhook-circuit-open.json",
+      "htmlFile": "items/email-devops-devops-webhook-circuit-open.html"
+    },
+    {
+      "slug": "email-devops-devops-github-secret-leaked",
+      "kind": "email",
+      "title": "[CRITICAL] AWS Access Key Detected in Commit `a1b2c3d` — Revoke Now!",
+      "subject": "[CRITICAL] AWS Access Key Detected in Commit `a1b2c3d` — Revoke Now!",
+      "preheader": "Secret-scanner alert identifying file, line, and 1-click AWS IAM revoke.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-github-secret-leaked.json",
+      "htmlFile": "items/email-devops-devops-github-secret-leaked.html"
+    },
+    {
+      "slug": "email-devops-devops-cron-missed-heartbeat",
+      "kind": "email",
+      "title": "[Dead-Man’s Switch] Nightly Billing Cron Missed 02:00 UTC Ping",
+      "subject": "[Dead-Man’s Switch] Nightly Billing Cron Missed 02:00 UTC Ping",
+      "preheader": "Heartbeat monitor alerted 15 mins after expected job completion.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-cron-missed-heartbeat.json",
+      "htmlFile": "items/email-devops-devops-cron-missed-heartbeat.html"
+    },
+    {
+      "slug": "email-devops-devops-domain-dnssec-mismatch",
+      "kind": "email",
+      "title": "[DNS Health] DS Record Mismatch Spotted on `staging.northstar.io`",
+      "subject": "[DNS Health] DS Record Mismatch Spotted on `staging.northstar.io`",
+      "preheader": "Preventative DNS monitor catching broken DNSSEC key rotation.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-domain-dnssec-mismatch.json",
+      "htmlFile": "items/email-devops-devops-domain-dnssec-mismatch.html"
+    },
+    {
+      "slug": "email-devops-devops-backup-restore-drill-ok",
+      "kind": "email",
+      "title": "[DR Drill Passed] Restored 1.4 TB Production Snapshot & Verified Checksums",
+      "subject": "[DR Drill Passed] Restored 1.4 TB Production Snapshot & Verified Checksums",
+      "preheader": "Automated weekly disaster-recovery verification confirming RPO/RTO.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-backup-restore-drill-ok.json",
+      "htmlFile": "items/email-devops-devops-backup-restore-drill-ok.html"
+    },
+    {
+      "slug": "email-devops-devops-ddos-mitigated-edge",
+      "kind": "email",
+      "title": "[Edge Shield] Absorbed 1.4M req/s L7 Flood With 0ms Origin Impact",
+      "subject": "[Edge Shield] Absorbed 1.4M req/s L7 Flood With 0ms Origin Impact",
+      "preheader": "Automated WAF rate-limit report confirming origin stayed at 12% CPU.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-ddos-mitigated-edge.json",
+      "htmlFile": "items/email-devops-devops-ddos-mitigated-edge.html"
+    },
+    {
+      "slug": "email-devops-devops-s3-egress-cost-anomaly",
+      "kind": "email",
+      "title": "[FinOps Anomaly] S3 Egress Jumped +340% Today ($412 vs $95 Daily Avg)",
+      "subject": "[FinOps Anomaly] S3 Egress Jumped +340% Today ($412 vs $95 Daily Avg)",
+      "preheader": "Early billing guardrail catching public asset hotlinking.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-s3-egress-cost-anomaly.json",
+      "htmlFile": "items/email-devops-devops-s3-egress-cost-anomaly.html"
+    },
+    {
+      "slug": "email-devops-devops-terraform-drift-detected",
+      "kind": "email",
+      "title": "[IaC Drift] Production Security Group Modified Outside Terraform!",
+      "subject": "[IaC Drift] Production Security Group Modified Outside Terraform!",
+      "preheader": "Nightly `terraform plan` spotted port 22 opened manually in AWS Console.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-terraform-drift-detected.json",
+      "htmlFile": "items/email-devops-devops-terraform-drift-detected.html"
+    },
+    {
+      "slug": "email-devops-devops-k8s-oomkill-pod",
+      "kind": "email",
+      "title": "[K8s Prod] Pod `worker-pdf-7d9f` OOMKilled 4× in Last Hour (Exit 137)",
+      "subject": "[K8s Prod] Pod `worker-pdf-7d9f` OOMKilled 4× in Last Hour (Exit 137)",
+      "preheader": "Container hit 2 GiB cgroup limit rendering 400-page export.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-k8s-oomkill-pod.json",
+      "htmlFile": "items/email-devops-devops-k8s-oomkill-pod.html"
+    },
+    {
+      "slug": "email-devops-devops-db-connection-pool-95",
+      "kind": "email",
+      "title": "[PgBouncer] Active Client Connections Hit 95% (380 / 400 Max)",
+      "subject": "[PgBouncer] Active Client Connections Hit 95% (380 / 400 Max)",
+      "preheader": "Idle-in-transaction queries holding 64 slots > 10 minutes.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-db-connection-pool-95.json",
+      "htmlFile": "items/email-devops-devops-db-connection-pool-95.html"
+    },
+    {
+      "slug": "email-devops-devops-pg-replication-lag",
+      "kind": "email",
+      "title": "[Replica Lag] EU-West Read Replica Lagging 14.2 Seconds Behind Primary",
+      "subject": "[Replica Lag] EU-West Read Replica Lagging 14.2 Seconds Behind Primary",
+      "preheader": "Automatic read-router temporarily shifted traffic to healthy standby.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-pg-replication-lag.json",
+      "htmlFile": "items/email-devops-devops-pg-replication-lag.html"
+    },
+    {
+      "slug": "email-devops-devops-deadletter-queue-alert",
+      "kind": "email",
+      "title": "[SQS DLQ] 18 Failed Payment Webhooks Landed in `billing-dlq`",
+      "subject": "[SQS DLQ] 18 Failed Payment Webhooks Landed in `billing-dlq`",
+      "preheader": "Malformed currency code `null` rejected cleanly for manual replay.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-deadletter-queue-alert.json",
+      "htmlFile": "items/email-devops-devops-deadletter-queue-alert.html"
+    },
+    {
+      "slug": "email-devops-devops-disk-90pct-pg-primary",
+      "kind": "email",
+      "title": "[WARN] Postgres Primary `/var/lib/postgresql` Reached 90% (1.8 / 2.0 TB)",
+      "subject": "[WARN] Postgres Primary `/var/lib/postgresql` Reached 90% (1.8 / 2.0 TB)",
+      "preheader": "Online EBS/NVMe volume expand ready — zero downtime required.",
+      "category": "DevOps, CI/CD & Infra Alerts",
+      "tags": [
+        "devops",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-devops-devops-disk-90pct-pg-primary.json",
+      "htmlFile": "items/email-devops-devops-disk-90pct-pg-primary.html"
     },
     {
       "slug": "email-npo-official-tax-receipt",
@@ -22712,6 +25984,306 @@
       "htmlFile": "items/email-chg-q3-public-roadmap.html"
     },
     {
+      "slug": "email-hospitality-ski-chalet-boot-warmers",
+      "kind": "email",
+      "title": "Chalet Ready! Heated Boot Dryers On & Lift Passes on Kitchen Island",
+      "subject": "Chalet Ready! Heated Boot Dryers On & Lift Passes on Kitchen Island",
+      "preheader": "Ski-in/ski-out vacation home welcome with snow-cat delivery note.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-ski-chalet-boot-warmers.json",
+      "htmlFile": "items/email-hospitality-ski-chalet-boot-warmers.html"
+    },
+    {
+      "slug": "email-hospitality-valet-request-car-10m",
+      "kind": "email",
+      "title": "Checking Out Soon? Tap 10 Mins Ahead & We’ll Pull Your SUV Up!",
+      "subject": "Checking Out Soon? Tap 10 Mins Ahead & We’ll Pull Your SUV Up!",
+      "preheader": "Zero-wait valet text/email button warming car & loading luggage.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-valet-request-car-10m.json",
+      "htmlFile": "items/email-hospitality-valet-request-car-10m.html"
+    },
+    {
+      "slug": "email-hospitality-glamping-stargazing-guide",
+      "kind": "email",
+      "title": "Clear Skies Tonight! Telescope & Wool Blankets Set on North Meadow",
+      "subject": "Clear Skies Tonight! Telescope & Wool Blankets Set on North Meadow",
+      "preheader": "Boutique camp evening notice highlighting Saturn rings at 21:30.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-glamping-stargazing-guide.json",
+      "htmlFile": "items/email-hospitality-glamping-stargazing-guide.html"
+    },
+    {
+      "slug": "email-hospitality-banquet-av-tech-check",
+      "kind": "email",
+      "title": "Conference Ballroom AV Check Confirmed (Dual 4K + 3 Lav Mics)",
+      "subject": "Conference Ballroom AV Check Confirmed (Dual 4K + 3 Lav Mics)",
+      "preheader": "Hospitality event-ops confirmation ahead of 08:30 keynote.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-banquet-av-tech-check.json",
+      "htmlFile": "items/email-hospitality-banquet-av-tech-check.html"
+    },
+    {
+      "slug": "email-hospitality-lost-and-found-charger",
+      "kind": "email",
+      "title": "Did You Leave an Apple USB-C MagSafe Charger in Suite #408?",
+      "subject": "Did You Leave an Apple USB-C MagSafe Charger in Suite #408?",
+      "preheader": "Thoughtful housekeeping recovery email shipping left items back cleanly.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-lost-and-found-charger.json",
+      "htmlFile": "items/email-hospitality-lost-and-found-charger.html"
+    },
+    {
+      "slug": "email-hospitality-late-checkout-2pm-granted",
+      "kind": "email",
+      "title": "Good News: Complimentary 2:00 PM Late Checkout Approved for #408!",
+      "subject": "Good News: Complimentary 2:00 PM Late Checkout Approved for #408!",
+      "preheader": "Member perk confirmation letting guests enjoy a slow Sunday morning.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-late-checkout-2pm-granted.json",
+      "htmlFile": "items/email-hospitality-late-checkout-2pm-granted.html"
+    },
+    {
+      "slug": "email-hospitality-chef-table-cancelled-alert",
+      "kind": "email",
+      "title": "Last-Minute Cancellation: 2 Counter Seats Opened Tonight at 8:00 PM!",
+      "subject": "Last-Minute Cancellation: 2 Counter Seats Opened Tonight at 8:00 PM!",
+      "preheader": "Exclusive VIP waitlist alert for sought-after 10-seat tasting counter.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-chef-table-cancelled-alert.json",
+      "htmlFile": "items/email-hospitality-chef-table-cancelled-alert.html"
+    },
+    {
+      "slug": "email-hospitality-spa-cabana-reserved",
+      "kind": "email",
+      "title": "Poolside Cabana #04 Reserved Tomorrow (10 AM–5 PM · Chilled Fruit)",
+      "subject": "Poolside Cabana #04 Reserved Tomorrow (10 AM–5 PM · Chilled Fruit)",
+      "preheader": "Resort amenity confirmation with towel service and QR food ordering.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-spa-cabana-reserved.json",
+      "htmlFile": "items/email-hospitality-spa-cabana-reserved.html"
+    },
+    {
+      "slug": "email-hospitality-ryokan-kaiseki-arrival",
+      "kind": "email",
+      "title": "Pre-Arrival Note: Private Cedar Onsen Reserved at 17:00 & Dinner 18:30",
+      "subject": "Pre-Arrival Note: Private Cedar Onsen Reserved at 17:00 & Dinner 18:30",
+      "preheader": "Traditional inn hospitality guide explaining yukata sizes & footwear.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-ryokan-kaiseki-arrival.json",
+      "htmlFile": "items/email-hospitality-ryokan-kaiseki-arrival.html"
+    },
+    {
+      "slug": "email-hospitality-private-dining-beo-signoff",
+      "kind": "email",
+      "title": "Private Dining Banquet Event Order (#BEO-402 · 28 Guests)",
+      "subject": "Private Dining Banquet Event Order (#BEO-402 · 28 Guests)",
+      "preheader": "Final headcount, AV mic check, and single-check settlement summary.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-private-dining-beo-signoff.json",
+      "htmlFile": "items/email-hospitality-private-dining-beo-signoff.html"
+    },
+    {
+      "slug": "email-hospitality-dining-allergy-passport-saved",
+      "kind": "email",
+      "title": "Saved Your Peanut & Shellfish Profile Across All 4 Resort Kitchens",
+      "subject": "Saved Your Peanut & Shellfish Profile Across All 4 Resort Kitchens",
+      "preheader": "Dietary safety confirmation giving allergic travelers total peace of mind.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-dining-allergy-passport-saved.json",
+      "htmlFile": "items/email-hospitality-dining-allergy-passport-saved.html"
+    },
+    {
+      "slug": "email-hospitality-airport-lounge-shower-suite",
+      "kind": "email",
+      "title": "Shower Suite #02 Ready at Gate G — Fresh Towels & Aesop Inside",
+      "subject": "Shower Suite #02 Ready at Gate G — Fresh Towels & Aesop Inside",
+      "preheader": "Long-haul layover hospitality ping freeing tired travelers.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-airport-lounge-shower-suite.json",
+      "htmlFile": "items/email-hospitality-airport-lounge-shower-suite.html"
+    },
+    {
+      "slug": "email-hospitality-housekeeping-eco-optin",
+      "kind": "email",
+      "title": "Skip Mid-Stay Linen Refresh → Earn $15 Breakfast Bar Credit Daily!",
+      "subject": "Skip Mid-Stay Linen Refresh → Earn $15 Breakfast Bar Credit Daily!",
+      "preheader": "Eco-hospitality opt-in rewarding guests who reuse towels across 3+ nights.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-housekeeping-eco-optin.json",
+      "htmlFile": "items/email-hospitality-housekeeping-eco-optin.html"
+    },
+    {
+      "slug": "email-hospitality-resort-daily-activity-sheet",
+      "kind": "email",
+      "title": "Today at Coastline Lodge: Sunrise Kayak, Tidepool Walk & Firepit",
+      "subject": "Today at Coastline Lodge: Sunrise Kayak, Tidepool Walk & Firepit",
+      "preheader": "Resort daily concierge schedule with weather & tide times.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-resort-daily-activity-sheet.json",
+      "htmlFile": "items/email-hospitality-resort-daily-activity-sheet.html"
+    },
+    {
+      "slug": "email-hospitality-tasting-menu-wine-preview",
+      "kind": "email",
+      "title": "Tomorrow Night’s 7-Course Spring Tasting Menu & Cellar Pairing",
+      "subject": "Tomorrow Night’s 7-Course Spring Tasting Menu & Cellar Pairing",
+      "preheader": "Printed keepsake menu customized for your shellfish-free note.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-tasting-menu-wine-preview.json",
+      "htmlFile": "items/email-hospitality-tasting-menu-wine-preview.html"
+    },
+    {
+      "slug": "email-hospitality-cruise-shore-excursion-dock",
+      "kind": "email",
+      "title": "Tomorrow’s Fjord Kayak Excursion: Meet Pier Ramp B at 08:45 AM",
+      "subject": "Tomorrow’s Fjord Kayak Excursion: Meet Pier Ramp B at 08:45 AM",
+      "preheader": "Drybags & waterproof jackets provided — bring sunglasses & strap.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-cruise-shore-excursion-dock.json",
+      "htmlFile": "items/email-hospitality-cruise-shore-excursion-dock.html"
+    },
+    {
+      "slug": "email-hospitality-group-wedding-roomblock",
+      "kind": "email",
+      "title": "Wedding Room Block Update: 14 of 20 Rooms Booked (Cutoff Sep 1)",
+      "subject": "Wedding Room Block Update: 14 of 20 Rooms Booked (Cutoff Sep 1)",
+      "preheader": "Couple/organizer dashboard summary tracking guest room pickup.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-group-wedding-roomblock.json",
+      "htmlFile": "items/email-hospitality-group-wedding-roomblock.html"
+    },
+    {
+      "slug": "email-hospitality-loyalty-free-night-award",
+      "kind": "email",
+      "title": "You Earned a Free Weekend Night Certificate (Valid Any Property!)",
+      "subject": "You Earned a Free Weekend Night Certificate (Valid Any Property!)",
+      "preheader": "Hotel loyalty annual milestone valid for 12 months with zero blackout dates.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-loyalty-free-night-award.json",
+      "htmlFile": "items/email-hospitality-loyalty-free-night-award.html"
+    },
+    {
+      "slug": "email-hospitality-sommelier-wine-shipment",
+      "kind": "email",
+      "title": "Your Napa Tasting Flight + 3 Signed Bottles Shipped Temperature-Safe!",
+      "subject": "Your Napa Tasting Flight + 3 Signed Bottles Shipped Temperature-Safe!",
+      "preheader": "Post-visit winery club dispatch with cellaring notes.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-sommelier-wine-shipment.json",
+      "htmlFile": "items/email-hospitality-sommelier-wine-shipment.html"
+    },
+    {
+      "slug": "email-hospitality-resort-digital-room-key",
+      "kind": "email",
+      "title": "Your Suite #408 Is Ready Early! Tap to Unlock via Digital Key",
+      "subject": "Your Suite #408 Is Ready Early! Tap to Unlock via Digital Key",
+      "preheader": "Skip front-desk line — walk straight to East Wing 4th floor.",
+      "category": "Resorts, Dining & Hospitality",
+      "tags": [
+        "hospitality",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-hospitality-resort-digital-room-key.json",
+      "htmlFile": "items/email-hospitality-resort-digital-room-key.html"
+    },
+    {
       "slug": "email-food-tasting-gift-for-two",
       "kind": "email",
       "title": "“Congrats on Shipping v3.8 — Go Celebrate Properly!”",
@@ -23345,6 +26917,306 @@
       ],
       "file": "items/email-saas-pause-confirmed.json",
       "htmlFile": "items/email-saas-pause-confirmed.html"
+    },
+    {
+      "slug": "email-seasonal-autumn-equinox",
+      "kind": "email",
+      "title": "Autumn Equinox Field Coat & Waxed Canvas Drop",
+      "subject": "Autumn Equinox Field Coat & Waxed Canvas Drop",
+      "preheader": "Weather-sealed outerwear waxed in Dundee, Scotland.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-autumn-equinox.json",
+      "htmlFile": "items/email-seasonal-autumn-equinox.html"
+    },
+    {
+      "slug": "email-seasonal-back-to-school",
+      "kind": "email",
+      "title": "Back-to-Campus Student Pack (-25% .edu Verified)",
+      "subject": "Back-to-Campus Student Pack (-25% .edu Verified)",
+      "preheader": "Durable backpacks, studio lamps & 50% off Pro software.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-back-to-school.json",
+      "htmlFile": "items/email-seasonal-back-to-school.html"
+    },
+    {
+      "slug": "email-seasonal-cyber-monday-saas",
+      "kind": "email",
+      "title": "Cyber Monday Software Pass: 2 Months Free + $100 Credits",
+      "subject": "Cyber Monday Software Pass: 2 Months Free + $100 Credits",
+      "preheader": "Annual developer & studio seats at lowest rate of the year.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-cyber-monday-saas.json",
+      "htmlFile": "items/email-seasonal-cyber-monday-saas.html"
+    },
+    {
+      "slug": "email-seasonal-earth-day-impact",
+      "kind": "email",
+      "title": "Earth Day 2026 Repair-First & Carbon Ledger",
+      "subject": "Earth Day 2026 Repair-First & Carbon Ledger",
+      "preheader": "3,400 garments repaired free instead of landfilled.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-earth-day-impact.json",
+      "htmlFile": "items/email-seasonal-earth-day-impact.html"
+    },
+    {
+      "slug": "email-seasonal-fathers-day-workshop",
+      "kind": "email",
+      "title": "Father’s Day Workshop: Cast-Iron, Leather & Espresso",
+      "subject": "Father’s Day Workshop: Cast-Iron, Leather & Espresso",
+      "preheader": "Free brass monogramming through June 14.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-fathers-day-workshop.json",
+      "htmlFile": "items/email-seasonal-fathers-day-workshop.html"
+    },
+    {
+      "slug": "email-seasonal-december-shipping-last",
+      "kind": "email",
+      "title": "Final Day for Guaranteed Dec 24 Express Delivery!",
+      "subject": "Final Day for Guaranteed Dec 24 Express Delivery!",
+      "preheader": "After 4 PM today, instant digital gift cards remain 100% free.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-december-shipping-last.json",
+      "htmlFile": "items/email-seasonal-december-shipping-last.html"
+    },
+    {
+      "slug": "email-seasonal-giving-tuesday-2x",
+      "kind": "email",
+      "title": "GivingTuesday: 100% Matched Donations All 24 Hours",
+      "subject": "GivingTuesday: 100% Matched Donations All 24 Hours",
+      "preheader": "Every $25 gift becomes $50 for rural school water taps.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-giving-tuesday-2x.json",
+      "htmlFile": "items/email-seasonal-giving-tuesday-2x.html"
+    },
+    {
+      "slug": "email-seasonal-womens-day",
+      "kind": "email",
+      "title": "International Women Founders & Builders Spotlight",
+      "subject": "International Women Founders & Builders Spotlight",
+      "preheader": "Highlighting 6 woman-led engineering teams & open grants.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-womens-day.json",
+      "htmlFile": "items/email-seasonal-womens-day.html"
+    },
+    {
+      "slug": "email-seasonal-eofy-june30-tax",
+      "kind": "email",
+      "title": "June 30 EOFY Tax-Deductible Hardware & Pro Upgrade",
+      "subject": "June 30 EOFY Tax-Deductible Hardware & Pro Upgrade",
+      "preheader": "Instant GST/tax invoice for Australian & UK FY-end buyers.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-eofy-june30-tax.json",
+      "htmlFile": "items/email-seasonal-eofy-june30-tax.html"
+    },
+    {
+      "slug": "email-seasonal-memorial-weekend",
+      "kind": "email",
+      "title": "Long-Weekend Studio Sale: Flat 20% Off Travel Packs",
+      "subject": "Long-Weekend Studio Sale: Flat 20% Off Travel Packs",
+      "preheader": "Valid Friday through Monday midnight — zero fake countdowns.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-memorial-weekend.json",
+      "htmlFile": "items/email-seasonal-memorial-weekend.html"
+    },
+    {
+      "slug": "email-seasonal-lunar-new-year",
+      "kind": "email",
+      "title": "Lunar New Year Crimson & Gold Limited Capsule",
+      "subject": "Lunar New Year Crimson & Gold Limited Capsule",
+      "preheader": "Celebrating Year of the Horse with numbered brass & lacquer pieces.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-lunar-new-year.json",
+      "htmlFile": "items/email-seasonal-lunar-new-year.html"
+    },
+    {
+      "slug": "email-seasonal-mothers-day-shipping",
+      "kind": "email",
+      "title": "Mother’s Day Guaranteed Express Arrival Cutoff",
+      "subject": "Mother’s Day Guaranteed Express Arrival Cutoff",
+      "preheader": "Order by May 6 at 2 PM ET for Saturday morning delivery.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-mothers-day-shipping.json",
+      "htmlFile": "items/email-seasonal-mothers-day-shipping.html"
+    },
+    {
+      "slug": "email-seasonal-newyear-goals",
+      "kind": "email",
+      "title": "New Year Fresh Start Workspace & Habit Kit",
+      "subject": "New Year Fresh Start Workspace & Habit Kit",
+      "preheader": "Calm planning templates for January without noisy hustle hype.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-newyear-goals.json",
+      "htmlFile": "items/email-seasonal-newyear-goals.html"
+    },
+    {
+      "slug": "email-seasonal-black-friday-calm",
+      "kind": "email",
+      "title": "One Honest Black Friday Offer: 25% Off + Free Repair",
+      "subject": "One Honest Black Friday Offer: 25% Off + Free Repair",
+      "preheader": "Same fair price all weekend — 5% donated to CleanWater.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-black-friday-calm.json",
+      "htmlFile": "items/email-seasonal-black-friday-calm.html"
+    },
+    {
+      "slug": "email-seasonal-veterans-community",
+      "kind": "email",
+      "title": "Service Member & First Responder 25% Appreciation",
+      "subject": "Service Member & First Responder 25% Appreciation",
+      "preheader": "Year-round ID.me verified discount for active & veteran service.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-veterans-community.json",
+      "htmlFile": "items/email-seasonal-veterans-community.html"
+    },
+    {
+      "slug": "email-seasonal-small-biz-saturday",
+      "kind": "email",
+      "title": "Small Business Saturday: Meet Our 4 Family Mills",
+      "subject": "Small Business Saturday: Meet Our 4 Family Mills",
+      "preheader": "Behind-the-scenes look at the independent workshops we partner with.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-small-biz-saturday.json",
+      "htmlFile": "items/email-seasonal-small-biz-saturday.html"
+    },
+    {
+      "slug": "email-seasonal-summer-solstice",
+      "kind": "email",
+      "title": "Summer Solstice Lightweight Merino & Linen Edit",
+      "subject": "Summer Solstice Lightweight Merino & Linen Edit",
+      "preheader": "Breathable 150gsm merino built for 90°F transit.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-summer-solstice.json",
+      "htmlFile": "items/email-seasonal-summer-solstice.html"
+    },
+    {
+      "slug": "email-seasonal-valentines-thoughtful",
+      "kind": "email",
+      "title": "Thoughtful Objects & Handwritten Note Guarantee",
+      "subject": "Thoughtful Objects & Handwritten Note Guarantee",
+      "preheader": "Last-minute digital gift cards or same-day courier bouquets.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-valentines-thoughtful.json",
+      "htmlFile": "items/email-seasonal-valentines-thoughtful.html"
+    },
+    {
+      "slug": "email-seasonal-early-bf-vip",
+      "kind": "email",
+      "title": "VIP Early Access: Our Once-a-Year 25% Sale Opens Early",
+      "subject": "VIP Early Access: Our Once-a-Year 25% Sale Opens Early",
+      "preheader": "Skip Friday inbox noise — shop calmly all Tuesday.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-early-bf-vip.json",
+      "htmlFile": "items/email-seasonal-early-bf-vip.html"
+    },
+    {
+      "slug": "email-seasonal-halloween-darkmode",
+      "kind": "email",
+      "title": "Zero-Spook Dark-Mode Theme Pack & Night Owl Sale",
+      "subject": "Zero-Spook Dark-Mode Theme Pack & Night Owl Sale",
+      "preheader": "Playful October dark-UI showcase — no cheesy skull clipart.",
+      "category": "Seasonal & Holiday Campaigns",
+      "tags": [
+        "seasonal",
+        "vertical",
+        "non-html5"
+      ],
+      "file": "items/email-seasonal-halloween-darkmode.json",
+      "htmlFile": "items/email-seasonal-halloween-darkmode.html"
     },
     {
       "slug": "email-sec-ssh-key-added",

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-hair-gloss-color-maintain",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Keep Copper Gloss Vibrant for 8 Weeks (3 Wash Habits)",
+    "subject": "Keep Copper Gloss Vibrant for 8 Weeks (3 Wash Habits)",
+    "preheader": "Post-salon colorist care guide recommending sulfate-free cool rinses.",
+    "description": "COLOR CARE: Post-salon colorist care guide recommending sulfate-free cool rinses.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-hair-gloss-color-maintain"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

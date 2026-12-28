@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-perfume-discovery-voucher",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Your Discovery Set Included a $35 Credit Toward Any 50ml Bottle!",
+    "subject": "Your Discovery Set Included a $35 Credit Toward Any 50ml Bottle!",
+    "preheader": "Reminder 14 days after sample-kit delivery to redeem $35 credit.",
+    "description": "$35 CREDIT: Reminder 14 days after sample-kit delivery to redeem $35 credit.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-perfume-discovery-voucher"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

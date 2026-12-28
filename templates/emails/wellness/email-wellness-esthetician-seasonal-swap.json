@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-esthetician-seasonal-swap",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Summer Swap: Trade Heavy Winter Balm for Lightweight Gel-Cream",
+    "subject": "Summer Swap: Trade Heavy Winter Balm for Lightweight Gel-Cream",
+    "preheader": "Seasonal skincare adjustment guide as humidity climbs.",
+    "description": "SUMMER EDIT: Seasonal skincare adjustment guide as humidity climbs.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-esthetician-seasonal-swap"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-spf-summer-uv-reminder",
+    "kind": "email",
+    "category": "wellness",
+    "title": "UV Index Hits 8 Today — Time for Fresh Mineral SPF 40?",
+    "subject": "UV Index Hits 8 Today — Time for Fresh Mineral SPF 40?",
+    "preheader": "Sunscreen filters degrade after 18 months — batch expiration check.",
+    "description": "UV INDEX: 8 HIGH: Sunscreen filters degrade after 18 months — batch expiration check.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-spf-summer-uv-reminder"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

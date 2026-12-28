@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-drain-camera-scope-link",
+    "kind": "email",
+    "category": "trades",
+    "title": "Sewer Scope Video & Locate Map Ready (HD Link Inside)",
+    "subject": "Sewer Scope Video & Locate Map Ready (HD Link Inside)",
+    "preheader": "Plumbing diagnostic summary with 1080p cleanout-to-city video.",
+    "description": "VIDEO READY: Plumbing diagnostic summary with 1080p cleanout-to-city video.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-drain-camera-scope-link"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

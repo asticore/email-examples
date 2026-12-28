@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "adv-gmail-action-order",
+    "kind": "section",
+    "category": "advanced",
+    "title": "Gmail Order confirmation summary microdata block",
+    "description": "schema.org/Order itemscope exposing order number, price, and View Order inbox action.",
+    "tags": [
+      "advanced",
+      "gmail-actions",
+      "schema-org",
+      "microdata"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n  <div itemscope itemtype=\"http://schema.org/Order\" style=\"border:1px solid {{color.border}};border-left:4px solid {{color.primary}};border-radius:6px;padding:16px 18px;background-color:{{color.surface2}};\">\n    <meta itemprop=\"reservationNumber\" content=\"REF-90412\" />\n    <div style=\"font-size:10px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:0.8px;\">Gmail Inbox Quick-Action Enabled</div>\n    <div itemprop=\"name\" style=\"font-size:16px;font-weight:bold;color:{{color.text}};margin:5px 0 10px 0;\">Order #ORD-90550 Confirmed ($184.00)</div>\n    <div itemprop=\"potentialAction\" itemscope itemtype=\"http://schema.org/ViewAction\">\n      <link itemprop=\"target\" href=\"https://example.com/orders/90550\" />\n      <meta itemprop=\"name\" content=\"View Order\" />\n      <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/orders/90550\" style=\"height:40px;v-text-anchor:middle;width:200px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">View Order</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/orders/90550\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">View Order</a>\n<!--<![endif]-->\n    </div>\n  </div>\n</td></tr>"
+}

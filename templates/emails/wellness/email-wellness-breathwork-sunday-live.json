@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-breathwork-sunday-live",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Sunday 9 AM Live Guided Breathwork + Sound Bath (Free Member Link)",
+    "subject": "Sunday 9 AM Live Guided Breathwork + Sound Bath (Free Member Link)",
+    "preheader": "45-minute calming nervous-system reset from your living room.",
+    "description": "SUN 09:00 PT: 45-minute calming nervous-system reset from your living room.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-breathwork-sunday-live"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

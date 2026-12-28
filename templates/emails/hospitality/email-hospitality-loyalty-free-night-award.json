@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-loyalty-free-night-award",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "You Earned a Free Weekend Night Certificate (Valid Any Property!)",
+    "subject": "You Earned a Free Weekend Night Certificate (Valid Any Property!)",
+    "preheader": "Hotel loyalty annual milestone valid for 12 months with zero blackout dates.",
+    "description": "1 FREE NIGHT: Hotel loyalty annual milestone valid for 12 months with zero blackout dates.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-loyalty-free-night-award"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

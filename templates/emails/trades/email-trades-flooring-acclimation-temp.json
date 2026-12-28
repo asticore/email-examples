@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-flooring-acclimation-temp",
+    "kind": "email",
+    "category": "trades",
+    "title": "Reminder: Keep House 65°F–72°F While White Oak Acclimates",
+    "subject": "Reminder: Keep House 65°F–72°F While White Oak Acclimates",
+    "preheader": "Hardwood floor pre-install moisture instruction preventing cupping.",
+    "description": "ACCLIMATE 72H: Hardwood floor pre-install moisture instruction preventing cupping.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-flooring-acclimation-temp"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

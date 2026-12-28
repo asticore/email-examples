@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-infrared-sauna-hydration",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Pre-Session Note: Hydrate 16oz Electrolytes Ahead of 4 PM Sauna",
+    "subject": "Pre-Session Note: Hydrate 16oz Electrolytes Ahead of 4 PM Sauna",
+    "preheader": "Wellness studio prep card optimizing sweat and cardiovascular recovery.",
+    "description": "TODAY 16:00: Wellness studio prep card optimizing sweat and cardiovascular recovery.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-infrared-sauna-hydration"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

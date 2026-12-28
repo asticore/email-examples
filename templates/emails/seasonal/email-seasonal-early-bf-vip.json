@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-early-bf-vip",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "VIP Early Access: Our Once-a-Year 25% Sale Opens Early",
+    "subject": "VIP Early Access: Our Once-a-Year 25% Sale Opens Early",
+    "preheader": "Skip Friday inbox noise — shop calmly all Tuesday.",
+    "description": "VIP EARLY ACCESS: Skip Friday inbox noise — shop calmly all Tuesday.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-early-bf-vip"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

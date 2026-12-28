@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-quarterly-1040es-due",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Q2 Estimated Tax Payment Due June 15 ($4,200 Federal)",
+    "subject": "Q2 Estimated Tax Payment Due June 15 ($4,200 Federal)",
+    "preheader": "Exact IRS Direct Pay instructions preventing underpayment penalties.",
+    "description": "DUE JUNE 15: Exact IRS Direct Pay instructions preventing underpayment penalties.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-quarterly-1040es-due"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-cryo-contrast-recovery",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Booked: 3-Min Whole-Body Cryo + Normatec Compression Boots",
+    "subject": "Booked: 3-Min Whole-Body Cryo + Normatec Compression Boots",
+    "preheader": "Wear dry socks & shorts — robes and slippers provided.",
+    "description": "RECOVERY 17:30: Wear dry socks & shorts — robes and slippers provided.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-cryo-contrast-recovery"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-k8s-oomkill-pod",
+    "kind": "email",
+    "category": "devops",
+    "title": "[K8s Prod] Pod `worker-pdf-7d9f` OOMKilled 4× in Last Hour (Exit 137)",
+    "subject": "[K8s Prod] Pod `worker-pdf-7d9f` OOMKilled 4× in Last Hour (Exit 137)",
+    "preheader": "Container hit 2 GiB cgroup limit rendering 400-page export.",
+    "description": "EXIT 137 · OOM: Container hit 2 GiB cgroup limit rendering 400-page export.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-k8s-oomkill-pod"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

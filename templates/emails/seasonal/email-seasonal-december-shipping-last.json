@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-december-shipping-last",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "Final Day for Guaranteed Dec 24 Express Delivery!",
+    "subject": "Final Day for Guaranteed Dec 24 Express Delivery!",
+    "preheader": "After 4 PM today, instant digital gift cards remain 100% free.",
+    "description": "DEC 20 CUTOFF: After 4 PM today, instant digital gift cards remain 100% free.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-december-shipping-last"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

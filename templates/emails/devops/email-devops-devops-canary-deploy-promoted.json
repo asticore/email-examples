@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-canary-deploy-promoted",
+    "kind": "email",
+    "category": "devops",
+    "title": "[Canary 100%] Release v3.8.4 Promoted After 0 Error-Budget Burn",
+    "subject": "[Canary 100%] Release v3.8.4 Promoted After 0 Error-Budget Burn",
+    "preheader": "Automated progressive delivery report across 30m canary window.",
+    "description": "PROMOTED ✓: Automated progressive delivery report across 30m canary window.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-canary-deploy-promoted"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

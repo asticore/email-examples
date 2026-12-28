@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-terraform-drift-detected",
+    "kind": "email",
+    "category": "devops",
+    "title": "[IaC Drift] Production Security Group Modified Outside Terraform!",
+    "subject": "[IaC Drift] Production Security Group Modified Outside Terraform!",
+    "preheader": "Nightly `terraform plan` spotted port 22 opened manually in AWS Console.",
+    "description": "DRIFT DETECTED: Nightly `terraform plan` spotted port 22 opened manually in AWS Console.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-terraform-drift-detected"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-83b-election-30day-clock",
+    "kind": "email",
+    "category": "advisory",
+    "title": "URGENT 30-DAY CLOCK: Mail Signed 83(b) Election by Certified Mail!",
+    "subject": "URGENT 30-DAY CLOCK: Mail Signed 83(b) Election by Certified Mail!",
+    "preheader": "Strict IRS 30-day statutory deadline after early-exercise stock grant.",
+    "description": "NON-EXTENDABLE: Strict IRS 30-day statutory deadline after early-exercise stock grant.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-83b-election-30day-clock"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

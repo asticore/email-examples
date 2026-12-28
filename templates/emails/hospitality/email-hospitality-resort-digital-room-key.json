@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-resort-digital-room-key",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Your Suite #408 Is Ready Early! Tap to Unlock via Digital Key",
+    "subject": "Your Suite #408 Is Ready Early! Tap to Unlock via Digital Key",
+    "preheader": "Skip front-desk line — walk straight to East Wing 4th floor.",
+    "description": "SUITE READY NOW: Skip front-desk line — walk straight to East Wing 4th floor.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-resort-digital-room-key"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

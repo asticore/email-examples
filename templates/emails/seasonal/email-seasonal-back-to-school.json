@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-back-to-school",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "Back-to-Campus Student Pack (-25% .edu Verified)",
+    "subject": "Back-to-Campus Student Pack (-25% .edu Verified)",
+    "preheader": "Durable backpacks, studio lamps & 50% off Pro software.",
+    "description": "CAMPUS PREP: Durable backpacks, studio lamps & 50% off Pro software.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-back-to-school"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

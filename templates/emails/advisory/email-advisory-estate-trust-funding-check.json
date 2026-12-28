@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-estate-trust-funding-check",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Annual Revocable Trust Check: Are New Accounts Titled in Trust?",
+    "subject": "Annual Revocable Trust Check: Are New Accounts Titled in Trust?",
+    "preheader": "Legal estate reminder ensuring new brokerage/home deeds align with trust.",
+    "description": "PROBATE SHIELD: Legal estate reminder ensuring new brokerage/home deeds align with trust.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-estate-trust-funding-check"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

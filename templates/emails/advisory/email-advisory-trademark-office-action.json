@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-trademark-office-action",
+    "kind": "email",
+    "category": "advisory",
+    "title": "USPTO Trademark Update: Registration #7,412,908 Published!",
+    "subject": "USPTO Trademark Update: Registration #7,412,908 Published!",
+    "preheader": "IP counsel milestone noting 30-day opposition window before ® symbol.",
+    "description": "PUBLISHED ✓: IP counsel milestone noting 30-day opposition window before ® symbol.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-trademark-office-action"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

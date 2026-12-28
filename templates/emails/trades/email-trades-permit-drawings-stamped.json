@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-permit-drawings-stamped",
+    "kind": "email",
+    "category": "trades",
+    "title": "Structural Engineer Stamped Drawings Uploaded for City",
+    "subject": "Structural Engineer Stamped Drawings Uploaded for City",
+    "preheader": "Architecture/build milestone notifying client of permit submittal.",
+    "description": "SUBMITTED ✓: Architecture/build milestone notifying client of permit submittal.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-permit-drawings-stamped"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

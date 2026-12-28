@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-unconditional-lien-waiver",
+    "kind": "email",
+    "category": "trades",
+    "title": "Unconditional Lien Waiver & Final Paid-in-Full Receipt",
+    "subject": "Unconditional Lien Waiver & Final Paid-in-Full Receipt",
+    "preheader": "Closing legal document confirming zero subcontractor liens on property.",
+    "description": "LIEN WAIVER ✓: Closing legal document confirming zero subcontractor liens on property.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-unconditional-lien-waiver"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

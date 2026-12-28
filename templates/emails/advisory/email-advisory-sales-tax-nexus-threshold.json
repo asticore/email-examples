@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-sales-tax-nexus-threshold",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Multi-State Sales Tax Watch: Texas Crossed $480k ($500k Nexus)",
+    "subject": "Multi-State Sales Tax Watch: Texas Crossed $480k ($500k Nexus)",
+    "preheader": "Ecommerce tax monitor warning 20k ahead of economic nexus registration.",
+    "description": "96% TO NEXUS: Ecommerce tax monitor warning 20k ahead of economic nexus registration.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-sales-tax-nexus-threshold"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

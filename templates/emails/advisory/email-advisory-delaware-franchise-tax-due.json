@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-delaware-franchise-tax-due",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Reminder: Delaware Franchise Tax Due March 1 (Use Assumed Par!)",
+    "subject": "Reminder: Delaware Franchise Tax Due March 1 (Use Assumed Par!)",
+    "preheader": "Saves startups thousands by switching from Authorized Shares method.",
+    "description": "DUE MARCH 01: Saves startups thousands by switching from Authorized Shares method.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-delaware-franchise-tax-due"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

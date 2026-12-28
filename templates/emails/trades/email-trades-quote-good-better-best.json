@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-quote-good-better-best",
+    "kind": "email",
+    "category": "trades",
+    "title": "3-Tier Good / Better / Best Heat-Pump Quote",
+    "subject": "3-Tier Good / Better / Best Heat-Pump Quote",
+    "preheader": "Clear homeowner estimate comparing Standard, Inverter & Cold-Climate models.",
+    "description": "QUOTE #QT-4419: Clear homeowner estimate comparing Standard, Inverter & Cold-Climate models.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-quote-good-better-best"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

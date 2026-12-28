@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-subcontractor-schedule-week",
+    "kind": "email",
+    "category": "trades",
+    "title": "Next Week’s On-Site Trade Schedule (Drywall & Tile)",
+    "subject": "Next Week’s On-Site Trade Schedule (Drywall & Tile)",
+    "preheader": "Clear Mon–Fri homeowner calendar showing who arrives and when.",
+    "description": "WEEK 06 PLAN: Clear Mon–Fri homeowner calendar showing who arrives and when.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-subcontractor-schedule-week"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-memorial-weekend",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "Long-Weekend Studio Sale: Flat 20% Off Travel Packs",
+    "subject": "Long-Weekend Studio Sale: Flat 20% Off Travel Packs",
+    "preheader": "Valid Friday through Monday midnight — zero fake countdowns.",
+    "description": "LONG WEEKEND: Valid Friday through Monday midnight — zero fake countdowns.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-memorial-weekend"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

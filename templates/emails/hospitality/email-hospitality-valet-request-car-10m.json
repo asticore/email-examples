@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-hospitality-valet-request-car-10m",
+    "kind": "email",
+    "category": "hospitality",
+    "title": "Checking Out Soon? Tap 10 Mins Ahead & We’ll Pull Your SUV Up!",
+    "subject": "Checking Out Soon? Tap 10 Mins Ahead & We’ll Pull Your SUV Up!",
+    "preheader": "Zero-wait valet text/email button warming car & loading luggage.",
+    "description": "ZERO-WAIT VALET: Zero-wait valet text/email button warming car & loading luggage.",
+    "tags": [
+      "hospitality",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "hospitality-valet-request-car-10m"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-travel-booking-desk"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-payroll-w2-ready-jan",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Year-End Payroll Complete: Employee W-2s & 1099-NECs Filed!",
+    "subject": "Year-End Payroll Complete: Employee W-2s & 1099-NECs Filed!",
+    "preheader": "SSA/IRS e-filing confirmation + employee self-service portal live.",
+    "description": "FILED WITH IRS ✓: SSA/IRS e-filing confirmation + employee self-service portal live.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-payroll-w2-ready-jan"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

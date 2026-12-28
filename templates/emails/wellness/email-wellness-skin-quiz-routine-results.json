@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-skin-quiz-routine-results",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Your Custom AM / PM Barrier-Repair Routine Results",
+    "subject": "Your Custom AM / PM Barrier-Repair Routine Results",
+    "preheader": "Personalized 3-step skincare regimen matched to dry, sensitive skin.",
+    "description": "QUIZ RESULTS: Personalized 3-step skincare regimen matched to dry, sensitive skin.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-skin-quiz-routine-results"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-trades-solar-array-commissioned",
+    "kind": "email",
+    "category": "trades",
+    "title": "Solar + Battery Commissioned: Producing Clean kW Now!",
+    "subject": "Solar + Battery Commissioned: Producing Clean kW Now!",
+    "preheader": "Turnkey completion packet with monitoring app login & tax-credit docs.",
+    "description": "GENERATING ✓: Turnkey completion packet with monitoring app login & tax-credit docs.",
+    "tags": [
+      "trades",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "trades-solar-array-commissioned"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

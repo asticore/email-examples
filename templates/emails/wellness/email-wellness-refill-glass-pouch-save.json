@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-wellness-refill-glass-pouch-save",
+    "kind": "email",
+    "category": "wellness",
+    "title": "Time to Refill Your Glass Serum Bottle? Save 20% + Zero Plastic",
+    "subject": "Time to Refill Your Glass Serum Bottle? Save 20% + Zero Plastic",
+    "preheader": "Compostable refill pouch replenishment saving 82% packaging weight.",
+    "description": "REFILL -20%: Compostable refill pouch replenishment saving 82% packaging weight.",
+    "tags": [
+      "wellness",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-luxury-framed-crest"
+    },
+    {
+      "$section": "wellness-refill-glass-pouch-save"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}

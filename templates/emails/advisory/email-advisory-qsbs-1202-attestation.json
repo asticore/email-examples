@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-advisory-qsbs-1202-attestation",
+    "kind": "email",
+    "category": "advisory",
+    "title": "Section 1202 QSBS Eligibility Memo Archived for Your Equity",
+    "subject": "Section 1202 QSBS Eligibility Memo Archived for Your Equity",
+    "preheader": "5-year capital-gains exclusion documentation packet for founders/early staff.",
+    "description": "QSBS VERIFIED: 5-year capital-gains exclusion documentation packet for founders/early staff.",
+    "tags": [
+      "advisory",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    {
+      "$section": "advisory-qsbs-1202-attestation"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-fintech-fdic-regulatory"
+    }
+  ]
+}

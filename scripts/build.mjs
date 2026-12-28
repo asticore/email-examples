@@ -91,6 +91,8 @@ function wrapEmailDoc(innerRows, title = 'Email Template', preheader = '', opts 
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="x-apple-disable-message-reformatting" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="supported-color-schemes" content="light dark" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>${safeTitle}</title>
   <!--[if mso]>
@@ -108,10 +110,17 @@ function wrapEmailDoc(innerRows, title = 'Email Template', preheader = '', opts 
   </style>
   <![endif]-->
   <style type="text/css">
+    :root { color-scheme: light dark; supported-color-schemes: light dark; }
     body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
     table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
     img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
     body { margin: 0 !important; padding: 0 !important; width: 100% !important; }
+    .em-acc-chk { display: none !important; mso-hide: all; }
+    .em-acc-chk:checked + label + .em-acc-body { display: block !important; max-height: 600px !important; }
+    @media (prefers-color-scheme: dark) {
+      body, table.em-bg-outer { background-color: #0f172a !important; }
+      table.em-wrap { background-color: #1e293b !important; border-color: #334155 !important; }
+    }
     @media only screen and (max-width: 620px) {
       table.em-wrap { width: 100% !important; max-width: 100% !important; }
       td.em-outer { padding: 10px 6px !important; }
@@ -261,7 +270,9 @@ for (const [slug, { data }] of rawBySlug) {
   const plainText = htmlToPlainText(rowHtml, m.kind === 'email' ? subject : '', m.kind === 'email' ? preheader : '');
 
   const tokensUsed = [...new Set([...standaloneTokenized.matchAll(/\{\{color\.([\w]+)\}\}/g)].map((x) => x[1]))].sort();
+  const variablesUsed = [...new Set([...standaloneTokenized.matchAll(/\{\{((?!color\.)[a-zA-Z0-9_.]+)\}\}/g)].map((x) => x[1]))].sort();
   const hasVml = /\[if mso\]/i.test(rowHtml);
+  const hasMicrodata = /itemscope|schema\.org/i.test(rowHtml);
   const isResponsive = /em-stack/.test(rowHtml);
 
   const itemJson = {
@@ -280,8 +291,11 @@ for (const [slug, { data }] of rawBySlug) {
       tags: m.tags || [m.category],
       ...(sectionsUsed && sectionsUsed.length ? { sections: sectionsUsed } : {}),
       tokens: tokensUsed,
+      ...(variablesUsed.length ? { variables: variablesUsed } : {}),
       html5Free: true,
       hasPlainText: true,
+      darkModeMeta: true,
+      ...(hasMicrodata ? { gmailMicrodata: true } : {}),
       outlookVml: hasVml,
       responsiveStack: isResponsive,
       layout: 'table',
@@ -310,8 +324,11 @@ for (const [slug, { data }] of rawBySlug) {
     tags: m.tags || [m.category],
     ...(sectionsUsed && sectionsUsed.length ? { sections: sectionsUsed } : {}),
     tokens: tokensUsed,
+    ...(variablesUsed.length ? { variables: variablesUsed } : {}),
     html5Free: true,
     hasPlainText: true,
+    darkModeMeta: true,
+    ...(hasMicrodata ? { gmailMicrodata: true } : {}),
     outlookVml: hasVml,
     responsiveStack: isResponsive,
     file: `items/${m.slug}.json`,

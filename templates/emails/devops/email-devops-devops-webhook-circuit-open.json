@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-webhook-circuit-open",
+    "kind": "email",
+    "category": "devops",
+    "title": "[Circuit Open] Endpoint `hooks.partner.io` Tripped 50% Error Guard",
+    "subject": "[Circuit Open] Endpoint `hooks.partner.io` Tripped 50% Error Guard",
+    "preheader": "Paused retries after 400 consecutive 503s — events queued safely 72h.",
+    "description": "PAUSED · SAFE: Paused retries after 400 consecutive 503s — events queued safely 72h.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-webhook-circuit-open"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

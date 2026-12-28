@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-devops-devops-ddos-mitigated-edge",
+    "kind": "email",
+    "category": "devops",
+    "title": "[Edge Shield] Absorbed 1.4M req/s L7 Flood With 0ms Origin Impact",
+    "subject": "[Edge Shield] Absorbed 1.4M req/s L7 Flood With 0ms Origin Impact",
+    "preheader": "Automated WAF rate-limit report confirming origin stayed at 12% CPU.",
+    "description": "MITIGATED ✓: Automated WAF rate-limit report confirming origin stayed at 12% CPU.",
+    "tags": [
+      "devops",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-monospace-dev-console"
+    },
+    {
+      "$section": "devops-devops-ddos-mitigated-edge"
+    },
+    {
+      "$section": "cta-reply-one-two-three"
+    },
+    {
+      "$section": "footer-dark-console-minimal"
+    }
+  ]
+}

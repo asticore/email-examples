@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "slug": "email-seasonal-black-friday-calm",
+    "kind": "email",
+    "category": "seasonal",
+    "title": "One Honest Black Friday Offer: 25% Off + Free Repair",
+    "subject": "One Honest Black Friday Offer: 25% Off + Free Repair",
+    "preheader": "Same fair price all weekend — 5% donated to CleanWater.",
+    "description": "BLACK FRIDAY: Same fair price all weekend — 5% donated to CleanWater.",
+    "tags": [
+      "seasonal",
+      "vertical",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-centered-nav-row"
+    },
+    {
+      "$section": "seasonal-black-friday-calm"
+    },
+    {
+      "$section": "social-trust-badges-strip"
+    },
+    {
+      "$section": "footer-ecommerce-care-guarantees"
+    }
+  ]
+}
