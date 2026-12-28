@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "slug": "rtl-korean-order-kakao-delivery",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Korean CJK dawn-delivery order confirmation (lang=\"ko\")",
+    "description": "Malgun-Gothic / Apple-SD CJK-safe Korean early-morning delivery card.",
+    "tags": [
+      "rtl",
+      "international",
+      "ko",
+      "cjk"
+    ],
+    "lang": "ko"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"left\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;line-height:1.8;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">새벽배송 주문 확인 안내 (#ORD-KR-9041)</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">내일 오전 7시 전 문 앞에 보냉백으로 안전하게 배송될 예정입니다. 공동현관 출입방법이 저장되어 있습니다.</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-left:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">결제 금액: 48,500원 (무료배송)</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-korean-order-kakao-delivery\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">실시간 배송 조회</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-korean-order-kakao-delivery\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">실시간 배송 조회</a>\n<!--<![endif]-->\n  </td></tr>"
+}

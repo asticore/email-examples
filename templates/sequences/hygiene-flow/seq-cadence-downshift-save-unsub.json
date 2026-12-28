@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-cadence-downshift-save-unsub",
+    "kind": "sequence",
+    "category": "hygiene-flow",
+    "title": "3-Step Inbox-Fatigue Rescue → Reader Census → Annual Anthology",
+    "description": "Prevents rage-spam-clicks by letting busy readers downshift to monthly or EPUB anthology. (3 automated steps: High Volume → Annual → Year-End).",
+    "tags": [
+      "hygiene-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "High Volume",
+      "trigger": "Switch to Fridays/Monthly",
+      "emailSlug": "email-fb-cadence-reengagement"
+    },
+    {
+      "delay": "Annual",
+      "trigger": "2-min reader topic census",
+      "emailSlug": "email-fb-annual-reader-census"
+    },
+    {
+      "delay": "Year-End",
+      "trigger": "Offline E-Ink 12-essay EPUB",
+      "emailSlug": "email-med-annual-highlights-zine"
+    }
+  ]
+}

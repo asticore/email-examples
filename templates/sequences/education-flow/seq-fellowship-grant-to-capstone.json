@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-fellowship-grant-to-capstone",
+    "kind": "sequence",
+    "category": "education-flow",
+    "title": "3-Step $800 Fellow Grant → Peer Code Review → Faculty Critique",
+    "description": "Admissions scholarship to peer-reviewed capstone showcase arc. (3 automated steps: Admitted → Week 5 → Week 6).",
+    "tags": [
+      "education-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Admitted",
+      "trigger": "$800 Fellow Tuition Grant",
+      "emailSlug": "email-edu-scholarship-approved"
+    },
+    {
+      "delay": "Week 5",
+      "trigger": "2 peer reviews (3.9/4.0 avg)",
+      "emailSlug": "email-edu-peer-reviews-ready"
+    },
+    {
+      "delay": "Week 6",
+      "trigger": "Marcus Chen inline critique",
+      "emailSlug": "email-edu-capstone-feedback-ready"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "widget-git-unified-diff-box",
+    "kind": "section",
+    "category": "widgets",
+    "title": "Monospace unified git diff code review widget",
+    "description": "Color-safe `-` removed and `+` added table lines for developer migration emails.",
+    "tags": [
+      "widgets",
+      "diff",
+      "code",
+      "git"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};\">\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};font-family:'Courier New',Courier,monospace;font-size:12px;\">\n    <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\"><td style=\"padding:8px 12px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">src/client.ts &middot; 1-Line v3 Endpoint Upgrade</td></tr>\n    <tr bgcolor=\"{{color.bg}}\"><td style=\"padding:6px 12px;color:{{color.muted}};\">- const url = &quot;https://api.tensor.dev/v1/events&quot;;</td></tr>\n    <tr bgcolor=\"{{color.surface2}}\"><td style=\"padding:6px 12px;color:{{color.primary}};font-weight:bold;\">+ const url = &quot;https://api.tensor.dev/v3/ingest&quot;;</td></tr>\n  </table>\n</td></tr>"
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-incident-transparency-trust-arc",
+    "kind": "sequence",
+    "category": "hygiene-flow",
+    "title": "3-Step P1 Ack → CEO Plain Ownership + Auto-Credit → Full RCA",
+    "description": "Turns an operational outage into deeper customer trust through radical candor. (3 automated steps: +4 Minutes → +2 Hours → +24 Hours).",
+    "tags": [
+      "hygiene-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "+4 Minutes",
+      "trigger": "P1 war-room bridge open",
+      "emailSlug": "email-sup-p1-warroom-bridge"
+    },
+    {
+      "delay": "+2 Hours",
+      "trigger": "CEO plain note + $49 credit",
+      "emailSlug": "email-plain-ceo-outage-ownership"
+    },
+    {
+      "delay": "+24 Hours",
+      "trigger": "Full engineering postmortem",
+      "emailSlug": "email-chg-postmortem-inc204"
+    }
+  ]
+}

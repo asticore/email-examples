@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-wedding-guest-full-journey",
+    "kind": "sequence",
+    "category": "event-flow",
+    "title": "4-Step Save-the-Date → Formal RSVP → Friday Welcome → Thank-You",
+    "description": "Complete personal wedding guest communication arc from 9-month heads-up to gift note. (4 automated steps: -9 Months → -10 Weeks → -48 Hours → +3 Weeks).",
+    "tags": [
+      "event-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-9 Months",
+      "trigger": "Lisbon/Seattle Save the Date",
+      "emailSlug": "email-inv-savethedate-lisbon27"
+    },
+    {
+      "delay": "-10 Weeks",
+      "trigger": "Formal RSVP & entrée choice",
+      "emailSlug": "email-inv-wedding-formal-oct17"
+    },
+    {
+      "delay": "-48 Hours",
+      "trigger": "Friday harbor welcome dinner",
+      "emailSlug": "email-inv-rehearsal-harbor-welcome"
+    },
+    {
+      "delay": "+3 Weeks",
+      "trigger": "Personal Dutch-oven thank-you",
+      "emailSlug": "email-inv-wedding-thankyou-dutchoven"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "slug": "email-gov-business-license-due",
+    "kind": "email",
+    "category": "government",
+    "title": "Fast 2-Minute Annual Business License Renewal Open",
+    "subject": "30-Day Reminder: Renew City Business License by June 30 (2 Mins)",
+    "preheader": "UBI #604-882-190 — $0 fee if annual gross under $100,000.",
+    "description": "City Finance: UBI #604-882-190 — $0 fee if annual gross under $100,000.",
+    "tags": [
+      "government",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-brand-pill-badge"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:0.8px;\">City Finance</div>\n    <h2 style=\"margin:7px 0 10px 0;font-size:21px;line-height:28px;color:{{color.text}};\">Fast 2-Minute Annual Business License Renewal Open</h2>\n    <p style=\"margin:0 0 15px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Zero paper forms — file directly with your saved entity profile.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:16px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;border-right:1px solid {{color.border}};\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Entity</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:3px;\">Northstar Labs LLC</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Due Date</div><div style=\"font-size:13px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">June 30, 2026 (Avoid late fee)</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/em/email-gov-business-license-due\" style=\"height:40px;v-text-anchor:middle;width:198px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Open Details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/em/email-gov-business-license-due\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Open Details</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "government-building-permit-issued"
+    },
+    {
+      "$section": "footer-minimal-transactional"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-hands-on-workshop-lab-flow",
+    "kind": "sequence",
+    "category": "event-flow",
+    "title": "4-Step Hands-On Coding Workshop Prep → Live → Condensed Replay",
+    "description": "Ensures attendees clone Docker starter repo 48h early so workshop time is 100% building. (4 automated steps: -48 Hours → -15 Minutes → +1 Hour → No-Show Branch).",
+    "tags": [
+      "event-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-48 Hours",
+      "trigger": "10m Docker pre-work repo",
+      "emailSlug": "email-event-workshop-prep-48h"
+    },
+    {
+      "delay": "-15 Minutes",
+      "trigger": "Stage room open",
+      "emailSlug": "email-event-15m-starting-now"
+    },
+    {
+      "delay": "+1 Hour",
+      "trigger": "1-click depth rating + slides",
+      "emailSlug": "email-fb-webinar-post-poll"
+    },
+    {
+      "delay": "No-Show Branch",
+      "trigger": "6-minute pure-demo edit",
+      "emailSlug": "email-drip-webinar-followup-noshow"
+    }
+  ]
+}

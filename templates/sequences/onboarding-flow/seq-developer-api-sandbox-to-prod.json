@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-developer-api-sandbox-to-prod",
+    "kind": "sequence",
+    "category": "onboarding-flow",
+    "title": "4-Step Developer API Sandbox-to-Production Flow",
+    "description": "Guides engineers from test API key generation through webhook verification and live cutover. (4 automated steps: Immediate → +24 Hours → Day 4 → Day 10).",
+    "tags": [
+      "onboarding-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "Developer signup",
+      "emailSlug": "email-welcome-developer-sandbox"
+    },
+    {
+      "delay": "+24 Hours",
+      "trigger": "First cURL ping tip",
+      "emailSlug": "email-plain-founder-personal-hi"
+    },
+    {
+      "delay": "Day 4",
+      "trigger": "Staging health 100% OK",
+      "emailSlug": "email-saas-sandbox-to-prod-nudge"
+    },
+    {
+      "delay": "Day 10",
+      "trigger": "Custom TLS domain live",
+      "emailSlug": "email-saas-custom-domain-live"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-marathon-runner-race-week",
+    "kind": "sequence",
+    "category": "event-flow",
+    "title": "3-Step Race Bib Expo QR → Weather Start → Official PR Splits",
+    "description": "Endurance race event sequence from Friday packet pickup to Sunday chip-timed certificate. (3 automated steps: -3 Days → Finish Line → +48 Hours).",
+    "tags": [
+      "event-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-3 Days",
+      "trigger": "Bib #4819 & Corral Wave A",
+      "emailSlug": "email-spt-marathon-bib4819-pass"
+    },
+    {
+      "delay": "Finish Line",
+      "trigger": "1:34:18 PR splits + 4 photos",
+      "emailSlug": "email-spt-finisher-pr-13418"
+    },
+    {
+      "delay": "+48 Hours",
+      "trigger": "Cedar sauna & cold plunge recovery",
+      "emailSlug": "email-spt-contrast-sauna-pin"
+    }
+  ]
+}

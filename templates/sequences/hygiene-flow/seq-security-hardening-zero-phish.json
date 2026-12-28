@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-security-hardening-zero-phish",
+    "kind": "sequence",
+    "category": "hygiene-flow",
+    "title": "4-Step SMS-Removal → Passkey → Hardware YubiKey → Backup Codes Flow",
+    "description": "Eliminates SIM-swap and phishing risk while educating users on authentic sender cues. (4 automated steps: Step 1 → Step 2 → Step 3 → Step 4).",
+    "tags": [
+      "hygiene-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Step 1",
+      "trigger": "Enroll biometric Passkey",
+      "emailSlug": "email-sec-passkey-enrolled"
+    },
+    {
+      "delay": "Step 2",
+      "trigger": "Register backup YubiKey 5C",
+      "emailSlug": "email-sec-yubikey-enrolled"
+    },
+    {
+      "delay": "Step 3",
+      "trigger": "Save offline recovery codes",
+      "emailSlug": "email-sec-2fa-backup-generated"
+    },
+    {
+      "delay": "Step 4",
+      "trigger": "Disable legacy SMS fallback",
+      "emailSlug": "email-sec-recovery-phone-removed"
+    }
+  ]
+}

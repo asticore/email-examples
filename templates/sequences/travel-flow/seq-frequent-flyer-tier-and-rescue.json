@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-frequent-flyer-tier-and-rescue",
+    "kind": "sequence",
+    "category": "travel-flow",
+    "title": "3-Step Welcome 2.5k Bonus → Silver Earned → 60d Points Rescue",
+    "description": "Airline loyalty program flow keeping miles active without surprise expiration. (3 automated steps: Enrolled → 25k Miles → -60d Idle).",
+    "tags": [
+      "travel-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Enrolled",
+      "trigger": "Free messaging Wi-Fi Flight 1",
+      "emailSlug": "email-welcome-frequent-flyer-enrolled"
+    },
+    {
+      "delay": "25k Miles",
+      "trigger": "Premier Silver + Group 2 live",
+      "emailSlug": "email-loy-airline-silver-earned"
+    },
+    {
+      "delay": "-60d Idle",
+      "trigger": "$5 charity extends 28k pts 2yr",
+      "emailSlug": "email-trv-miles-expiry-rescue"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-video-minicourse-lead-nurture",
+    "kind": "sequence",
+    "category": "education-flow",
+    "title": "3-Step Ungated Benchmark PDF → Cost Sheet → 4m Webhook Video",
+    "description": "Zero-sleaze technical education drip offering real code and spreadsheets. (3 automated steps: Immediate → Day 3 → Day 6).",
+    "tags": [
+      "education-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "44p FinOps & DB PDF (0 gate)",
+      "emailSlug": "email-med-whitepaper-benchmark-26"
+    },
+    {
+      "delay": "Day 3",
+      "trigger": "Editable NAT/RDS cost sheet",
+      "emailSlug": "email-drip-lead-ebook-followup1"
+    },
+    {
+      "delay": "Day 6",
+      "trigger": "4-min idempotent webhook lab",
+      "emailSlug": "email-med-3part-video-course-p1"
+    }
+  ]
+}

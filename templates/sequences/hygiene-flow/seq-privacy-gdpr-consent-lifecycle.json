@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-privacy-gdpr-consent-lifecycle",
+    "kind": "sequence",
+    "category": "hygiene-flow",
+    "title": "3-Step Strict Privacy Opt-Out → Annual GLBA → DSAR Erasure Flow",
+    "description": "Complete regulatory privacy lifecycle with machine-verifiable receipts. (3 automated steps: Preference Set → Annual → On Closure).",
+    "tags": [
+      "hygiene-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Preference Set",
+      "trigger": "Zero-analytics receipt",
+      "emailSlug": "email-leg-cookie-audit-confirmed"
+    },
+    {
+      "delay": "Annual",
+      "trigger": "Zero data-selling charter",
+      "emailSlug": "email-leg-annual-privacy-glba"
+    },
+    {
+      "delay": "On Closure",
+      "trigger": "Verified GDPR Art.17 erasure",
+      "emailSlug": "email-leg-dsar-deletion-cert"
+    }
+  ]
+}

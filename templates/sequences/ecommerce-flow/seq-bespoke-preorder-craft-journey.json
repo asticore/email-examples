@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-bespoke-preorder-craft-journey",
+    "kind": "sequence",
+    "category": "ecommerce-flow",
+    "title": "4-Step Pre-Order Deposit → Monogram Proof → Kiln Note → Delivery",
+    "description": "High-trust maker transparency sequence eliminating pre-order buyer anxiety. (4 automated steps: Day 0 → Engrave Day → QC Refire → Delivered).",
+    "tags": [
+      "ecommerce-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 0",
+      "trigger": "Batch #04 CNC update",
+      "emailSlug": "email-ecom-preorder-production-update"
+    },
+    {
+      "delay": "Engrave Day",
+      "trigger": "4h monogram proof check",
+      "emailSlug": "email-ecom-monogram-proof-check"
+    },
+    {
+      "delay": "QC Refire",
+      "trigger": "Honest maker 2-day upgrade",
+      "emailSlug": "email-plain-kiln-delay-maker"
+    },
+    {
+      "delay": "Delivered",
+      "trigger": "Photo proof on porch",
+      "emailSlug": "email-shipping-delivered-proof"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-enterprise-poc-to-closed-won",
+    "kind": "sequence",
+    "category": "b2b-flow",
+    "title": "5-Step Enterprise PoC → InfoSec SOC2 → Quote → eSign → Wire Paid",
+    "description": "End-to-end B2B enterprise deal room sequence unblocking security and procurement. (5 automated steps: PoC Day 4 → Day 8 → Day 12 → Day 15 → Wire Settled).",
+    "tags": [
+      "b2b-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "PoC Day 4",
+      "trigger": "6/10 benchmarks passed",
+      "emailSlug": "email-drip-b2b-eval-day4-architecture"
+    },
+    {
+      "delay": "Day 8",
+      "trigger": "Self-serve SOC 2 + pen-test",
+      "emailSlug": "email-b2b-pentest-report-ready"
+    },
+    {
+      "delay": "Day 12",
+      "trigger": "Net-30 Enterprise Quote #418",
+      "emailSlug": "email-b2b-enterprise-proposal"
+    },
+    {
+      "delay": "Day 15",
+      "trigger": "Redlines agreed → eSign MSA",
+      "emailSlug": "email-b2b-contract-esign-ready"
+    },
+    {
+      "delay": "Wire Settled",
+      "trigger": "150 seats active thru 2027",
+      "emailSlug": "email-b2b-wire-ach-remittance-match"
+    }
+  ]
+}

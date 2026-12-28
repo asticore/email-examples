@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-ambassador-referral-4tier-loop",
+    "kind": "sequence",
+    "category": "loyalty-flow",
+    "title": "4-Step 1-Away Nudge → Tote Unlocked → 2x Weekend → $75 Bill Offset",
+    "description": "Word-of-mouth referral engine rewarding advocates with gear and automatic bill credits. (4 automated steps: 2 Shares → 3 Referrals → Special Event → Pre-Invoice).",
+    "tags": [
+      "loyalty-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "2 Shares",
+      "trigger": "1 share from Sunday archive",
+      "emailSlug": "email-loy-newsletter-1away-sunday"
+    },
+    {
+      "delay": "3 Referrals",
+      "trigger": "18oz Canvas Tote ($0 ship)",
+      "emailSlug": "email-loy-ambassador-tote-unlocked"
+    },
+    {
+      "delay": "Special Event",
+      "trigger": "48h Give $50 / Get $50 boost",
+      "emailSlug": "email-loy-2x-referral-48hours"
+    },
+    {
+      "delay": "Pre-Invoice",
+      "trigger": "1-click apply -$75 to June bill",
+      "emailSlug": "email-loy-unclaimed-75-invoice"
+    }
+  ]
+}

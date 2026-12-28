@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-nonprofit-donor-stewardship-arc",
+    "kind": "sequence",
+    "category": "loyalty-flow",
+    "title": "4-Step IRS Receipt + Match → Well GPS Live → Zero-Ask Video → Annual PDF",
+    "description": "High-trust charitable donor journey proving 100% field accountability. (4 automated steps: Immediate → +45 Days → +90 Days → January).",
+    "tags": [
+      "loyalty-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "501(c)(3) receipt + 1:1 match",
+      "emailSlug": "email-npo-official-tax-receipt"
+    },
+    {
+      "delay": "+45 Days",
+      "trigger": "GPS -1.8041 Well #118 flowing!",
+      "emailSlug": "email-npo-well-gps-completed"
+    },
+    {
+      "delay": "+90 Days",
+      "trigger": "Zero-ask 90s village thank-you",
+      "emailSlug": "email-npo-no-ask-gratitude"
+    },
+    {
+      "delay": "January",
+      "trigger": "1-PDF annual tax summary",
+      "emailSlug": "email-npo-annual-tax-summary"
+    }
+  ]
+}

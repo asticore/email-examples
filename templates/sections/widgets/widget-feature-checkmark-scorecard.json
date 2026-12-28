@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "widget-feature-checkmark-scorecard",
+    "kind": "section",
+    "category": "widgets",
+    "title": "Vendor A vs Us pure-HTML checkmark matrix",
+    "description": "4-row competitive comparison table using clean HTML checkmarks and dashes.",
+    "tags": [
+      "widgets",
+      "widget",
+      "pure-html",
+      "table"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;\">\n      <tr><td style=\"padding:12px 16px 6px 16px;font-size:13px;font-weight:bold;color:{{color.text}};\">Vendor A vs Us pure-HTML checkmark matrix</td></tr>\n      <tr><td style=\"padding:6px 16px 14px 16px;\"><div style=\"padding:10px 12px;background-color:{{color.surface}};border:1px solid {{color.primary}};font-family:'Courier New',Courier,monospace;font-size:12px;font-weight:bold;color:{{color.primary}};text-align:center;\">Self-Serve SOC 2: ✓ vs —  |  0% Egress Markup: ✓ vs $0.09/GB</div></td></tr>\n    </table>\n  </td></tr>"
+}

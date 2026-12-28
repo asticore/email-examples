@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Email Examples — 1,500+ Non-HTML5 Table Templates &amp; Deliverability Guide</title>
+  <title>Email Examples — 1,900+ Non-HTML5 Table Templates, Signatures &amp; Flows</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/asticore/shine@main/dist/shine.min.css">
   <style>
     .site-header { position: sticky; top: 0; z-index: 20; background: var(--sh-bg, #fff); border-bottom: 1px solid var(--sh-border, #e2e8f0); }
@@ -16,10 +16,11 @@
     .preview-wrap iframe { position: absolute; top: 0; left: 0; width: 640px; height: 480px; border: 0; transform-origin: top left; pointer-events: none; background: #fff; opacity: 0; transition: opacity .16s ease; }
     .preview-wrap iframe.is-ready { opacity: 1; }
     .inbox-bar { border: 1px solid var(--sh-border, #e2e8f0); background: var(--sh-surface-2, #f8fafc); border-radius: 8px; padding: 10px 12px; font-size: 13px; line-height: 1.45; }
+    .flow-bar { border: 1px solid var(--sh-border, #e2e8f0); background: var(--sh-surface-2, #eef2ff); border-radius: 8px; padding: 10px 12px; }
     .modal-preview { background: var(--sh-surface-2, #eef2ff); border: 1px solid var(--sh-border, #e2e8f0); border-radius: 10px; padding: 14px; display: flex; justify-content: center; overflow: auto; }
     .modal-frame { width: 640px; max-width: 100%; height: 540px; border: 1px solid var(--sh-border, #cbd5e1); border-radius: 6px; background: #fff; transition: width .2s ease; }
     .modal-frame.is-mobile { width: 375px; max-width: 375px; box-sizing: content-box; border: 10px solid #0f172a; border-radius: 26px; height: 600px; }
-    .code-box { max-height: 260px; overflow: auto; font-size: 12px; line-height: 1.5; padding: 12px; border-radius: 8px; background: var(--sh-surface-2,#f1f5f9); border: 1px solid var(--sh-border,#e2e8f0); margin: 0; white-space: pre; }
+    .code-box { max-height: 260px; overflow: auto; font-size: 12px; line-height: 1.5; padding: 12px; border-radius: 8px; background: var(--sh-surface-2,#f1f5f9); border: 1px solid var(--sh-border,#e2e8f0); margin: 0; white-space: pre-wrap; word-break: break-word; }
     .sec-chip { cursor: pointer; }
     .tip-callout { border: 2px solid var(--sh-primary, #4f46e5); background: var(--sh-surface-2, #eef2ff); border-radius: 10px; padding: 14px 16px; }
     .tip-box { border: 1px solid var(--sh-border, #e2e8f0); border-radius: 8px; padding: 12px 14px; background: var(--sh-surface, #fff); }
@@ -39,7 +40,7 @@
         <div class="flex flex-wrap items-center gap-2">
           <span class="font-bold text-lg">Email Examples</span>
           <span id="total-badge" class="badge tone-primary">Loading…</span>
-          <span class="badge badge-outline">Non-HTML5 · Table Layout · 600px</span>
+          <span class="badge badge-outline">Non-HTML5 · Table Layout · Plain-Text MIME</span>
         </div>
         <div class="flex flex-wrap items-center gap-2">
           <button id="spam-guide-btn" type="button" class="btn btn-sm" style="background:var(--sh-primary,#4f46e5);color:#fff;border-color:transparent">Avoid Spam Filters · Tips</button>
@@ -62,18 +63,19 @@
     <div class="flex flex-wrap items-center justify-between gap-3">
       <div>
         <h1 class="text-3xl font-bold">Email Template Library</h1>
-        <p class="text-muted">1,500+ XHTML 1.0 Transitional table sections &amp; full emails — inline CSS, Outlook VML buttons, 620px mobile stacking, zero HTML5 tags.</p>
+        <p class="text-muted">XHTML 1.0 Transitional table sections, paste-in signatures, full emails &amp; multi-step automation flows — inline CSS, VML, RTL &amp; plain-text MIME.</p>
       </div>
-      <div id="kind-pills" class="cluster" style="gap:.5rem">
+      <div id="kind-pills" class="cluster" style="gap:.45rem">
         <button type="button" class="btn btn-sm" data-kind="all">All</button>
         <button type="button" class="btn btn-sm btn-outline" data-kind="section">Sections</button>
         <button type="button" class="btn btn-sm btn-outline" data-kind="email">Full Emails</button>
+        <button type="button" class="btn btn-sm btn-outline" data-kind="sequence">Flows</button>
       </div>
     </div>
 
     <div class="flex flex-wrap items-center justify-between gap-2">
       <div class="flex flex-wrap items-center gap-2" style="flex:1; min-width:260px">
-        <input id="search-input" class="input input-sm" style="max-width:300px; flex:1" type="search" placeholder="Search plain letter, insurance, EV, boarding pass, NPS…">
+        <input id="search-input" class="input input-sm" style="max-width:300px; flex:1" type="search" placeholder="Search signature, flow, RTL, ticket, wedding, PO…">
         <select id="category-select" class="select input-sm" style="max-width:270px">
           <option value="all">All categories</option>
         </select>
@@ -190,12 +192,12 @@
           </ul>
         </div>
         <div class="tip-box stack" style="gap:.35rem">
-          <strong class="text-sm">5. HTML &amp; List Hygiene Rules</strong>
+          <strong class="text-sm">5. HTML, Plain-Text MIME &amp; List Hygiene</strong>
           <ul class="text-xs text-muted" style="margin:0; padding-left:1.1rem; line-height:1.65">
-            <li><strong>60%+ Real Text to Image Ratio:</strong> Never send a single giant flyer image — filters treat image-only emails with little text as spam.</li>
+            <li><strong>Always Ship Plain-Text MIME:</strong> Every item here now exports a matched <code>Plain Text (MIME)</code> companion for <code>multipart/alternative</code>.</li>
+            <li><strong>60%+ Real Text to Image Ratio:</strong> Never send a single giant flyer image — filters flag image-only emails with little text.</li>
             <li><strong>Never Use Public URL Shorteners:</strong> <code>bit.ly</code> and <code>tinyurl</code> share domains with scammers; always link your own verified domain.</li>
-            <li><strong>Keep HTML Under 102 KB &amp; Include Plain-Text:</strong> Prevents Gmail clipping and satisfies <code>multipart/alternative</code> checks.</li>
-            <li><strong>90-Day Sunset Hygiene:</strong> Pause unengaged 90-day non-openers (use our <em>Lifecycle Drip &amp; Sunset</em> or <em>Plain-Style</em> templates).</li>
+            <li><strong>90-Day Sunset Hygiene:</strong> Pause 90-day non-openers (see our <em>Double Opt-In &amp; 90d Sunset Flows</em>).</li>
           </ul>
         </div>
       </div>
@@ -211,6 +213,14 @@
       <form method="dialog"><button type="submit" class="btn-close" aria-label="Close"></button></form>
     </div>
     <div class="modal-body stack" style="gap:.9rem">
+      <div id="modal-flow-bar" class="flow-bar stack" style="gap:.45rem" hidden>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-bold" style="text-transform:uppercase;color:var(--sh-primary,#4f46e5)">Automation Sequence Steps</span>
+          <span id="modal-flow-trigger" class="text-xs text-muted"></span>
+        </div>
+        <div id="modal-flow-steps" class="cluster" style="gap:.35rem"></div>
+      </div>
+
       <div id="modal-inbox" class="inbox-bar" hidden>
         <div><strong>Subject:</strong> <span id="modal-subject"></span></div>
         <div class="text-muted"><strong>Preheader:</strong> <span id="modal-preheader"></span></div>
@@ -231,7 +241,7 @@
       <p id="modal-desc" class="text-sm"></p>
 
       <div id="modal-sections-wrap" class="flex flex-wrap items-center gap-1" hidden>
-        <span class="text-xs font-semibold text-muted">Composed sections:</span>
+        <span id="modal-sections-label" class="text-xs font-semibold text-muted">Composed sections:</span>
         <div id="modal-sections" class="cluster" style="gap:.3rem"></div>
       </div>
 
@@ -239,12 +249,14 @@
         <div class="flex flex-wrap items-center gap-2">
           <button id="copy-html" type="button" class="btn btn-sm">Copy Full HTML</button>
           <button id="copy-rows" type="button" class="btn btn-sm btn-outline">Copy Table Rows</button>
+          <button id="copy-plain" type="button" class="btn btn-sm btn-outline">Copy Plain Text</button>
           <button id="copy-json" type="button" class="btn btn-sm btn-outline">Copy JSON</button>
           <a id="open-html" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener">Open HTML</a>
         </div>
-        <div id="code-tabs" class="flex items-center gap-1">
+        <div id="code-tabs" class="flex flex-wrap items-center gap-1">
           <button type="button" class="btn btn-xs" data-code="full">Full XHTML</button>
           <button type="button" class="btn btn-xs btn-outline" data-code="rows">Rows (&lt;tr&gt;)</button>
+          <button type="button" class="btn btn-xs btn-outline" data-code="plain">Plain Text (MIME)</button>
           <button type="button" class="btn btn-xs btn-outline" data-code="json">JSON</button>
         </div>
       </div>
@@ -294,7 +306,8 @@
       device: 'desktop',
       codeView: 'full',
       active: null,
-      activeData: null
+      activeData: null,
+      activeStepIdx: 0
     };
 
     const cache = new Map();
@@ -325,17 +338,22 @@
       modal: document.getElementById('item-modal'),
       modalTitle: document.getElementById('modal-title'),
       modalMeta: document.getElementById('modal-meta'),
+      modalFlowBar: document.getElementById('modal-flow-bar'),
+      modalFlowTrigger: document.getElementById('modal-flow-trigger'),
+      modalFlowSteps: document.getElementById('modal-flow-steps'),
       modalInbox: document.getElementById('modal-inbox'),
       modalSubject: document.getElementById('modal-subject'),
       modalPreheader: document.getElementById('modal-preheader'),
       modalBadges: document.getElementById('modal-badges'),
       modalDesc: document.getElementById('modal-desc'),
       modalSectionsWrap: document.getElementById('modal-sections-wrap'),
+      modalSectionsLabel: document.getElementById('modal-sections-label'),
       modalSections: document.getElementById('modal-sections'),
       modalFrame: document.getElementById('modal-frame'),
       modalCode: document.getElementById('modal-code'),
       copyHtml: document.getElementById('copy-html'),
       copyRows: document.getElementById('copy-rows'),
+      copyPlain: document.getElementById('copy-plain'),
       copyJson: document.getElementById('copy-json'),
       openHtml: document.getElementById('open-html'),
       codeTabs: document.getElementById('code-tabs'),
@@ -439,10 +457,12 @@
     function updateKindCounts() {
       const secCount = state.items.filter((i) => i.kind === 'section').length;
       const emCount = state.items.filter((i) => i.kind === 'email').length;
+      const seqCount = state.items.filter((i) => i.kind === 'sequence').length;
       const labels = {
         all: `All (${state.items.length})`,
         section: `Sections (${secCount})`,
         email: `Full Emails (${emCount})`,
+        sequence: `Flows (${seqCount})`,
       };
       for (const btn of els.kindPills.querySelectorAll('button[data-kind]')) {
         btn.textContent = labels[btn.dataset.kind] || btn.textContent;
@@ -450,8 +470,7 @@
     }
 
     function updateCategories() {
-      const secMap = new Map();
-      const emMap = new Map();
+      const groups = { section: new Map(), email: new Map(), sequence: new Map() };
       const labels = new Map();
 
       for (const item of state.items) {
@@ -460,8 +479,8 @@
         if (state.onlyVml && !item.outlookVml) continue;
         const key = `${item.kind}:${item.category}`;
         labels.set(key, item.categoryLabel || item.category);
-        if (item.kind === 'section') secMap.set(key, (secMap.get(key) || 0) + 1);
-        else emMap.set(key, (emMap.get(key) || 0) + 1);
+        const m = groups[item.kind];
+        if (m) m.set(key, (m.get(key) || 0) + 1);
       }
 
       const prev = state.category;
@@ -469,26 +488,24 @@
       const validValues = new Set(['all']);
 
       if (state.kind === 'all') {
-        if (secMap.size) {
+        const titles = [
+          ['section', `Sections (${groups.section.size} categories)`],
+          ['email', `Full Emails (${groups.email.size} categories)`],
+          ['sequence', `Flows / Sequences (${groups.sequence.size} categories)`],
+        ];
+        for (const [knd, heading] of titles) {
+          const m = groups[knd];
+          if (!m.size) continue;
           const grp = document.createElement('optgroup');
-          grp.label = `Sections (${secMap.size} categories)`;
-          for (const [k, cnt] of [...secMap.entries()].sort((a, b) => labels.get(a[0]).localeCompare(labels.get(b[0])))) {
-            grp.appendChild(new Option(`${labels.get(k)} (${cnt})`, k));
-            validValues.add(k);
-          }
-          els.category.appendChild(grp);
-        }
-        if (emMap.size) {
-          const grp = document.createElement('optgroup');
-          grp.label = `Full Emails (${emMap.size} categories)`;
-          for (const [k, cnt] of [...emMap.entries()].sort((a, b) => labels.get(a[0]).localeCompare(labels.get(b[0])))) {
+          grp.label = heading;
+          for (const [k, cnt] of [...m.entries()].sort((a, b) => labels.get(a[0]).localeCompare(labels.get(b[0])))) {
             grp.appendChild(new Option(`${labels.get(k)} (${cnt})`, k));
             validValues.add(k);
           }
           els.category.appendChild(grp);
         }
       } else {
-        const activeMap = state.kind === 'section' ? secMap : emMap;
+        const activeMap = groups[state.kind] || new Map();
         for (const [k, cnt] of [...activeMap.entries()].sort((a, b) => labels.get(a[0]).localeCompare(labels.get(b[0])))) {
           const shortCat = k.split(':')[1];
           els.category.add(new Option(`${labels.get(k)} (${cnt})`, shortCat));
@@ -568,17 +585,22 @@
         card.className = 'card';
         card.dataset.slug = item.slug;
         const extraBadges = [
+          item.stepCount ? `<span class="badge tone-primary">${item.stepCount}-step flow</span>` : '',
+          item.dir === 'rtl' ? '<span class="badge badge-outline">RTL</span>' : '',
+          item.lang && item.lang !== 'en' ? `<span class="badge badge-outline">${item.lang.toUpperCase()}</span>` : '',
           item.responsiveStack ? '<span class="badge badge-outline">Mobile stack</span>' : '',
           item.outlookVml ? '<span class="badge badge-outline">VML</span>' : ''
         ].filter(Boolean).join('');
-        const subLine = item.kind === 'email' && item.subject
+        const subLine = item.kind === 'sequence' && item.cadenceSummary
+          ? `<div class="text-xs text-muted"><strong>Cadence:</strong> ${item.cadenceSummary.replace(/</g, '&lt;')}</div>`
+          : item.kind === 'email' && item.subject
           ? `<div class="text-xs text-muted"><strong>Subject:</strong> ${item.subject.replace(/</g, '&lt;')}</div>`
           : '';
         card.innerHTML = `
           <div class="preview-wrap"></div>
           <div class="card-body stack" style="gap:.45rem">
             <div class="cluster" style="gap:.35rem">
-              <span class="badge tone-primary">${item.kind}</span>
+              <span class="badge tone-primary">${item.kind === 'sequence' ? 'flow' : item.kind}</span>
               <span class="badge">${item.categoryLabel || item.category}</span>
               ${extraBadges}
             </div>
@@ -620,8 +642,8 @@
         if (state.onlyVml && !i.outlookVml) return false;
         if (q) {
           const hay = [
-            i.slug, i.title, i.subject || '', i.preheader || '',
-            i.description || '', i.category, i.categoryLabel || '',
+            i.slug, i.title, i.subject || '', i.preheader || '', i.cadenceSummary || '',
+            i.description || '', i.category, i.categoryLabel || '', i.lang || '', i.dir || '',
             ...(i.tags || [])
           ].join(' ').toLowerCase();
           if (!hay.includes(q)) return false;
@@ -643,18 +665,69 @@
       appendNextBatch();
     }
 
+    function getActiveStepPayload() {
+      if (!state.activeData) return { html: '', rowHtml: '', plainText: '', subject: '', preheader: '' };
+      if (state.activeData.kind === 'sequence' && Array.isArray(state.activeData.steps) && state.activeData.steps.length) {
+        return state.activeData.steps[state.activeStepIdx] || state.activeData.steps[0];
+      }
+      return {
+        html: state.activeData.html,
+        rowHtml: state.activeData.rowHtml || state.activeData.html,
+        plainText: state.activeData.plainText || '',
+        subject: state.activeData.meta?.subject || '',
+        preheader: state.activeData.meta?.preheader || '',
+      };
+    }
+
     function getActiveCodeText() {
       if (!state.activeData) return '';
-      if (state.codeView === 'rows') return compile(state.activeData.rowHtml || state.activeData.html);
+      const payload = getActiveStepPayload();
+      if (state.codeView === 'rows') return compile(payload.rowHtml || payload.html);
+      if (state.codeView === 'plain') return payload.plainText || state.activeData.plainText || '';
       if (state.codeView === 'json') return JSON.stringify(state.activeData, null, 2);
-      return compile(state.activeData.html);
+      return compile(payload.html);
+    }
+
+    function renderFlowStepBar() {
+      const d = state.activeData;
+      if (!d || d.kind !== 'sequence' || !Array.isArray(d.steps)) {
+        els.modalFlowBar.hidden = true;
+        return;
+      }
+      els.modalFlowBar.hidden = false;
+      const cur = d.steps[state.activeStepIdx] || d.steps[0];
+      els.modalFlowTrigger.textContent = `Trigger: ${cur.trigger} (${cur.delay})`;
+      els.modalFlowSteps.innerHTML = '';
+      d.steps.forEach((st, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'btn btn-xs' + (idx === state.activeStepIdx ? '' : ' btn-outline');
+        b.dataset.stepIndex = String(idx);
+        b.textContent = `Step ${st.step} · ${st.delay}`;
+        b.addEventListener('click', () => {
+          state.activeStepIdx = idx;
+          renderFlowStepBar();
+          updateModalPreview();
+        });
+        els.modalFlowSteps.appendChild(b);
+      });
     }
 
     function updateModalPreview() {
       if (!state.activeData || !state.active) return;
       const item = state.active;
+      const payload = getActiveStepPayload();
       els.modalMeta.textContent = `${item.kind} · ${item.categoryLabel || item.category} · ${state.shade}`;
-      els.modalFrame.srcdoc = compile(state.activeData.html);
+
+      if (payload.subject || payload.preheader || item.subject || item.preheader) {
+        els.modalInbox.hidden = false;
+        els.modalSubject.textContent = payload.subject || item.subject || item.title;
+        els.modalPreheader.textContent = payload.preheader || item.preheader || item.description || '';
+      } else {
+        els.modalInbox.hidden = true;
+      }
+
+      els.modalFrame.srcdoc = compile(payload.html);
       els.modalFrame.classList.toggle('is-mobile', state.device === 'mobile');
       els.devDesk.classList.toggle('btn-outline', state.device === 'mobile');
       els.devMob.classList.toggle('btn-outline', state.device !== 'mobile');
@@ -666,26 +739,26 @@
 
     async function openModal(item) {
       state.active = item;
+      state.activeStepIdx = 0;
       els.modalTitle.textContent = item.title;
       els.modalMeta.textContent = `${item.kind} · ${item.categoryLabel || item.category} · ${state.shade}`;
       els.modalDesc.textContent = item.description || '';
       els.openHtml.href = item.htmlFile;
+      els.modalFlowBar.hidden = true;
 
-      if (item.subject || item.preheader) {
-        els.modalInbox.hidden = false;
-        els.modalSubject.textContent = item.subject || item.title;
-        els.modalPreheader.textContent = item.preheader || item.description || '';
-      } else {
-        els.modalInbox.hidden = true;
-      }
-
-      const badges = ['<span class="badge tone-primary">0 HTML5 tags</span>', '<span class="badge">Table · 600px</span>'];
+      const badges = [
+        '<span class="badge tone-primary">0 HTML5 tags</span>',
+        '<span class="badge">Table · 600px</span>',
+        '<span class="badge badge-outline">Plain-Text MIME</span>'
+      ];
+      if (item.dir === 'rtl') badges.push('<span class="badge badge-outline">dir="rtl"</span>');
       if (item.outlookVml) badges.push('<span class="badge badge-outline">Outlook VML</span>');
       if (item.responsiveStack) badges.push('<span class="badge badge-outline">Mobile stacking</span>');
       els.modalBadges.innerHTML = badges.join('');
 
       if (Array.isArray(item.sections) && item.sections.length) {
         els.modalSectionsWrap.hidden = false;
+        els.modalSectionsLabel.textContent = item.kind === 'sequence' ? 'Linked emails:' : 'Composed sections:';
         els.modalSections.innerHTML = '';
         for (const secSlug of item.sections) {
           const chip = document.createElement('button');
@@ -705,6 +778,7 @@
       els.modalCode.textContent = 'Loading…';
       if (!els.modal.open) els.modal.showModal();
       state.activeData = await fetchItem(item.file);
+      renderFlowStepBar();
       updateModalPreview();
     }
 
@@ -715,13 +789,20 @@
 
     els.copyHtml.addEventListener('click', async () => {
       if (!state.activeData) return;
-      await navigator.clipboard.writeText(compile(state.activeData.html));
+      await navigator.clipboard.writeText(compile(getActiveStepPayload().html));
       flashBtn(els.copyHtml, 'Copy Full HTML');
     });
     els.copyRows.addEventListener('click', async () => {
       if (!state.activeData) return;
-      await navigator.clipboard.writeText(compile(state.activeData.rowHtml || state.activeData.html));
+      const p = getActiveStepPayload();
+      await navigator.clipboard.writeText(compile(p.rowHtml || p.html));
       flashBtn(els.copyRows, 'Copy Table Rows');
+    });
+    els.copyPlain.addEventListener('click', async () => {
+      if (!state.activeData) return;
+      const p = getActiveStepPayload();
+      await navigator.clipboard.writeText(p.plainText || state.activeData.plainText || '');
+      flashBtn(els.copyPlain, 'Copy Plain Text');
     });
     els.copyJson.addEventListener('click', async () => {
       if (!state.activeData) return;

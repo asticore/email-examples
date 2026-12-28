@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-family-pediatric-wellness-loop",
+    "kind": "sequence",
+    "category": "healthcare-flow",
+    "title": "3-Step 4m Milestone Form → Flu Shot Wallet PDF → 0% Payment Plan",
+    "description": "Busy-parent pediatric clinic communication sequence. (3 automated steps: -48 Hours → Post-Visit → Monthly).",
+    "tags": [
+      "healthcare-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-48 Hours",
+      "trigger": "18-month milestone check",
+      "emailSlug": "email-hlth-pediatric-18mo-forms"
+    },
+    {
+      "delay": "Post-Visit",
+      "trigger": "State registry vaccine PDF",
+      "emailSlug": "email-hlth-flu-vaccine-receipt"
+    },
+    {
+      "delay": "Monthly",
+      "trigger": "0% APR HSA installment 2/6",
+      "emailSlug": "email-hlth-payment-plan-receipt"
+    }
+  ]
+}

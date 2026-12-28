@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-api-deprecation-zero-breakage",
+    "kind": "sequence",
+    "category": "b2b-flow",
+    "title": "3-Step 90d API v1 Sunset → Docs Playground → v3.8 GA Cutover",
+    "description": "Migrates developer customers off legacy API endpoints with zero broken production keys. (3 automated steps: -90 Days → -30 Days → GA Cutover).",
+    "tags": [
+      "b2b-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-90 Days",
+      "trigger": "Key `tok_live_91a` codemod",
+      "emailSlug": "email-chg-v1-api-sunset-90d"
+    },
+    {
+      "delay": "-30 Days",
+      "trigger": "Live docs + `/llms-full.txt`",
+      "emailSlug": "email-chg-docs-llms-playground"
+    },
+    {
+      "delay": "GA Cutover",
+      "trigger": "<8ms global v3.8 replicas",
+      "emailSlug": "email-chg-v38-monthly-release"
+    }
+  ]
+}

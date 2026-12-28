@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-coastal-vacation-home-petcamp",
+    "kind": "sequence",
+    "category": "travel-flow",
+    "title": "4-Step Smart-Lock PIN → Milo Day-2 Pupdate → Midday Walk → Checkout",
+    "description": "Synchronized weekend getaway sequence covering coastal cabin check-in and happy dog updates. (4 automated steps: -24 Hours → Sat 14:00 → Sun 11:00 → Mon 11:00).",
+    "tags": [
+      "travel-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-24 Hours",
+      "trigger": "Keypad 4920# & sourdough",
+      "emailSlug": "email-trv-vacation-rental-checkin"
+    },
+    {
+      "delay": "Sat 14:00",
+      "trigger": "Milo ate 100% + Daisy photos",
+      "emailSlug": "email-pet-boarding-day2-pupdate"
+    },
+    {
+      "delay": "Sun 11:00",
+      "trigger": "2-step no-strip-beds checkout",
+      "emailSlug": "email-trv-hotel-folio-checkout"
+    },
+    {
+      "delay": "Mon 11:00",
+      "trigger": "Guest PIN #4920 auto-revoked",
+      "emailSlug": "email-iot-guest-pin-expired"
+    }
+  ]
+}

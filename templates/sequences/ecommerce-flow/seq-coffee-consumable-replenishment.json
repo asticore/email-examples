@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-coffee-consumable-replenishment",
+    "kind": "sequence",
+    "category": "ecommerce-flow",
+    "title": "4-Step Roastery Roast Log → 26-Day Replenish → Golden Bag Flow",
+    "description": "Subscription & repeat-consumable loop timed to actual 2lb bean consumption. (4 automated steps: Roast Day → Day 23 → Day 26 (One-Time) → 6th Bag Milestone).",
+    "tags": [
+      "ecommerce-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Roast Day",
+      "trigger": "18h off the roaster",
+      "emailSlug": "email-food-roastery-batch-419"
+    },
+    {
+      "delay": "Day 23",
+      "trigger": "3 days before next box",
+      "emailSlug": "email-ecom-subscription-skip-window"
+    },
+    {
+      "delay": "Day 26 (One-Time)",
+      "trigger": "Hopper running low",
+      "emailSlug": "email-ecom-replenish-coffee-beans"
+    },
+    {
+      "delay": "6th Bag Milestone",
+      "trigger": "Free friend bag earned",
+      "emailSlug": "email-loy-golden-ticket-free-bag"
+    }
+  ]
+}

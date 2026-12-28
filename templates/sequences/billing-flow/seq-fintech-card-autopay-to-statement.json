@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-fintech-card-autopay-to-statement",
+    "kind": "sequence",
+    "category": "billing-flow",
+    "title": "3-Step Monthly Statement → 3-Day Autopay → Tax 1099 Vault Flow",
+    "description": "Regulated financial billing sequence keeping customers informed ahead of ACH debits. (3 automated steps: Month Close → 3d Pre-Debit → Year-End).",
+    "tags": [
+      "billing-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Month Close",
+      "trigger": "April statement + APY yield",
+      "emailSlug": "email-fin-monthly-statement"
+    },
+    {
+      "delay": "3d Pre-Debit",
+      "trigger": "Upcoming card autopay",
+      "emailSlug": "email-fin-autopay-3day-notice"
+    },
+    {
+      "delay": "Year-End",
+      "trigger": "Encrypted 1099-INT ready",
+      "emailSlug": "email-fin-tax-1099-vault"
+    }
+  ]
+}

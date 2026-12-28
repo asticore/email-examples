@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-webinar-invite-to-replay-5step",
+    "kind": "sequence",
+    "category": "event-flow",
+    "title": "5-Step Technical Webinar Invite → Prep → 15m Live → Replay & CPE",
+    "description": "Full virtual event lifecycle splitting live attendees (CPE cert) and no-shows (6m cut). (5 automated steps: -14 Days → Immediate → -24 Hours → -15 Minutes → +2 Hours).",
+    "tags": [
+      "event-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-14 Days",
+      "trigger": "Roundtable invitation",
+      "emailSlug": "email-event-invitation"
+    },
+    {
+      "delay": "Immediate",
+      "trigger": "Calendar .ics confirmation",
+      "emailSlug": "email-event-webinar-confirmation"
+    },
+    {
+      "delay": "-24 Hours",
+      "trigger": "Submit live Q&A questions",
+      "emailSlug": "email-event-ama-questions-open"
+    },
+    {
+      "delay": "-15 Minutes",
+      "trigger": "1-click room + passcode",
+      "emailSlug": "email-event-15m-starting-now"
+    },
+    {
+      "delay": "+2 Hours",
+      "trigger": "2.0 CPE certificate & slides",
+      "emailSlug": "email-event-cpe-certificate-ready"
+    }
+  ]
+}

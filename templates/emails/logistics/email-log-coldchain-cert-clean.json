@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "slug": "email-log-coldchain-cert-clean",
+    "kind": "email",
+    "category": "logistics",
+    "title": "Zero Temperature Excursions Across 38-Hour Air-Ride Transit",
+    "subject": "Cold-Chain Pass Certificate: Lot #BIO-419 Held 2.4°C–3.8°C in Transit",
+    "preheader": "Sensitech USB logger PDF archived for FDA/pharmacy compliance.",
+    "description": "QA Telemetry: Sensitech USB logger PDF archived for FDA/pharmacy compliance.",
+    "tags": [
+      "logistics",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:0.8px;\">QA Telemetry</div>\n    <h2 style=\"margin:7px 0 10px 0;font-size:21px;line-height:28px;color:{{color.text}};\">Zero Temperature Excursions Across 38-Hour Air-Ride Transit</h2>\n    <p style=\"margin:0 0 15px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Cleared immediately into refrigerated quarantine release rack.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:16px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;border-right:1px solid {{color.border}};\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Spec / Actual</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:3px;\">2–8°C Spec · 2.4–3.8°C Actual</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Excursions</div><div style=\"font-size:13px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">0 Minutes Out of Band ✓</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/em/email-log-coldchain-cert-clean\" style=\"height:40px;v-text-anchor:middle;width:198px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Open Details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/em/email-log-coldchain-cert-clean\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Open Details</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "logistics-merchant-low-stock-alert"
+    },
+    {
+      "$section": "footer-b2b-dpo-enterprise"
+    }
+  ]
+}

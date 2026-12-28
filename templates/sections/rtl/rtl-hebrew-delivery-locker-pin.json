@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "slug": "rtl-hebrew-delivery-locker-pin",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Hebrew RTL parcel locker pickup PIN alert",
+    "description": "Right-to-left Hebrew delivery locker notification with 6-digit keypad PIN.",
+    "tags": [
+      "rtl",
+      "international",
+      "he",
+      "rtl"
+    ],
+    "dir": "rtl",
+    "lang": "he"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"right\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;direction:rtl;text-align:right;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">החבילה שלך ממתינה בלוקר #14!</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">הקש את הקוד 849-201 במסך המגע לאיסוף מהיר עד יום ראשון בערב.</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-right:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">כתובת: שדרות רוטשילד 42, תל אביב</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-hebrew-delivery-locker-pin\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">ניווט לנקודת האיסוף</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-hebrew-delivery-locker-pin\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">ניווט לנקודת האיסוף</a>\n<!--<![endif]-->\n  </td></tr>"
+}

@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "slug": "rtl-japanese-saas-maintenance",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Japanese CJK scheduled maintenance notice",
+    "description": "Enterprise Japanese SaaS maintenance window formatted with JST timestamps.",
+    "tags": [
+      "rtl",
+      "international",
+      "ja",
+      "cjk"
+    ],
+    "lang": "ja"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"left\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;line-height:1.8;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">【重要】定期メンテナンスのお知らせ（ダウンタイムなし）</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">5月24日（日）03:00〜04:00 JSTの間、東京リージョン（ap-northeast-1）のデータベース更新を実施いたします。</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-left:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">影響範囲：無停止（API通信は通常通り稼働）</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-japanese-saas-maintenance\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">ステータスページを見る</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-japanese-saas-maintenance\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">ステータスページを見る</a>\n<!--<![endif]-->\n  </td></tr>"
+}

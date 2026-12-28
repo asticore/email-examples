@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-churn-offboard-to-6mo-winback",
+    "kind": "sequence",
+    "category": "billing-flow",
+    "title": "4-Step Graceful Cancel → Founder Question → 6-Month Feature Win-Back",
+    "description": "Respectful offboarding that wins back churned teams when their missing feature ships. (4 automated steps: On Cancel → +3 Days → Day 30 → +6 Months).",
+    "tags": [
+      "billing-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "On Cancel",
+      "trigger": "1-click exit poll + export",
+      "emailSlug": "email-fb-churn-exit-interview"
+    },
+    {
+      "delay": "+3 Days",
+      "trigger": "Personal founder 1-question",
+      "emailSlug": "email-fb-winback-personal-founder"
+    },
+    {
+      "delay": "Day 30",
+      "trigger": "30% Q1 reactivation grace",
+      "emailSlug": "email-saas-trial-expired-grace"
+    },
+    {
+      "delay": "+6 Months",
+      "trigger": "Frankfurt EU region shipped!",
+      "emailSlug": "email-plain-6mo-feature-shipped"
+    }
+  ]
+}

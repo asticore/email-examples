@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-post-purchase-unbox-to-review",
+    "kind": "sequence",
+    "category": "ecommerce-flow",
+    "title": "5-Step Order Confirmed → Care Guide → 21-Day Review Flow",
+    "description": "Complete post-checkout experience building repeat buyers before asking for a review. (5 automated steps: Immediate → +6 Hours → Delivery Day → +2 Hours Post-Drop → Day 21).",
+    "tags": [
+      "ecommerce-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "Checkout paid",
+      "emailSlug": "email-order-confirmation"
+    },
+    {
+      "delay": "+6 Hours",
+      "trigger": "Dispatched w/ tracking",
+      "emailSlug": "email-shipping-dispatched"
+    },
+    {
+      "delay": "Delivery Day",
+      "trigger": "60s setup & care guide",
+      "emailSlug": "email-drip-postpurchase-day3-setup"
+    },
+    {
+      "delay": "+2 Hours Post-Drop",
+      "trigger": "Box condition 1-click check",
+      "emailSlug": "email-fb-post-delivery-box-check"
+    },
+    {
+      "delay": "Day 21",
+      "trigger": "150-pt honest review ask",
+      "emailSlug": "email-drip-postpurchase-day21-review"
+    }
+  ]
+}

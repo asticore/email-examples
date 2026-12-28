@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-annual-renewal-no-surprise-flow",
+    "kind": "sequence",
+    "category": "billing-flow",
+    "title": "4-Step Fair-Billing Annual Renewal & Idle-Seat Trim Flow",
+    "description": "Builds massive B2B trust by trimming idle seats 45 days before charging annual renewal. (4 automated steps: 45 Days Prior → 30 Days Prior → Renewal Day → +7 Days).",
+    "tags": [
+      "billing-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "45 Days Prior",
+      "trigger": "Trim 3 idle seats (-$87/mo)",
+      "emailSlug": "email-saas-inactive-seat-cleanup"
+    },
+    {
+      "delay": "30 Days Prior",
+      "trigger": "Statutory renewal notice",
+      "emailSlug": "email-saas-annual-renewal-30d"
+    },
+    {
+      "delay": "Renewal Day",
+      "trigger": "Paid tax invoice PDF",
+      "emailSlug": "email-saas-subscription-renewed"
+    },
+    {
+      "delay": "+7 Days",
+      "trigger": "1-question buyer feedback",
+      "emailSlug": "email-plain-1question-buyer-doubt"
+    }
+  ]
+}

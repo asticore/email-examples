@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-dunning-card-recovery-4step",
+    "kind": "sequence",
+    "category": "billing-flow",
+    "title": "4-Step Human Dunning & Failed-Payment Recovery Flow",
+    "description": "Spam-filter-safe card recovery starting with a plain human note before final retry & archive pause. (4 automated steps: Attempt 1 Failed → Day 4 → Day 9 → Day 14 Fallback).",
+    "tags": [
+      "billing-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Attempt 1 Failed",
+      "trigger": "Plain human heads-up",
+      "emailSlug": "email-plain-gentle-card-expired"
+    },
+    {
+      "delay": "Day 4",
+      "trigger": "Retry #2 notice",
+      "emailSlug": "email-saas-payment-failed-dunning"
+    },
+    {
+      "delay": "Day 9",
+      "trigger": "Final 24h retry warning",
+      "emailSlug": "email-saas-dunning-final-attempt"
+    },
+    {
+      "delay": "Day 14 Fallback",
+      "trigger": "$5 archive mode (0 data loss)",
+      "emailSlug": "email-saas-pause-confirmed"
+    }
+  ]
+}

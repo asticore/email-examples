@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-quota-usage-burst-to-upgrade",
+    "kind": "sequence",
+    "category": "billing-flow",
+    "title": "3-Step 80% Quota Warning → Free 10% Burst → Hard Spend Cap Flow",
+    "description": "Developer-friendly metered billing sequence with zero dropped traffic or surprise bills. (3 automated steps: 80% Quota → 100% Quota → Ceiling Hit).",
+    "tags": [
+      "billing-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "80% Quota",
+      "trigger": "Early heads-up",
+      "emailSlug": "email-saas-quota-limit-warning"
+    },
+    {
+      "delay": "100% Quota",
+      "trigger": "Free 10% burst buffer live",
+      "emailSlug": "email-saas-quota-100-burst"
+    },
+    {
+      "delay": "Ceiling Hit",
+      "trigger": "Paused safely at $250 cap",
+      "emailSlug": "email-saas-overage-cap-hit"
+    }
+  ]
+}

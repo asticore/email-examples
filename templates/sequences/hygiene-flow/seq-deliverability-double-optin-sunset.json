@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-deliverability-double-optin-sunset",
+    "kind": "sequence",
+    "category": "hygiene-flow",
+    "title": "5-Step Spam-Proof List Hygiene Flow (Double Opt-In → 90d Sunset)",
+    "description": "Gold-standard deliverability lifecycle keeping open rates >55% and spam complaints <0.02%. (5 automated steps: Signup → Confirmed → 45d Unopened → 75d Unopened → 90d Unopened).",
+    "tags": [
+      "hygiene-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Signup",
+      "trigger": "1-click plain double opt-in",
+      "emailSlug": "email-plain-double-optin-clean"
+    },
+    {
+      "delay": "Confirmed",
+      "trigger": "Top 3 essays + add contact",
+      "emailSlug": "email-welcome-newsletter-subscriber"
+    },
+    {
+      "delay": "45d Unopened",
+      "trigger": "Helpful quiet check-in",
+      "emailSlug": "email-drip-day45-quiet-reengage"
+    },
+    {
+      "delay": "75d Unopened",
+      "trigger": "Downshift to 1x/mo digest",
+      "emailSlug": "email-drip-day75-cadence-downshift"
+    },
+    {
+      "delay": "90d Unopened",
+      "trigger": "Auto-pause sunset (0 spam)",
+      "emailSlug": "email-drip-day90-sunset-unsub"
+    }
+  ]
+}

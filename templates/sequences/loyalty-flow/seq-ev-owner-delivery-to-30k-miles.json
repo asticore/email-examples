@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-ev-owner-delivery-to-30k-miles",
+    "kind": "sequence",
+    "category": "loyalty-flow",
+    "title": "4-Step Paint Shop → Free NACS Adapter → $21/mo Home kWh → 97.4% Battery",
+    "description": "Delightful connected-vehicle ownership lifecycle from factory floor to 30,000 miles. (4 automated steps: Pre-Delivery → Month 1 → Monthly → 30,000 Miles).",
+    "tags": [
+      "loyalty-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Pre-Delivery",
+      "trigger": "Entered factory Paint Shop",
+      "emailSlug": "email-auto-factory-paint-stage"
+    },
+    {
+      "delay": "Month 1",
+      "trigger": "Free fast-charge adapter UPS",
+      "emailSlug": "email-auto-nacs-adapter-shipped"
+    },
+    {
+      "delay": "Monthly",
+      "trigger": "312 kWh home charge = $21.84!",
+      "emailSlug": "email-iot-wallbox-may-savings"
+    },
+    {
+      "delay": "30,000 Miles",
+      "trigger": "97.4% HV pack health report",
+      "emailSlug": "email-auto-battery-97pct-report"
+    }
+  ]
+}

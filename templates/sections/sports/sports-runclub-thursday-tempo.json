@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "sports-runclub-thursday-tempo",
+    "kind": "section",
+    "category": "sports",
+    "title": "Thursday 6:15 AM Lake Union 6-Mile Loop (All Paces + Coffee After)",
+    "description": "Community run-club weekly route card with 8:00, 9:00, and 10:15 pace leads.",
+    "tags": [
+      "sports",
+      "table",
+      "workflow"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n      \n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n        <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n          <td style=\"padding:11px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Thursday 6:15 AM Lake Union 6-Mile Loop (All Paces + Coffee After)</td>\n          <td align=\"right\" style=\"padding:11px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">SUNRISE 05:24</span></td>\n        </tr>\n        <tr><td width=\"40%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Post-Run</td><td width=\"60%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Milstead Espresso @ 07:15 (No bag drop needed)</td></tr>\n        <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/sports-runclub-thursday-tempo\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">See Strava Route</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/sports-runclub-thursday-tempo\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">See Strava Route</a>\n<!--<![endif]--></td></tr>\n      </table>\n    </td></tr>"
+}

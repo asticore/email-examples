@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-vip-points-to-platinum-vault",
+    "kind": "sequence",
+    "category": "loyalty-flow",
+    "title": "5-Step +200 Welcome Pts → Gold Earned → $82 Away → Platinum → Kyoto Gift",
+    "description": "High-retention retail loyalty ladder from signup bonus to surprise handmade gift. (5 automated steps: Profile Set → $250 Spend → $418 Spend → $500 Spend → Top 100).",
+    "tags": [
+      "loyalty-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Profile Set",
+      "trigger": "+200 pts & birthday saved",
+      "emailSlug": "email-welcome-loyalty-birthday-set"
+    },
+    {
+      "delay": "$250 Spend",
+      "trigger": "Gold 2-Day Air thru 2027",
+      "emailSlug": "email-loy-tier-gold-earned"
+    },
+    {
+      "delay": "$418 Spend",
+      "trigger": "$82 away from Platinum",
+      "emailSlug": "email-loy-82dollars-from-platinum"
+    },
+    {
+      "delay": "$500 Spend",
+      "trigger": "Platinum Overnight + 2.5x",
+      "emailSlug": "email-ecom-vip-platinum-reached"
+    },
+    {
+      "delay": "Top 100",
+      "trigger": "Free Kyoto ceramic mug set!",
+      "emailSlug": "email-loy-vip-surprise-ceramic-gift"
+    }
+  ]
+}

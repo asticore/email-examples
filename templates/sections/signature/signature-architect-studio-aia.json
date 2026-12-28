@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "signature-architect-studio-aia",
+    "kind": "section",
+    "category": "signature",
+    "title": "Licensed architect AIA signature with studio address",
+    "description": "Architectural practice signature formatted with tabular grid precision.",
+    "tags": [
+      "signature",
+      "gmail",
+      "outlook",
+      "paste-in"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};padding-left:14px;\">\n      <tr>\n        \n        <td valign=\"top\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Henrik Lindqvist, AIA, LEED AP</div>\n          <div style=\"font-size:12px;color:{{color.primary}};font-weight:bold;margin:2px 0 6px 0;\">Principal Architect · Nordhavn Timber Studio</div>\n          <div style=\"font-size:12px;color:{{color.muted}};line-height:18px;\">+45 33 55 01 90 &nbsp;|&nbsp; <a href=\"https://example.com/signature-architect-studio-aia\" style=\"color:{{color.text}};text-decoration:underline;\">Copenhagen · Seattle</a></div>\n          \n        </td>\n      </tr>\n      \n    </table>\n  </td></tr>"
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-wholesale-po-to-3pl-receiving",
+    "kind": "sequence",
+    "category": "b2b-flow",
+    "title": "4-Step Low-Stock Alert → Supplier PO → AQL QC → ASN Dock Receive",
+    "description": "Complete B2B physical-goods supply-chain loop from stock alert to 3-way match. (4 automated steps: Safety Stock → PO Issued → Factory QC → Dock Inbound).",
+    "tags": [
+      "b2b-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Safety Stock",
+      "trigger": "3 SKUs < 3 days supply",
+      "emailSlug": "email-log-low-stock-3skus"
+    },
+    {
+      "delay": "PO Issued",
+      "trigger": "PO #2026-881 ($18.4k Net-30)",
+      "emailSlug": "email-log-po-issued-supplier"
+    },
+    {
+      "delay": "Factory QC",
+      "trigger": "80 units pass AQL 1.5",
+      "emailSlug": "email-log-aql-factory-passed"
+    },
+    {
+      "delay": "Dock Inbound",
+      "trigger": "4 pallets ASN #856-9041",
+      "emailSlug": "email-log-asn-4pallets-inbound"
+    }
+  ]
+}

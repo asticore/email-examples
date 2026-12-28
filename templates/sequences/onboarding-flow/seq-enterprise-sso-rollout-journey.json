@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-enterprise-sso-rollout-journey",
+    "kind": "sequence",
+    "category": "onboarding-flow",
+    "title": "4-Step Enterprise Kickoff, SSO & Slack Connect Flow",
+    "description": "High-touch enterprise rollout pairing architecture pod intro, SAML enforcement, and Slack Connect. (4 automated steps: Day 0 → Day 1 → Day 3 → Day 5).",
+    "tags": [
+      "onboarding-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 0",
+      "trigger": "Contract signed",
+      "emailSlug": "email-welcome-enterprise-kickoff"
+    },
+    {
+      "delay": "Day 1",
+      "trigger": "Shared Slack created",
+      "emailSlug": "email-sup-slack-connect-invite"
+    },
+    {
+      "delay": "Day 3",
+      "trigger": "Okta SAML activated",
+      "emailSlug": "email-sec-saml-enforced"
+    },
+    {
+      "delay": "Day 5",
+      "trigger": "JIT seats provisioned",
+      "emailSlug": "email-welcome-sso-just-in-time"
+    }
+  ]
+}

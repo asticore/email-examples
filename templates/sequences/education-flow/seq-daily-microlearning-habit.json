@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-daily-microlearning-habit",
+    "kind": "sequence",
+    "category": "education-flow",
+    "title": "3-Step Morning 5-Card Recall → 14-Day Streak → Alumni Sequel -30%",
+    "description": "Spaced-repetition learning loop maintaining 92% 30-day recall without nagging. (3 automated steps: Morning 07:30 → Day 14 → Post-Course).",
+    "tags": [
+      "education-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Morning 07:30",
+      "trigger": "5 flashcards due (~4 mins)",
+      "emailSlug": "email-edu-spaced-rep-morning"
+    },
+    {
+      "delay": "Day 14",
+      "trigger": "Top 10% XP + weekend shield",
+      "emailSlug": "email-edu-streak-milestone-14d"
+    },
+    {
+      "delay": "Post-Course",
+      "trigger": "Alumni -30% Storage sequel",
+      "emailSlug": "email-edu-alumni-sequel-launch"
+    }
+  ]
+}

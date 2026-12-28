@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-vip-executive-dinner-concierge",
+    "kind": "sequence",
+    "category": "event-flow",
+    "title": "3-Step Private Founders Dinner Invite → Gala Table → Thank-You",
+    "description": "High-touch executive hospitality flow with zero vendor-pitch promise. (3 automated steps: -21 Days → -48 Hours → +24 Hours).",
+    "tags": [
+      "event-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-21 Days",
+      "trigger": "Personal 18-guest RSVP",
+      "emailSlug": "email-event-vip-dinner-invite"
+    },
+    {
+      "delay": "-48 Hours",
+      "trigger": "Table #08 & menu pass",
+      "emailSlug": "email-event-gala-table-pass"
+    },
+    {
+      "delay": "+24 Hours",
+      "trigger": "Hardcover book gift note",
+      "emailSlug": "email-plain-hardcover-gift-no-catch"
+    }
+  ]
+}

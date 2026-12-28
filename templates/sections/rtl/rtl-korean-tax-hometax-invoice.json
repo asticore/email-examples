@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "slug": "rtl-korean-tax-hometax-invoice",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Korean electronic tax invoice (전자세금계산서) issued",
+    "description": "Korean B2B accounting notification confirming National Tax Service transmission.",
+    "tags": [
+      "rtl",
+      "international",
+      "ko",
+      "cjk"
+    ],
+    "lang": "ko"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"left\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;line-height:1.8;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">5월분 전자세금계산서 발행 완료 안내</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">공급가액 450,000원 / 세액 45,000원 (국세청 홈택스 자동 전송 완료)</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-left:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">합계 금액: 495,000원</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-korean-tax-hometax-invoice\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">세금계산서 확인하기</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-korean-tax-hometax-invoice\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">세금계산서 확인하기</a>\n<!--<![endif]-->\n  </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "signature-lawyer-partner-privilege",
+    "kind": "section",
+    "category": "signature",
+    "title": "Law firm partner attorney-client privilege signature",
+    "description": "Legal counsel signature with bar admission states and IRS Circular / privilege notice.",
+    "tags": [
+      "signature",
+      "gmail",
+      "outlook",
+      "paste-in"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};padding-left:14px;\">\n      <tr>\n        \n        <td valign=\"top\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Evelyn Sterling, Esq.</div>\n          <div style=\"font-size:12px;color:{{color.primary}};font-weight:bold;margin:2px 0 6px 0;\">Partner, Technology Transactions · Sterling & Cho LLP</div>\n          <div style=\"font-size:12px;color:{{color.muted}};line-height:18px;\">+1 (212) 555-0164 &nbsp;|&nbsp; <a href=\"https://example.com/signature-lawyer-partner-privilege\" style=\"color:{{color.text}};text-decoration:underline;\">Bar: NY, CA & WA</a></div>\n          \n        </td>\n      </tr>\n      <tr><td colspan=\"1\" style=\"padding:10px 0 0 12px;font-family:Arial,Helvetica,sans-serif;font-size:10px;line-height:15px;color:{{color.muted}};\">ATTORNEY-CLIENT PRIVILEGED / WORK PRODUCT: Do not forward without counsel consent.</td></tr>\n    </table>\n  </td></tr>"
+}

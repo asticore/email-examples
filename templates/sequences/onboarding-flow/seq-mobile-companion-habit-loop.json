@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-mobile-companion-habit-loop",
+    "kind": "sequence",
+    "category": "onboarding-flow",
+    "title": "4-Step Mobile App Pairing, Passkey & Power-User Flow",
+    "description": "Cross-device activation encouraging mobile QR pairing, Passkey security, and Week-3 shortcuts. (4 automated steps: Day 0 → Day 2 → Day 6 → Day 21).",
+    "tags": [
+      "onboarding-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 0",
+      "trigger": "Account setup",
+      "emailSlug": "email-welcome-account-setup"
+    },
+    {
+      "delay": "Day 2",
+      "trigger": "iOS/Android paired",
+      "emailSlug": "email-welcome-mobile-app-paired"
+    },
+    {
+      "delay": "Day 6",
+      "trigger": "Passkey enrolled",
+      "emailSlug": "email-sec-passkey-enrolled"
+    },
+    {
+      "delay": "Day 21",
+      "trigger": "Power-user shortcuts",
+      "emailSlug": "email-drip-day21-power-shortcuts"
+    }
+  ]
+}

@@ -41,7 +41,15 @@
     { "id": "government", "label": "Civic, Permits & Municipal" },
     { "id": "iot", "label": "Smart Home & IoT Alerts" },
     { "id": "referral", "label": "Referrals & Ambassadors" },
-    { "id": "plain", "label": "Plain-Style Personal Letters" }
+    { "id": "plain", "label": "Plain-Style Personal Letters" },
+    { "id": "signature", "label": "Paste-In Email Signatures" },
+    { "id": "support", "label": "Helpdesk & Ticket Threads" },
+    { "id": "logistics", "label": "B2B POs, ASN & Inventory" },
+    { "id": "invitations", "label": "Weddings & Milestone Invites" },
+    { "id": "sports", "label": "Sports, Races & Stadium Passes" },
+    { "id": "pets", "label": "Veterinary, Pets & Home Care" },
+    { "id": "widgets", "label": "Pure-HTML Calendars & Widgets" },
+    { "id": "rtl", "label": "RTL (Arabic/Hebrew) & CJK" }
   ],
   "emails": [
     { "id": "welcome", "label": "Welcome & Onboarding" },
@@ -75,6 +83,28 @@
     { "id": "iot", "label": "Smart Devices & Home Alerts" },
     { "id": "plain", "label": "Plain-Style High-Inbox Letters" },
     { "id": "loyalty", "label": "Loyalty, VIP & Referrals" },
-    { "id": "internal", "label": "Internal Ops & Team Updates" }
+    { "id": "internal", "label": "Internal Ops & Team Updates" },
+    { "id": "gaming", "label": "Gaming, Releases & Esports" },
+    { "id": "government", "label": "Civic, Permits & Public Notices" },
+    { "id": "media", "label": "Podcasts, Video & Creator Drops" },
+    { "id": "signature", "label": "Corporate Signature Packs" },
+    { "id": "support", "label": "Helpdesk & Support Tickets" },
+    { "id": "logistics", "label": "Supply Chain, POs & Stock Alerts" },
+    { "id": "invitations", "label": "Weddings, Galas & Personal Invites" },
+    { "id": "sports", "label": "Fitness, Marathons & Season Passes" },
+    { "id": "pets", "label": "Vet Care, Pets & Home Services" },
+    { "id": "rtl", "label": "International RTL & CJK Emails" }
+  ],
+  "sequences": [
+    { "id": "onboarding-flow", "label": "SaaS & App Onboarding Flows" },
+    { "id": "ecommerce-flow", "label": "Cart, Post-Purchase & Retail Flows" },
+    { "id": "billing-flow", "label": "Dunning, Trial & Renewal Flows" },
+    { "id": "event-flow", "label": "Webinar & Conference Flows" },
+    { "id": "hygiene-flow", "label": "Double Opt-In & 90d Sunset Flows" },
+    { "id": "b2b-flow", "label": "Enterprise PoC & Deal-Closing Flows" },
+    { "id": "education-flow", "label": "Cohort & Course Completion Flows" },
+    { "id": "travel-flow", "label": "Booking to Post-Stay Guest Flows" },
+    { "id": "healthcare-flow", "label": "Patient Prep & Follow-Up Flows" },
+    { "id": "loyalty-flow", "label": "VIP Tier & Referral Flows" }
   ]
 }

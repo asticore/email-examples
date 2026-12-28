@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "signature-executive-legal-disclaimer",
+    "kind": "section",
+    "category": "signature",
+    "title": "Corporate executive signature with legal disclaimer",
+    "description": "Enterprise signature block appending confidentiality and wire-verification footer.",
+    "tags": [
+      "signature",
+      "gmail",
+      "outlook",
+      "paste-in"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};padding-left:14px;\">\n      <tr>\n        \n        <td valign=\"top\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Amara Okafor</div>\n          <div style=\"font-size:12px;color:{{color.primary}};font-weight:bold;margin:2px 0 6px 0;\">Chief Financial Officer · Vanguard Cloud Inc.</div>\n          <div style=\"font-size:12px;color:{{color.muted}};line-height:18px;\">+1 (415) 555-0192 &nbsp;|&nbsp; <a href=\"https://example.com/signature-executive-legal-disclaimer\" style=\"color:{{color.text}};text-decoration:underline;\">vanguardcloud.io</a></div>\n          \n        </td>\n      </tr>\n      <tr><td colspan=\"1\" style=\"padding:10px 0 0 12px;font-family:Arial,Helvetica,sans-serif;font-size:10px;line-height:15px;color:{{color.muted}};\">CONFIDENTIALITY: Intended solely for named recipient. Never wire funds without verbal verification.</td></tr>\n    </table>\n  </td></tr>"
+}

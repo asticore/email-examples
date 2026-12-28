@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-homebuyer-to-homeowner-stewardship",
+    "kind": "sequence",
+    "category": "loyalty-flow",
+    "title": "4-Step MLS Feed → Tour Route → Wire-Safe Close → Monthly Equity CMA",
+    "description": "Real-estate client relationship arc from home search through multi-year ownership. (4 automated steps: Day 0 → Weekend → Closing Week → Post-Close Monthly).",
+    "tags": [
+      "loyalty-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 0",
+      "trigger": "15-min Ballard MLS feed live",
+      "emailSlug": "email-welcome-homebuyer-search-live"
+    },
+    {
+      "delay": "Weekend",
+      "trigger": "3-stop Saturday lockbox route",
+      "emailSlug": "email-re-saturday-tour-route"
+    },
+    {
+      "delay": "Closing Week",
+      "trigger": "Escrow wire-fraud phone guard",
+      "emailSlug": "email-re-closing-wire-warning"
+    },
+    {
+      "delay": "Post-Close Monthly",
+      "trigger": "$492k equity & 3 sold comps",
+      "emailSlug": "email-re-monthly-home-equity"
+    }
+  ]
+}

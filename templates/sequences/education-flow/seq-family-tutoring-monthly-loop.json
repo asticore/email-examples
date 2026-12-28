@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-family-tutoring-monthly-loop",
+    "kind": "sequence",
+    "category": "education-flow",
+    "title": "3-Step Parent Consent → Weekly Calculus Whiteboard → Monthly Mastery",
+    "description": "COPPA-safe student tutoring communication loop keeping parents in sync. (3 automated steps: Day 0 → Wednesdays → Month End).",
+    "tags": [
+      "education-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 0",
+      "trigger": "Strict locked classroom consent",
+      "emailSlug": "email-leg-coppa-parent-approved"
+    },
+    {
+      "delay": "Wednesdays",
+      "trigger": "Shared iPad whiteboard link",
+      "emailSlug": "email-edu-ta-session-confirmed"
+    },
+    {
+      "delay": "Month End",
+      "trigger": "4 Algebra II skills mastered",
+      "emailSlug": "email-edu-parent-monthly-recap"
+    }
+  ]
+}

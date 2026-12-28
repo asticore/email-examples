@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "slug": "rtl-korean-saas-weekly-report",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Korean B2B SaaS weekly workspace performance card",
+    "description": "Korean engineering telemetry summary with crisp 1.75 line spacing.",
+    "tags": [
+      "rtl",
+      "international",
+      "ko",
+      "cjk"
+    ],
+    "lang": "ko"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"left\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;line-height:1.8;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">주간 워크스페이스 리포트: API 가동률 99.99% 달성</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">지난주 총 640건의 배포가 롤백 없이 완료되었으며 평균 응답속도는 11.2ms로 개선되었습니다.</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-left:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">활성 멤버: 15 / 15명 (100% 참여)</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-korean-saas-weekly-report\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">전체 PDF 리포트 다운로드</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-korean-saas-weekly-report\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">전체 PDF 리포트 다운로드</a>\n<!--<![endif]-->\n  </td></tr>"
+}

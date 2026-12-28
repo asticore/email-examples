@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-returns-instant-exchange-loop",
+    "kind": "sequence",
+    "category": "ecommerce-flow",
+    "title": "3-Step Instant Size Exchange & Prepaid QR Return Flow",
+    "description": "Turns potential refund churn into retained revenue by shipping replacement size Day 0. (3 automated steps: Immediate → +5 Minutes → Drop-Off Scan).",
+    "tags": [
+      "ecommerce-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "New size ships first",
+      "emailSlug": "email-ecom-size-exchange-instant"
+    },
+    {
+      "delay": "+5 Minutes",
+      "trigger": "No-printer UPS QR code",
+      "emailSlug": "email-tx-return-label-generated"
+    },
+    {
+      "delay": "Drop-Off Scan",
+      "trigger": "Refund/close confirmed",
+      "emailSlug": "email-refund-confirmation"
+    }
+  ]
+}

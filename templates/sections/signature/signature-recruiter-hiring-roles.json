@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "signature-recruiter-hiring-roles",
+    "kind": "section",
+    "category": "signature",
+    "title": "Technical recruiter signature with live open-roles link",
+    "description": "Talent partner signature surfacing transparent salary-band engineering roles.",
+    "tags": [
+      "signature",
+      "gmail",
+      "outlook",
+      "paste-in"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};padding-left:14px;\">\n      <tr>\n        <td width=\"60\" valign=\"top\" style=\"padding:2px 14px 0 12px;\"><img src=\"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Jordan Alvarez\" width=\"52\" height=\"52\" style=\"display:block;width:52px;height:52px;border-radius:26px;\" /></td>\n        <td valign=\"top\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Jordan Alvarez</div>\n          <div style=\"font-size:12px;color:{{color.primary}};font-weight:bold;margin:2px 0 6px 0;\">Staff Technical Recruiter · Northstar</div>\n          <div style=\"font-size:12px;color:{{color.muted}};line-height:18px;\">linkedin.com/in/jordanalvarez &nbsp;|&nbsp; <a href=\"https://example.com/signature-recruiter-hiring-roles\" style=\"color:{{color.text}};text-decoration:underline;\">Remote US / EU</a></div>\n          <div style=\"margin-top:8px;\"><a href=\"https://example.com/signature-recruiter-hiring-roles\" style=\"display:inline-block;padding:5px 12px;background-color:{{color.surface2}};border:1px solid {{color.primary}};border-radius:4px;font-size:11px;font-weight:bold;color:{{color.primary}};text-decoration:none;\">14 Open Roles ($205k+ Bands) &rarr;</a></div>\n        </td>\n      </tr>\n      \n    </table>\n  </td></tr>"
+}

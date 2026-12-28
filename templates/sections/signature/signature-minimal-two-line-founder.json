@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "signature-minimal-two-line-founder",
+    "kind": "section",
+    "category": "signature",
+    "title": "Ultra-minimal 2-line plain-style founder signature",
+    "description": "Lightweight text-only table signature avoiding image attachment paperclips in Outlook.",
+    "tags": [
+      "signature",
+      "gmail",
+      "outlook",
+      "paste-in"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};padding-left:14px;\">\n      <tr>\n        \n        <td valign=\"top\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Noah Vance</div>\n          <div style=\"font-size:12px;color:{{color.primary}};font-weight:bold;margin:2px 0 6px 0;\">Co-founder, Pulseboard</div>\n          <div style=\"font-size:12px;color:{{color.muted}};line-height:18px;\">noah@pulseboard.io &nbsp;|&nbsp; <a href=\"https://example.com/signature-minimal-two-line-founder\" style=\"color:{{color.text}};text-decoration:underline;\">pulseboard.io</a></div>\n          \n        </td>\n      </tr>\n      \n    </table>\n  </td></tr>"
+}

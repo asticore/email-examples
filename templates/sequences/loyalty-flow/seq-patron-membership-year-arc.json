@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-patron-membership-year-arc",
+    "kind": "sequence",
+    "category": "loyalty-flow",
+    "title": "4-Step Patron RSS → Numbered Brass Drop → Wrapped Recap → Honest 14d Renew",
+    "description": "Independent media/creator membership arc with zero dark-pattern renewals. (4 automated steps: Day 0 → Mid-Year → December → -14d Renewal).",
+    "tags": [
+      "loyalty-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 0",
+      "trigger": "Ad-free RSS & 8yr archive",
+      "emailSlug": "email-mem-patron-activated"
+    },
+    {
+      "delay": "Mid-Year",
+      "trigger": "At-cost numbered brass drop",
+      "emailSlug": "email-mem-exclusive-member-drop"
+    },
+    {
+      "delay": "December",
+      "trigger": "64 essays Wrapped + 3 passes",
+      "emailSlug": "email-mem-annual-wrapped-2026"
+    },
+    {
+      "delay": "-14d Renewal",
+      "trigger": "1-click manage/cancel notice",
+      "emailSlug": "email-mem-renewal-14d-notice"
+    }
+  ]
+}

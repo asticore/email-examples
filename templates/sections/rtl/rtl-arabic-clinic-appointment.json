@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "slug": "rtl-arabic-clinic-appointment",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Arabic RTL medical clinic appointment confirmation",
+    "description": "Right-to-left healthcare visit card with arrival instructions.",
+    "tags": [
+      "rtl",
+      "international",
+      "ar",
+      "rtl"
+    ],
+    "dir": "rtl",
+    "lang": "ar"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"right\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;direction:rtl;text-align:right;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">تأكيد موعد العيادة الطبية · د. طارق المنصور</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">الثلاثاء ٢٦ مايو الساعة ٠٩:٣٠ صباحاً — يرجى الحضور قبل الموعد بـ ١٥ دقيقة.</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-right:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">الموقع: الطابق الرابع · جناح ٤١٠</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-arabic-clinic-appointment\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">تعديل أو تأكيد الموعد</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-arabic-clinic-appointment\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">تعديل أو تأكيد الموعد</a>\n<!--<![endif]-->\n  </td></tr>"
+}

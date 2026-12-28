@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-clinic-visit-fasting-to-labs",
+    "kind": "sequence",
+    "category": "healthcare-flow",
+    "title": "4-Step Visit Confirmed → 9 PM Fasting → Same-Day Labs → $0 EOB",
+    "description": "Patient-centered primary care sequence with HIPAA-safe portal alerts and zero surprise billing. (4 automated steps: Booked → Evening Prior → +4 Hours → +10 Days).",
+    "tags": [
+      "healthcare-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Booked",
+      "trigger": "Suite 410 + 2m digital intake",
+      "emailSlug": "email-hlth-visit-confirmed-prep"
+    },
+    {
+      "delay": "Evening Prior",
+      "trigger": "9 PM fasting + plain water OK",
+      "emailSlug": "email-hlth-fasting-draw-tomorrow"
+    },
+    {
+      "delay": "+4 Hours",
+      "trigger": "Dr. Osei plain-English lab note",
+      "emailSlug": "email-hlth-lab-results-posted"
+    },
+    {
+      "delay": "+10 Days",
+      "trigger": "$0.00 balance EOB processed",
+      "emailSlug": "email-hlth-eob-zero-balance"
+    }
+  ]
+}

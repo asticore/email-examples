@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-flight-disruption-recovery-flow",
+    "kind": "sequence",
+    "category": "travel-flow",
+    "title": "3-Step Gate Swap B28 → $25 Meal Voucher → Instant $200 Insurance",
+    "description": "Proactive travel disruption recovery turning a 2-hour delay into loyal flyers. (3 automated steps: -90 Minutes → +2h Delay → +2h 05m).",
+    "tags": [
+      "travel-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-90 Minutes",
+      "trigger": "Gate moved B12 → B28 map",
+      "emailSlug": "email-trv-gate-change-alert"
+    },
+    {
+      "delay": "+2h Delay",
+      "trigger": "$25 terminal dining barcode",
+      "emailSlug": "email-trv-delay-voucher-apology"
+    },
+    {
+      "delay": "+2h 05m",
+      "trigger": "Parametric $200 auto-pushed!",
+      "emailSlug": "email-ins-flight-delay-instant200"
+    }
+  ]
+}

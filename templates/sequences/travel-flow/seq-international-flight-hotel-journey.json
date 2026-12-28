@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-international-flight-hotel-journey",
+    "kind": "sequence",
+    "category": "travel-flow",
+    "title": "5-Step Trip Dossier → eSIM → 24h Boarding Pass → Bag Belt → Folio",
+    "description": "Stress-free international trip sequence from home Wi-Fi eSIM setup to hotel checkout. (5 automated steps: -7 Days → -48 Hours → -24 Hours → Touchdown → Checkout).",
+    "tags": [
+      "travel-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-7 Days",
+      "trigger": "Offline flights + Lisbon dossier",
+      "emailSlug": "email-trv-full-trip-dossier"
+    },
+    {
+      "delay": "-48 Hours",
+      "trigger": "1-tap 10GB Europe 5G eSIM",
+      "emailSlug": "email-util-esim-europe-install"
+    },
+    {
+      "delay": "-24 Hours",
+      "trigger": "Seat 14A boarding pass + lounge",
+      "emailSlug": "email-trv-checkin-boarding-pass"
+    },
+    {
+      "delay": "Touchdown",
+      "trigger": "Bag scanned onto Belt #04",
+      "emailSlug": "email-trv-baggage-on-carousel"
+    },
+    {
+      "delay": "Checkout",
+      "trigger": "Zero-balance hotel folio PDF",
+      "emailSlug": "email-trv-hotel-folio-checkout"
+    }
+  ]
+}

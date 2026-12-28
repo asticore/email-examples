@@ -1,26 +1,19 @@
 # Email Examples
 
-Production-grade, email-client-safe, **non-HTML5** table-based templates (`1,501` items: `904` modular sections across `42` categories + `597` full emails across `32` categories).
+Production-grade, email-client-safe, **non-HTML5** table-based templates (`1,921` items: `1,084` modular sections across `50` categories + `777` full emails across `42` categories + `60` multi-email automation sequences across `10` flow categories).
 
 - **Live Preview Portal:** https://asticore.github.io/email-examples/
-- **Built-In Spam Filter & Deliverability Guide:** Top header **`Avoid Spam Filters · Tips`** popup covering why senders should **always use a paid email service** (IP-reputation isolation from free shared scammer pools), categorized subject-line trigger words & punctuation traps to avoid, an interactive live **Subject-Line Spam Tester**, and `SPF`/`DKIM`/`DMARC`/one-click-unsubscribe/HTML rules.
-- **Strict Legacy Email Compatibility:** XHTML 1.0 Transitional `<!DOCTYPE>`, `role="presentation"` `<table cellpadding="0" cellspacing="0" border="0">`, `600px` MSO ghost-table wrapper + 96-DPI Office XML settings, `bgcolor` attributes, 100% inline CSS, web-safe fonts (`Arial, Helvetica, sans-serif`, `Georgia, Times, serif`, `'Courier New', Courier, monospace`), hidden inbox preheaders (`mso-hide:all` + `&zwnj;&nbsp;` padding), and Outlook VML `<!--[if mso]><v:roundrect>...<![endif]-->` bulletproof buttons.
-- **Zero Modern/HTML5 Breakage:** Build fails automatically if any template contains HTML5 semantic/media tags (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`, `<figure>`, `<figcaption>`, `<video>`, `<audio>`, `<canvas>`, `<svg>`, `<details>`, `<summary>`, `<dialog>`, `<picture>`, `<source>`, `<template>`) or inline CSS `flex` / `grid`, or duplicate normalized HTML hashes.
-- **Responsive Mobile Stacking:** Progressive `@media only screen and (max-width: 620px)` rules (`table.em-wrap`, `td.em-pad`, `td.em-stack`, `td.em-stack-gap`, `td.em-hide`, `td.em-center`, `img.em-fluid`) stack multi-column tables cleanly on iOS Mail, Gmail Mobile, and Android clients while keeping full desktop table stability in Outlook.
-- **10 Live Theme Tokens:** `{{color.primary}}`, `{{color.secondary}}`, `{{color.accent}}`, `{{color.bg}}`, `{{color.surface}}`, `{{color.surface2}}`, `{{color.text}}`, `{{color.muted}}`, `{{color.border}}`, `{{color.onPrimary}}` for instant CMS or portal recoloring in Light and Dark modes.
+- **Built-In Spam Filter & Deliverability Guide:** Top header **`Avoid Spam Filters · Tips`** popup covering why senders must **always use a paid email service** (IP-reputation isolation from free shared scammer pools), categorized subject-line trigger words & punctuation traps to avoid, an interactive live **Subject-Line Spam Tester**, and `SPF`/`DKIM`/`DMARC`/one-click-unsubscribe/HTML rules.
+- **Plain-Text (`text/plain` MIME) Companion Included:** Every compiled `items/<slug>.json` exports a matched `plainText` companion string alongside `rowHtml`, `html`, and `compiledHtml` for higher `multipart/alternative` spam-filter scoring.
+- **Multi-Email Automation Flows (`kind: "sequence"`):** `60` complete `3–6` step lifecycle flows (SaaS Trial, Abandoned Cart, Dunning Recovery, Webinar Invite → Replay, Double Opt-In → 90-Day Sunset, Enterprise PoC, Cohort Learning, Travel, Healthcare, VIP Loyalty) with interactive step switching in the portal.
+- **Paste-In Email Signatures & International RTL/CJK:** Dedicated `signature` templates for Gmail / Outlook / Apple Mail settings, pure-HTML tabular calendars/widgets, and native `dir="rtl"` Arabic/Hebrew + CJK Japanese/Korean templates.
+- **Strict Legacy Email Compatibility:** XHTML 1.0 Transitional `<!DOCTYPE>`, `role="presentation"` `<table cellpadding="0" cellspacing="0" border="0">`, `600px` MSO ghost-table wrapper + 96-DPI Office XML settings, `bgcolor` attributes, 100% inline CSS, web-safe fonts, hidden inbox preheaders (`mso-hide:all`), Outlook VML buttons, and `@media (max-width: 620px)` `td.em-stack` mobile stacking. **Zero HTML5 tags** and **zero CSS flex/grid**.
 
-## Categories (`74` Total)
+## Categories (`102` Total)
 
-- **Sections (`904` across `42` categories):** `announcement`, `header`, `hero`, `editorial`, `features`, `stats`, `product`, `pricing`, `coupon`, `receipt`, `shipping`, `security`, `event`, `survey`, `testimonial`, `team`, `cta`, `social`, `footer`, `onboarding`, `travel`, `fintech`, `healthcare`, `education`, `community`, `careers`, `realestate`, `booking`, `changelog`, `nonprofit`, `media`, `divider`, `legal`, `insurance`, `utilities`, `automotive`, `food`, `gaming`, `government`, `iot`, `referral`, `plain`
-- **Full Emails (`597` across `32` categories):** `welcome`, `newsletter`, `transactional`, `security`, `saas`, `ecommerce`, `promotional`, `event`, `feedback`, `fintech`, `travel`, `healthcare`, `education`, `community`, `careers`, `realestate`, `booking`, `changelog`, `nonprofit`, `b2b`, `marketplace`, `membership`, `drip`, `legal`, `insurance`, `utilities`, `automotive`, `food`, `iot`, `plain`, `loyalty`, `internal`
-
-## Structure
-
-- `taxonomy/categories.json` — `42` section categories and `32` full-email categories
-- `templates/` — source JSON definitions (`sections/<category>/<slug>.json` and `emails/<category>/<slug>.json`)
-- `items/` — compiled pullable outputs (`<slug>.json` with both `rowHtml` + standalone `html`/`compiledHtml`, plus `<slug>.html`)
-- `library.json` / `catalog.json` — searchable manifests for CMS import
-- `index.html` — live preview portal with top **Avoid Spam Filters · Tips** guide + live Subject-Line Tester, 3-color palette, Light/Dark mode, chunked infinite scroll + deferred `IntersectionObserver` iframes, grouped 74-category filter, inbox subject/preheader bar, Desktop (`600px`) / Mobile (`375px`) toggle, and Full XHTML / `<tr>` Rows / JSON code export
+- **Sections (`1,084` across `50` categories):** `announcement`, `header`, `hero`, `editorial`, `features`, `stats`, `product`, `pricing`, `coupon`, `receipt`, `shipping`, `security`, `event`, `survey`, `testimonial`, `team`, `cta`, `social`, `footer`, `onboarding`, `travel`, `fintech`, `healthcare`, `education`, `community`, `careers`, `realestate`, `booking`, `changelog`, `nonprofit`, `media`, `divider`, `legal`, `insurance`, `utilities`, `automotive`, `food`, `gaming`, `government`, `iot`, `referral`, `plain`, `signature`, `support`, `logistics`, `invitations`, `sports`, `pets`, `widgets`, `rtl`
+- **Full Emails (`777` across `42` categories):** `welcome`, `newsletter`, `transactional`, `security`, `saas`, `ecommerce`, `promotional`, `event`, `feedback`, `fintech`, `travel`, `healthcare`, `education`, `community`, `careers`, `realestate`, `booking`, `changelog`, `nonprofit`, `b2b`, `marketplace`, `membership`, `drip`, `legal`, `insurance`, `utilities`, `automotive`, `food`, `iot`, `plain`, `loyalty`, `internal`, `gaming`, `government`, `media`, `signature`, `support`, `logistics`, `invitations`, `sports`, `pets`, `rtl`
+- **Multi-Email Flows / Sequences (`60` across `10` categories):** `onboarding-flow`, `ecommerce-flow`, `billing-flow`, `event-flow`, `hygiene-flow`, `b2b-flow`, `education-flow`, `travel-flow`, `healthcare-flow`, `loyalty-flow`
 
 ## Scripts
 

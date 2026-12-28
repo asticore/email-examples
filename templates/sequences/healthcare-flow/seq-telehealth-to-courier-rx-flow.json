@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-telehealth-to-courier-rx-flow",
+    "kind": "sequence",
+    "category": "healthcare-flow",
+    "title": "3-Step 15m Browser Video → Same-Day Pharmacy → Home Rehab Videos",
+    "description": "Frictionless virtual urgent/specialty visit through prescription delivery. (3 automated steps: -15 Minutes → +30 Minutes → Next Morning).",
+    "tags": [
+      "healthcare-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-15 Minutes",
+      "trigger": "No-app encrypted video room",
+      "emailSlug": "email-hlth-telehealth-link-15m"
+    },
+    {
+      "delay": "+30 Minutes",
+      "trigger": "$10 Rx ready or free courier",
+      "emailSlug": "email-hlth-rx-ready-pharmacy"
+    },
+    {
+      "delay": "Next Morning",
+      "trigger": "10-min daily PT video guide",
+      "emailSlug": "email-hlth-pt-home-routine"
+    }
+  ]
+}

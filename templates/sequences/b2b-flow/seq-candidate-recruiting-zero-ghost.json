@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-candidate-recruiting-zero-ghost",
+    "kind": "sequence",
+    "category": "b2b-flow",
+    "title": "5-Step Direct EM Note → Application → Practical Lab → Loop → Offer",
+    "description": "Candidate-first engineering hiring experience with published bands and $150 lab stipend. (5 automated steps: Outreach → Applied → Stage 2 → Virtual Onsite → Decision).",
+    "tags": [
+      "b2b-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Outreach",
+      "trigger": "VP Infra note w/ $230k+ band",
+      "emailSlug": "email-plain-em-direct-hiring"
+    },
+    {
+      "delay": "Applied",
+      "trigger": "5-day human review promise",
+      "emailSlug": "email-car-application-confirm"
+    },
+    {
+      "delay": "Stage 2",
+      "trigger": "90m practical lab + $150 gift",
+      "emailSlug": "email-car-takehome-practical"
+    },
+    {
+      "delay": "Virtual Onsite",
+      "trigger": "3-session schedule & rubric",
+      "emailSlug": "email-car-onsite-panel-confirmed"
+    },
+    {
+      "delay": "Decision",
+      "trigger": "L6 Offer + 14d calm window",
+      "emailSlug": "email-car-offer-extended"
+    }
+  ]
+}

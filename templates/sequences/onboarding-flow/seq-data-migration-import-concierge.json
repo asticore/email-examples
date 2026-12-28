@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-data-migration-import-concierge",
+    "kind": "sequence",
+    "category": "onboarding-flow",
+    "title": "3-Step CSV / Legacy Data Import & CSM Tune-Up Flow",
+    "description": "Unblocks data migration friction with support CSV repair and RDS replica help. (3 automated steps: Import Started → +48 Hours → Day 30).",
+    "tags": [
+      "onboarding-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Import Started",
+      "trigger": "48k records indexed",
+      "emailSlug": "email-welcome-import-complete"
+    },
+    {
+      "delay": "+48 Hours",
+      "trigger": "RDS permission check",
+      "emailSlug": "email-plain-csm-rds-permission-tip"
+    },
+    {
+      "delay": "Day 30",
+      "trigger": "First-month milestone",
+      "emailSlug": "email-drip-day30-first-month-roi"
+    }
+  ]
+}

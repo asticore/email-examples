@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-certification-exam-to-ceu",
+    "kind": "sequence",
+    "category": "education-flow",
+    "title": "3-Step 48h Proctoring Check → Badge Unlocked → Annual CEU Transcript",
+    "description": "Professional licensing and technical certification completion sequence. (3 automated steps: -48 Hours → Passed → Year-End).",
+    "tags": [
+      "education-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-48 Hours",
+      "trigger": "2-min webcam & desk check",
+      "emailSlug": "email-edu-exam-48h-check"
+    },
+    {
+      "delay": "Passed",
+      "trigger": "Badge 2/3 unlocked",
+      "emailSlug": "email-edu-badge-2of3-unlocked"
+    },
+    {
+      "delay": "Year-End",
+      "trigger": "18.5 / 20.0 CEU transcript",
+      "emailSlug": "email-edu-ceu-transcript-ready"
+    }
+  ]
+}

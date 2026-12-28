@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-abandoned-cart-3step-respectful",
+    "kind": "sequence",
+    "category": "ecommerce-flow",
+    "title": "3-Step Respectful Abandoned Cart Flow (Capped at 3 Emails)",
+    "description": "Help-first 1-hour check, Day-1 social proof fit notes, and final 48h inventory-release notice. (3 automated steps: +1 Hour → +24 Hours → +48 Hours).",
+    "tags": [
+      "ecommerce-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "+1 Hour",
+      "trigger": "Checkout stalled",
+      "emailSlug": "email-drip-cart-step1-1hour"
+    },
+    {
+      "delay": "+24 Hours",
+      "trigger": "Verified fit reviews",
+      "emailSlug": "email-drip-cart-step2-reviews"
+    },
+    {
+      "delay": "+48 Hours",
+      "trigger": "Final hold release",
+      "emailSlug": "email-drip-cart-step3-final-hold"
+    }
+  ]
+}

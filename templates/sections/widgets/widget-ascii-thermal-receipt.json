@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "widget-ascii-thermal-receipt",
+    "kind": "section",
+    "category": "widgets",
+    "title": "ASCII monospace paper thermal receipt widget",
+    "description": "Nostalgic monospace coffee/pos receipt rendered in pure Courier table markup.",
+    "tags": [
+      "widgets",
+      "ascii",
+      "monospace",
+      "receipt"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"center\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};\">\n  <table role=\"presentation\" width=\"360\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.bg}}\" style=\"max-width:360px;width:100%;background-color:{{color.bg}};border:1px solid {{color.border}};\"><tr>\n    <td style=\"padding:18px 20px;font-family:'Courier New',Courier,monospace;font-size:12px;line-height:19px;color:{{color.text}};\">\n      <div align=\"center\"><strong>ATELIER ROASTERY #04</strong><br />5310 BALLARD AVE NW<br />--------------------------------</div>\n      <div>1x CORTADO OAT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$4.75<br />1x CARDAMOM KNOT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$5.25<br />1x HUILA 12OZ BEANS &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$19.00<br />--------------------------------<br /><strong>TOTAL PAID (VISA 4821) &nbsp;&nbsp;$29.00</strong><br />--------------------------------</div>\n      <div align=\"center\" style=\"color:{{color.primary}};padding-top:4px;\">STAMP 08/10 EARNED &middot; THANK YOU!</div>\n    </td>\n  </tr></table>\n</td></tr>"
+}

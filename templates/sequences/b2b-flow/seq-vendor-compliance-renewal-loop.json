@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-vendor-compliance-renewal-loop",
+    "kind": "sequence",
+    "category": "b2b-flow",
+    "title": "3-Step W-9 Remittance → Subprocessor 30d Notice → Cyber COI",
+    "description": "Keeps enterprise customer procurement portals green every renewal cycle. (3 automated steps: Onboarding → Insurance → GDPR Clause 9).",
+    "tags": [
+      "b2b-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Onboarding",
+      "trigger": "Signed W-9 + verbal wire rule",
+      "emailSlug": "email-leg-w9-tax-packet-vendor"
+    },
+    {
+      "delay": "Insurance",
+      "trigger": "$5M Cyber & Tech E&O COI",
+      "emailSlug": "email-ins-b2b-cyber-coi-ready"
+    },
+    {
+      "delay": "GDPR Clause 9",
+      "trigger": "30d Frankfurt subprocessor",
+      "emailSlug": "email-leg-subprocessor-30d-dpo"
+    }
+  ]
+}

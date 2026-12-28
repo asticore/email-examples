@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-browse-to-wishlist-pricedrop",
+    "kind": "sequence",
+    "category": "ecommerce-flow",
+    "title": "3-Step Browse Abandonment & Wishlist Price-Drop Flow",
+    "description": "Converts window shoppers gently via stylist fit help, price-drop alert, and restock. (3 automated steps: +18 Hours → On Markdown → Low Stock).",
+    "tags": [
+      "ecommerce-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "+18 Hours",
+      "trigger": "Viewed 3+ times",
+      "emailSlug": "email-ecom-browse-recently-viewed"
+    },
+    {
+      "delay": "On Markdown",
+      "trigger": "Saved SKU drops 20%",
+      "emailSlug": "email-ecom-wishlist-price-drop"
+    },
+    {
+      "delay": "Low Stock",
+      "trigger": "Batch down to 14 units",
+      "emailSlug": "email-ecommerce-back-in-stock"
+    }
+  ]
+}

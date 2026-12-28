@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "slug": "email-log-vessel-departed-busan",
+    "kind": "email",
+    "category": "logistics",
+    "title": "MV Northern Jade Departed on Schedule — 11-Day Pacific Crossing",
+    "subject": "On the Water: Container #MSCU-4829104 Sailed From Busan (ETA Tacoma Jun 4)",
+    "preheader": "ISF 10+2 customs filing accepted with zero holds.",
+    "description": "Ocean Freight: ISF 10+2 customs filing accepted with zero holds.",
+    "tags": [
+      "logistics",
+      "non-html5"
+    ]
+  },
+  "blocks": [
+    {
+      "$section": "header-b2b-invoice-letterhead"
+    },
+    "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid {{color.border}};\">\n    <div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};text-transform:uppercase;letter-spacing:0.8px;\">Ocean Freight</div>\n    <h2 style=\"margin:7px 0 10px 0;font-size:21px;line-height:28px;color:{{color.text}};\">MV Northern Jade Departed on Schedule — 11-Day Pacific Crossing</h2>\n    <p style=\"margin:0 0 15px 0;font-size:14px;line-height:22px;color:{{color.muted}};\">Drayage truck pre-booked for Pier 4 off-peak night gate.</p>\n    <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};border:1px solid {{color.border}};border-radius:6px;margin-bottom:16px;\"><tr>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;border-right:1px solid {{color.border}};\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Bill of Lading</div><div style=\"font-size:13px;font-weight:bold;color:{{color.text}};margin-top:3px;\">MEDU-9940182</div></td>\n      <td class=\"em-stack\" width=\"50%\" style=\"padding:11px 14px;\"><div style=\"font-size:10px;color:{{color.muted}};text-transform:uppercase;\">Port Arrival</div><div style=\"font-size:13px;font-weight:bold;color:{{color.primary}};margin-top:3px;\">June 4 · Port of Tacoma</div></td>\n    </tr></table>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/em/email-log-vessel-departed-busan\" style=\"height:40px;v-text-anchor:middle;width:198px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;\">Open Details</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/em/email-log-vessel-departed-busan\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;line-height:40px;text-align:center;text-decoration:none;border-radius:6px;padding:0 20px;-webkit-text-size-adjust:none;\">Open Details</a>\n<!--<![endif]-->\n  </td></tr>",
+    {
+      "$section": "logistics-merchant-low-stock-alert"
+    },
+    {
+      "$section": "footer-b2b-dpo-enterprise"
+    }
+  ]
+}

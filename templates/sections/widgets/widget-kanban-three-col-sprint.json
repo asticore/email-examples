@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "widget-kanban-three-col-sprint",
+    "kind": "section",
+    "category": "widgets",
+    "title": "3-column Kanban sprint board snapshot",
+    "description": "Pure-table To Do / In Progress / Shipped board for weekly project digests.",
+    "tags": [
+      "widgets",
+      "kanban",
+      "board",
+      "project"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n  <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};margin-bottom:10px;\">Sprint 21 Snapshot</div>\n  <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr>\n    <td class=\"em-stack\" width=\"32%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:10px;background-color:{{color.bg}};border:1px solid {{color.border}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.muted}};margin-bottom:6px;\">QUEUED (2)</div><div style=\"padding:7px;background-color:{{color.surface}};border:1px solid {{color.border}};font-size:12px;margin-bottom:6px;\">S3 SIEM Batcher</div><div style=\"padding:7px;background-color:{{color.surface}};border:1px solid {{color.border}};font-size:12px;\">iPad Offline Sync</div></td>\n    <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n    <td class=\"em-stack\" width=\"32%\" valign=\"top\" bgcolor=\"{{color.surface2}}\" style=\"padding:10px;background-color:{{color.surface2}};border:1px solid {{color.primary}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.primary}};margin-bottom:6px;\">IN REVIEW (2)</div><div style=\"padding:7px;background-color:{{color.surface}};border:1px solid {{color.border}};font-size:12px;margin-bottom:6px;\">SEPA Annual PDF</div><div style=\"padding:7px;background-color:{{color.surface}};border:1px solid {{color.border}};font-size:12px;\">Okta SCIM Roles</div></td>\n    <td class=\"em-stack-gap\" width=\"2%\">&nbsp;</td>\n    <td class=\"em-stack\" width=\"32%\" valign=\"top\" bgcolor=\"{{color.bg}}\" style=\"padding:10px;background-color:{{color.bg}};border:1px solid {{color.border}};\"><div style=\"font-size:11px;font-weight:bold;color:{{color.secondary}};margin-bottom:6px;\">SHIPPED ✓ (2)</div><div style=\"padding:7px;background-color:{{color.surface}};border:1px solid {{color.border}};font-size:12px;margin-bottom:6px;\">Frankfurt Region</div><div style=\"padding:7px;background-color:{{color.surface}};border:1px solid {{color.border}};font-size:12px;\">2.4s 1M-Row CSV</div></td>\n  </tr></table>\n</td></tr>"
+}

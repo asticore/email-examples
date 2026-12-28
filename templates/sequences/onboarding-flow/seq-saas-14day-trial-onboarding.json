@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "slug": "seq-saas-14day-trial-onboarding",
+    "kind": "sequence",
+    "category": "onboarding-flow",
+    "title": "5-Step SaaS 14-Day Pro Trial Activation Flow",
+    "description": "Complete trial-to-paid journey from instant welcome to honest Day-13 upgrade/free choice. (5 automated steps: Immediate → Day 1 → Day 3 → Day 7 → Day 13).",
+    "tags": [
+      "onboarding-flow",
+      "sequence",
+      "automation-flow",
+      "5-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "Workspace created",
+      "emailSlug": "email-welcome-onboarding"
+    },
+    {
+      "delay": "Day 1",
+      "trigger": "No data source connected",
+      "emailSlug": "email-welcome-day1-data-connect"
+    },
+    {
+      "delay": "Day 3",
+      "trigger": "Solo user on workspace",
+      "emailSlug": "email-welcome-day3-invite-team"
+    },
+    {
+      "delay": "Day 7",
+      "trigger": "Mid-trial check-in",
+      "emailSlug": "email-welcome-day7-midpoint-checkin"
+    },
+    {
+      "delay": "Day 13",
+      "trigger": "24h before trial end",
+      "emailSlug": "email-drip-day13-trial-wrap-options"
+    }
+  ]
+}

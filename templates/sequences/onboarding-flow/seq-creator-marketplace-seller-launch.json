@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-creator-marketplace-seller-launch",
+    "kind": "sequence",
+    "category": "onboarding-flow",
+    "title": "4-Step Marketplace Creator KYC to First Sale Flow",
+    "description": "Takes new creators from identity/W-9 KYC to first sold listing and escrow payout. (4 automated steps: Immediate → Day 2 → First Sale → +24h Post-Delivery).",
+    "tags": [
+      "onboarding-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Immediate",
+      "trigger": "KYC & bank approved",
+      "emailSlug": "email-welcome-creator-payouts-ready"
+    },
+    {
+      "delay": "Day 2",
+      "trigger": "Tax W-9 TIN verified",
+      "emailSlug": "email-mkt-tax-1099k-threshold"
+    },
+    {
+      "delay": "First Sale",
+      "trigger": "Buyer pays into escrow",
+      "emailSlug": "email-mkt-item-sold-ship-by"
+    },
+    {
+      "delay": "+24h Post-Delivery",
+      "trigger": "ACH funds released",
+      "emailSlug": "email-mkt-escrow-funds-released"
+    }
+  ]
+}

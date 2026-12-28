@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-plain-primary-inbox-outreach",
+    "kind": "sequence",
+    "category": "hygiene-flow",
+    "title": "3-Step Plain-Style Primary-Tab Relationship Flow (Zero Banners)",
+    "description": "Lightweight 1:1 HTML letters engineered to stay out of Gmail Promotions and Spam. (3 automated steps: Day 1 → Day 5 → Day 14).",
+    "tags": [
+      "hygiene-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Day 1",
+      "trigger": "Personal founder thank-you",
+      "emailSlug": "email-plain-founder-personal-hi"
+    },
+    {
+      "delay": "Day 5",
+      "trigger": "3 benchmark links (0 slides)",
+      "emailSlug": "email-plain-ae-postdemo-links"
+    },
+    {
+      "delay": "Day 14",
+      "trigger": "Async 3-line account check",
+      "emailSlug": "email-plain-async-qbr-save-time"
+    }
+  ]
+}

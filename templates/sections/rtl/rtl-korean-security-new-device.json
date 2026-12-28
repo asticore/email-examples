@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "slug": "rtl-korean-security-new-device",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Korean new device login verification alert",
+    "description": "Clean Korean account security alert.",
+    "tags": [
+      "rtl",
+      "international",
+      "ko",
+      "cjk"
+    ],
+    "lang": "ko"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"left\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;line-height:1.8;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">새로운 기기 로그인 알림 (서울특별시 · macOS)</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">본인의 로그인이 맞다면 별도의 조치가 필요하지 않습니다. 본인이 아닌 경우 즉시 세션을 종료해 주세요.</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-left:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">일시: 2026년 5월 19일 14:22 KST</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-korean-security-new-device\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">로그인 기기 관리</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-korean-security-new-device\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">로그인 기기 관리</a>\n<!--<![endif]-->\n  </td></tr>"
+}

@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "slug": "signature-holiday-ooo-backup-card",
+    "kind": "section",
+    "category": "signature",
+    "title": "Out-of-office signature with emergency backup contact",
+    "description": "Pre-vacation signature warning recipients of upcoming PTO dates and backup lead.",
+    "tags": [
+      "signature",
+      "gmail",
+      "outlook",
+      "paste-in"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:22px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n    <table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border-left:3px solid {{color.primary}};padding-left:14px;\">\n      <tr>\n        <td width=\"60\" valign=\"top\" style=\"padding:2px 14px 0 12px;\"><img src=\"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=160&amp;q=80&amp;auto=format&amp;fit=crop\" alt=\"Priya Nair\" width=\"52\" height=\"52\" style=\"display:block;width:52px;height:52px;border-radius:26px;\" /></td>\n        <td valign=\"top\" style=\"padding-left:12px;font-family:Arial,Helvetica,sans-serif;\">\n          <div style=\"font-size:15px;font-weight:bold;color:{{color.text}};\">Priya Nair</div>\n          <div style=\"font-size:12px;color:{{color.primary}};font-weight:bold;margin:2px 0 6px 0;\">Staff Data Engineer · Core Platform</div>\n          <div style=\"font-size:12px;color:{{color.muted}};line-height:18px;\">Note: Out on PTO Jun 22–26 &nbsp;|&nbsp; <a href=\"https://example.com/signature-holiday-ooo-backup-card\" style=\"color:{{color.text}};text-decoration:underline;\">Urgent Backup: marcus@tensor.dev</a></div>\n          \n        </td>\n      </tr>\n      \n    </table>\n  </td></tr>"
+}

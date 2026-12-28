@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-chronic-care-remote-monitoring",
+    "kind": "sequence",
+    "category": "healthcare-flow",
+    "title": "3-Step 90-Day Mail Refill → Weekly Cuff Sync → Deductible Met",
+    "description": "Calm ongoing care coordination keeping patients stocked and reassured. (3 automated steps: 3d Pre-Ship → Weekly → Mid-Year).",
+    "tags": [
+      "healthcare-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "3d Pre-Ship",
+      "trigger": "90-day cold-pack Rx address",
+      "emailSlug": "email-hlth-autorefill-3day-check"
+    },
+    {
+      "delay": "Weekly",
+      "trigger": "118/76 mmHg synced to chart",
+      "emailSlug": "email-hlth-vitals-synced-chart"
+    },
+    {
+      "delay": "Mid-Year",
+      "trigger": "Annual deductible 100% met!",
+      "emailSlug": "email-ins-deductible-met-alert"
+    }
+  ]
+}

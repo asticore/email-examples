@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "slug": "seq-cohort-enrollment-to-distinction",
+    "kind": "sequence",
+    "category": "education-flow",
+    "title": "6-Step Cohort Enrollment → Pod → Syllabus → 24h Lab → Critique → Cert",
+    "description": "Complete 6-week live online engineering cohort student journey. (6 automated steps: Enrolled → Week 0 → Week 1 → Week 3 → -24h Due → Graduated).",
+    "tags": [
+      "education-flow",
+      "sequence",
+      "automation-flow",
+      "6-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Enrolled",
+      "trigger": "Campus + L&D expense ZIP",
+      "emailSlug": "email-edu-enrollment-welcome"
+    },
+    {
+      "delay": "Week 0",
+      "trigger": "Professor 1-question goal note",
+      "emailSlug": "email-plain-instructor-day0-goal"
+    },
+    {
+      "delay": "Week 1",
+      "trigger": "4-person US-West study pod",
+      "emailSlug": "email-edu-study-pod-intro"
+    },
+    {
+      "delay": "Week 3",
+      "trigger": "Raft syllabus + fault lab",
+      "emailSlug": "email-edu-week3-syllabus-drop"
+    },
+    {
+      "delay": "-24h Due",
+      "trigger": "14/18 autograder + grace token",
+      "emailSlug": "email-edu-assignment-24h-nudge"
+    },
+    {
+      "delay": "Graduated",
+      "trigger": "94.8% Distinction credential",
+      "emailSlug": "email-edu-certificate-awarded"
+    }
+  ]
+}

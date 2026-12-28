@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "slug": "pets-adoption-application-approved",
+    "kind": "section",
+    "category": "pets",
+    "title": "Approved! Meet Rescue Pup \"Barnaby\" Saturday at 11:00 AM",
+    "description": "Animal shelter adoption approval card listing home-prep supplies and fee.",
+    "tags": [
+      "pets",
+      "table",
+      "workflow"
+    ]
+  },
+  "html": "<tr><td class=\"em-pad\" bgcolor=\"{{color.surface}}\" style=\"padding:20px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;\">\n      \n      <table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"border:1px solid {{color.border}};border-radius:6px;\">\n        <tr bgcolor=\"{{color.surface2}}\" style=\"background-color:{{color.surface2}};\">\n          <td style=\"padding:11px 14px;font-size:14px;font-weight:bold;color:{{color.text}};border-bottom:1px solid {{color.border}};\">Approved! Meet Rescue Pup \"Barnaby\" Saturday at 11:00 AM</td>\n          <td align=\"right\" style=\"padding:11px 14px;border-bottom:1px solid {{color.border}};\"><span style=\"padding:3px 8px;background-color:{{color.primary}};color:{{color.onPrimary}};border-radius:4px;font-size:10px;font-weight:bold;text-transform:uppercase;\">APPROVED!</span></td>\n        </tr>\n        <tr><td width=\"40%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Meet & Adopt</td><td width=\"60%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Sat 11:00 AM · Quiet Yard #2 (Bring resident dog)</td></tr><tr><td width=\"40%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:12px;color:{{color.muted}};\">Included</td><td width=\"60%\" style=\"padding:8px 14px;border-bottom:1px solid {{color.border}};font-size:13px;font-weight:bold;color:{{color.text}};\">Neuter, microchip, vaccines & 30d shelter insurance</td></tr>\n        <tr><td colspan=\"2\" style=\"padding:12px 14px;\"><!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/pets-adoption-application-approved\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">Confirm Saturday Visit</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/pets-adoption-application-approved\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">Confirm Saturday Visit</a>\n<!--<![endif]--></td></tr>\n      </table>\n    </td></tr>"
+}

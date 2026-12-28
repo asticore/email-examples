@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-conference-pass-to-booth-journey",
+    "kind": "sequence",
+    "category": "event-flow",
+    "title": "4-Step Conference Ticket → Breakout Picker → Booth Chat → Deck",
+    "description": "In-person conference attendee sequence covering transit, breakout rooms, and expo floor. (4 automated steps: Registered → -7 Days → Day-Of → Post-Conf).",
+    "tags": [
+      "event-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Registered",
+      "trigger": "Conference QR pass",
+      "emailSlug": "email-event-conference-pass"
+    },
+    {
+      "delay": "-7 Days",
+      "trigger": "Pick afternoon breakout track",
+      "emailSlug": "email-event-breakout-track-pick"
+    },
+    {
+      "delay": "Day-Of",
+      "trigger": "Booth #N-412 20m chat pin",
+      "emailSlug": "email-event-booth-meeting-booked"
+    },
+    {
+      "delay": "Post-Conf",
+      "trigger": "62 annotated slides + repo",
+      "emailSlug": "email-med-webinar-slides-annotated"
+    }
+  ]
+}

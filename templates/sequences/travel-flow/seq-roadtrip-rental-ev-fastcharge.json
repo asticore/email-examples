@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-roadtrip-rental-ev-fastcharge",
+    "kind": "sequence",
+    "category": "travel-flow",
+    "title": "4-Step Airport Parking QR → Counter-Skip SUV → CDW Proof → EV Charge",
+    "description": "Seamless airport ground transport and road-trip expense receipt sequence. (4 automated steps: Morning Of → -2 Hours → Landing → Highway Pass).",
+    "tags": [
+      "travel-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Morning Of",
+      "trigger": "LPR plate camera Row C pass",
+      "emailSlug": "email-bk-airport-parking-qr"
+    },
+    {
+      "delay": "-2 Hours",
+      "trigger": "Skip rental counter CDW proof",
+      "emailSlug": "email-ins-rental-car-proof-trip"
+    },
+    {
+      "delay": "Landing",
+      "trigger": "Walk straight to Row B SUV",
+      "emailSlug": "email-trv-car-rental-skip-counter"
+    },
+    {
+      "delay": "Highway Pass",
+      "trigger": "19-min 48.4 kWh charge PDF",
+      "emailSlug": "email-auto-fastcharge-receipt"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-qbr-executive-account-management",
+    "kind": "sequence",
+    "category": "b2b-flow",
+    "title": "4-Step Pre-QBR Pulse → ROI Deck → Fair True-Up → SLA Certificate",
+    "description": "Respectful enterprise account stewardship avoiding bloated status calls. (4 automated steps: -7 Days → -48 Hours → Quarter End → Monthly).",
+    "tags": [
+      "b2b-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-7 Days",
+      "trigger": "1-click QBR priority picker",
+      "emailSlug": "email-fb-qbr-agenda-pulse"
+    },
+    {
+      "delay": "-48 Hours",
+      "trigger": "94% adoption & ROI packet",
+      "emailSlug": "email-b2b-qbr-deck-metrics"
+    },
+    {
+      "delay": "Quarter End",
+      "trigger": "Fair true-up (bursts waived!)",
+      "emailSlug": "email-b2b-annual-trueup-fair"
+    },
+    {
+      "delay": "Monthly",
+      "trigger": "Signed 99.994% SLA attestation",
+      "emailSlug": "email-b2b-sla-monthly-certificate"
+    }
+  ]
+}

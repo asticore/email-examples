@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-early-adopter-pricelock-migration",
+    "kind": "sequence",
+    "category": "billing-flow",
+    "title": "3-Step Legacy Plan Grandfather Lock & v3 Credit Upgrade Flow",
+    "description": "Migrates early users onto modern v3 infrastructure without raising their Year-1 bill. (3 automated steps: 30d Pre-Pricing → Launch Day → Cycle Close).",
+    "tags": [
+      "billing-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "30d Pre-Pricing",
+      "trigger": "Year-1 $39 rate locked forever",
+      "emailSlug": "email-plain-early-backer-pricelock"
+    },
+    {
+      "delay": "Launch Day",
+      "trigger": "$240/yr v3 loyalty credit",
+      "emailSlug": "email-saas-legacy-v3-credit"
+    },
+    {
+      "delay": "Cycle Close",
+      "trigger": "40% lower storage bill live",
+      "emailSlug": "email-chg-price-cut-40pct"
+    }
+  ]
+}

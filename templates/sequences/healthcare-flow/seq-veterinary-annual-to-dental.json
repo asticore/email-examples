@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "slug": "seq-veterinary-annual-to-dental",
+    "kind": "sequence",
+    "category": "healthcare-flow",
+    "title": "4-Step Rabies Due → Dental Sparkling 42 Teeth → Simparica → Claim Paid",
+    "description": "Complete pet healthcare & 90% pet-insurance reimbursement journey. (4 automated steps: -14 Days → Procedure Day → +36 Hours → Sunday).",
+    "tags": [
+      "healthcare-flow",
+      "sequence",
+      "automation-flow",
+      "4-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "-14 Days",
+      "trigger": "3-yr Rabies + oral Bordetella",
+      "emailSlug": "email-pet-rabies-3yr-due"
+    },
+    {
+      "delay": "Procedure Day",
+      "trigger": "0 extractions + soft dinner",
+      "emailSlug": "email-pet-dental-home-tonight"
+    },
+    {
+      "delay": "+36 Hours",
+      "trigger": "+$378 (90%) vet claim paid!",
+      "emailSlug": "email-ins-pet-vet-paid-378"
+    },
+    {
+      "delay": "Sunday",
+      "trigger": "Monthly Trio chew + -$25",
+      "emailSlug": "email-pet-simparica-sunday-dose"
+    }
+  ]
+}

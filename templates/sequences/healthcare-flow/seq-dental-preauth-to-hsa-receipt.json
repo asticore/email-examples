@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "slug": "seq-dental-preauth-to-hsa-receipt",
+    "kind": "sequence",
+    "category": "healthcare-flow",
+    "title": "3-Step 6-Month Hygiene → Written Crown Pre-Auth → HSA Tax PDF",
+    "description": "Eliminates dental billing anxiety with written insurer pre-authorization. (3 automated steps: Recall Month → Treatment Plan → Paid).",
+    "tags": [
+      "healthcare-flow",
+      "sequence",
+      "automation-flow",
+      "3-steps"
+    ]
+  },
+  "steps": [
+    {
+      "delay": "Recall Month",
+      "trigger": "$0 covered PPO morning chair",
+      "emailSlug": "email-hlth-dental-cleaning-due"
+    },
+    {
+      "delay": "Treatment Plan",
+      "trigger": "Plan pays $640 / cap $410",
+      "emailSlug": "email-ins-dental-crown-preauth"
+    },
+    {
+      "delay": "Paid",
+      "trigger": "NPI-verified HSA tax receipt",
+      "emailSlug": "email-hlth-hsa-tax-receipt"
+    }
+  ]
+}

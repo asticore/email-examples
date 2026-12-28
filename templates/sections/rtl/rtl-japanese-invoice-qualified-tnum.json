@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "slug": "rtl-japanese-invoice-qualified-tnum",
+    "kind": "section",
+    "category": "rtl",
+    "title": "Japanese Qualified Invoice (適格請求書 T-Number) block",
+    "description": "Compliant Japanese Qualified Invoice System summary printing T-registration number.",
+    "tags": [
+      "rtl",
+      "international",
+      "ja",
+      "cjk"
+    ],
+    "lang": "ja"
+  },
+  "html": "<tr><td class=\"em-pad\" align=\"left\" bgcolor=\"{{color.surface}}\" style=\"padding:24px 32px;background-color:{{color.surface}};font-family:Arial,Helvetica,sans-serif;line-height:1.8;\">\n    <div style=\"font-size:18px;font-weight:bold;color:{{color.text}};margin-bottom:8px;\">適格請求書（インボイス）発行のご案内 #INV-JP-882</div>\n    <p style=\"margin:0 0 14px 0;font-size:14px;line-height:24px;color:{{color.muted}};\">登録番号：T1010001994821（消費税10%対象：¥45,000 / 消費税：¥4,500）</p>\n    <div style=\"padding:10px 14px;background-color:{{color.surface2}};border-left:4px solid {{color.primary}};font-size:13px;font-weight:bold;color:{{color.primary}};margin-bottom:14px;\">ご請求金額合計：¥49,500</div>\n    <!--[if mso]>\n<v:roundrect xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" href=\"https://example.com/intl/rtl-japanese-invoice-qualified-tnum\" style=\"height:38px;v-text-anchor:middle;width:192px;\" arcsize=\"14%\" stroke=\"f\" fillcolor=\"{{color.primary}}\">\n  <w:anchorlock/>\n  <center style=\"color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;\">適格請求書PDFをダウンロード</center>\n</v:roundrect>\n<![endif]-->\n<!--[if !mso]><!-->\n<a href=\"https://example.com/intl/rtl-japanese-invoice-qualified-tnum\" target=\"_blank\" style=\"display:inline-block;background-color:{{color.primary}};color:{{color.onPrimary}};font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:bold;line-height:38px;text-align:center;text-decoration:none;border-radius:5px;padding:0 18px;-webkit-text-size-adjust:none;\">適格請求書PDFをダウンロード</a>\n<!--<![endif]-->\n  </td></tr>"
+}
